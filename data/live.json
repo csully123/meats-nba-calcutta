@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:27:28+00:00",
+ "updated": "2026-11-29T04:52:23+00:00",
  "games": {
   "2026-11-28|ORL at WAS": {
    "espnId": "401910046",
@@ -875,14 +875,14 @@
   },
   "2026-11-28|PHI at HOU": {
    "espnId": "401910050",
-   "status": "inprogress",
+   "status": "final",
    "period": 4,
-   "clock": "8:07",
-   "detail": "8:07 - 4th",
+   "clock": "0.0",
+   "detail": "Final",
    "home": "HOU",
    "away": "PHI",
-   "homeScore": 109,
-   "awayScore": 81,
+   "homeScore": 131,
+   "awayScore": 93,
    "players": {
     "Jabari Walker": {
      "pts": 6,
@@ -892,7 +892,7 @@
      "stl": 2,
      "blk": 0,
      "to": 1,
-     "min": 22
+     "min": 23
     },
     "Adem Bona": {
      "pts": 8,
@@ -935,24 +935,24 @@
      "min": 31
     },
     "Justin Edwards": {
-     "pts": 1,
-     "reb": 1,
+     "pts": 3,
+     "reb": 2,
      "ast": 0,
      "threes": 0,
-     "stl": 0,
+     "stl": 1,
      "blk": 0,
      "to": 0,
-     "min": 4
+     "min": 12
     },
     "Tacko Fall": {
-     "pts": 0,
-     "reb": 1,
+     "pts": 2,
+     "reb": 2,
      "ast": 0,
      "threes": 0,
      "stl": 0,
      "blk": 1,
      "to": 1,
-     "min": 7
+     "min": 14
     },
     "Anfernee Simons": {
      "pts": 9,
@@ -965,34 +965,34 @@
      "min": 18
     },
     "Caleb Love": {
-     "pts": 0,
-     "reb": 0,
+     "pts": 2,
+     "reb": 1,
      "ast": 0,
      "threes": 0,
      "stl": 0,
      "blk": 0,
-     "to": 0,
-     "min": 8
+     "to": 2,
+     "min": 16
     },
     "Labaron Philon Jr.": {
-     "pts": 4,
-     "reb": 1,
-     "ast": 1,
+     "pts": 8,
+     "reb": 2,
+     "ast": 2,
      "threes": 0,
      "stl": 0,
      "blk": 0,
      "to": 0,
-     "min": 13
+     "min": 21
     },
     "Rayan Rupert": {
-     "pts": 8,
-     "reb": 4,
+     "pts": 10,
+     "reb": 7,
      "ast": 1,
      "threes": 1,
      "stl": 1,
      "blk": 0,
-     "to": 1,
-     "min": 18
+     "to": 2,
+     "min": 27
     },
     "Kevin Durant": {
      "pts": 16,
@@ -1012,17 +1012,17 @@
      "stl": 0,
      "blk": 0,
      "to": 0,
-     "min": 26
+     "min": 27
     },
     "Alperen Sengun": {
-     "pts": 17,
+     "pts": 21,
      "reb": 7,
      "ast": 4,
      "threes": 0,
      "stl": 0,
      "blk": 0,
      "to": 0,
-     "min": 30
+     "min": 31
     },
     "Fred VanVleet": {
      "pts": 13,
@@ -1044,25 +1044,35 @@
      "to": 1,
      "min": 26
     },
-    "Tari Eason": {
-     "pts": 15,
-     "reb": 4,
-     "ast": 2,
-     "threes": 3,
-     "stl": 0,
-     "blk": 2,
-     "to": 0,
-     "min": 21
-    },
-    "Isaiah Crawford": {
-     "pts": 0,
+    "Jae'Sean Tate": {
+     "pts": 2,
      "reb": 0,
      "ast": 0,
      "threes": 0,
      "stl": 0,
      "blk": 0,
      "to": 0,
-     "min": 0
+     "min": 4
+    },
+    "Tari Eason": {
+     "pts": 15,
+     "reb": 4,
+     "ast": 4,
+     "threes": 3,
+     "stl": 0,
+     "blk": 2,
+     "to": 0,
+     "min": 23
+    },
+    "Isaiah Crawford": {
+     "pts": 2,
+     "reb": 2,
+     "ast": 0,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 5
     },
     "Clint Capela": {
      "pts": 2,
@@ -1074,35 +1084,55 @@
      "to": 0,
      "min": 8
     },
-    "Marcus Smart": {
-     "pts": 6,
-     "reb": 3,
-     "ast": 5,
-     "threes": 2,
-     "stl": 0,
-     "blk": 0,
-     "to": 1,
-     "min": 18
-    },
-    "Bogdan Bogdanovic": {
+    "Oscar Tshiebwe": {
      "pts": 0,
      "reb": 0,
-     "ast": 1,
+     "ast": 0,
      "threes": 0,
      "stl": 1,
      "blk": 0,
      "to": 0,
-     "min": 9
+     "min": 7
     },
-    "Reed Sheppard": {
-     "pts": 3,
-     "reb": 0,
-     "ast": 4,
+    "Marcus Smart": {
+     "pts": 6,
+     "reb": 3,
+     "ast": 6,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 21
+    },
+    "Bogdan Bogdanovic": {
+     "pts": 2,
+     "reb": 3,
+     "ast": 2,
      "threes": 0,
      "stl": 1,
      "blk": 0,
+     "to": 0,
+     "min": 13
+    },
+    "Reed Sheppard": {
+     "pts": 9,
+     "reb": 3,
+     "ast": 6,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
      "to": 2,
-     "min": 11
+     "min": 19
+    },
+    "Bruce Thornton": {
+     "pts": 6,
+     "reb": 0,
+     "ast": 0,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 6
     }
    }
   }
