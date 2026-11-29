@@ -222,6 +222,28 @@ def load_day(date: str) -> dict:
     return json.loads(p.read_text()) if p.exists() else {"date": date, "games": {}}
 
 
+def missing_today(today, now) -> list:
+    """Games the ESPN schedule has for today that are not yet in today's odds file and have not started."""
+    try:
+        sched = json.loads((ROOT / "data" / "games.json").read_text())
+    except Exception:  # noqa: BLE001
+        return []
+    day = load_day(today.isoformat())
+    have = {(g.get("away"), g.get("home")) for g in day.get("games", {}).values()}
+    out = []
+    for g in sched.values():
+        if g.get("date") != today.isoformat() or g.get("cancelled"):
+            continue
+        start = g.get("start") or ""
+        if start and start <= now.strftime("%Y-%m-%dT%H:%M:%SZ"):
+            continue
+        if (g.get("away"), g.get("home")) not in have:
+            out.append(f"{g.get('away')} at {g.get('home')}")
+    if out:
+        print(f"not on file yet today: {', '.join(out)}", file=sys.stderr)
+    return out
+
+
 def save_day(date: str, d: dict):
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{date}.json").write_text(json.dumps(d, indent=1, sort_keys=True) + "\n")
@@ -239,6 +261,12 @@ def main() -> int:
                   "startsBefore": datetime.combine(today + timedelta(days=1), datetime.min.time(), ET).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     elif mode == "pretip":
         params = {"startsAfter": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "startsBefore": (now + timedelta(minutes=100)).strftime("%Y-%m-%dT%H:%M:%SZ")}
+        # Self-healing: GitHub skips or delays cron runs, and when the morning pull never happens the board stays empty
+        # all day. If the ESPN schedule lists a game today that is not on file yet (and has not tipped), widen this
+        # pull to the rest of the day so every remaining game lands, whatever the clock says.
+        if missing_today(today, now):
+            params["startsBefore"] = datetime.combine(today + timedelta(days=1), datetime.min.time(), ET).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            mode = "catchup"
     elif mode == "results":
         params = {"startsAfter": (now - timedelta(hours=36)).strftime("%Y-%m-%dT%H:%M:%SZ"), "startsBefore": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "ended": "true"}
     else:
