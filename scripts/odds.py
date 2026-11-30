@@ -269,8 +269,17 @@ def main() -> int:
             mode = "catchup"
     elif mode == "results":
         params = {"startsAfter": (now - timedelta(hours=36)).strftime("%Y-%m-%dT%H:%M:%SZ"), "startsBefore": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "ended": "true"}
+    elif mode == "heal":
+        # Called from the every-30-minutes schedule job: pulls nothing unless today's board is missing games
+        # (because GitHub skipped the morning run), in which case it pulls the rest of today.
+        if not missing_today(today, now):
+            print("heal: board is full, nothing to do")
+            return 0
+        params = {"startsAfter": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                  "startsBefore": datetime.combine(today + timedelta(days=1), datetime.min.time(), ET).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+        mode = "catchup"
     else:
-        raise SystemExit("mode must be morning, midday, pretip or results")
+        raise SystemExit("mode must be morning, midday, pretip, results or heal")
     params["leagueID"] = "NBA"
     if mode == "results":
         # Skip games we already hold as finalized, to save objects.
