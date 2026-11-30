@@ -1,4 +1,2215 @@
 {
- "updated": "2026-11-29T13:50:34+00:00",
- "games": {}
+ "updated": "2026-11-30T03:54:04+00:00",
+ "games": {
+  "2026-11-29|MIA at CLE": {
+   "espnId": "401910054",
+   "status": "final",
+   "period": 4,
+   "clock": "0.0",
+   "detail": "Final",
+   "home": "CLE",
+   "away": "MIA",
+   "homeScore": 119,
+   "awayScore": 124,
+   "players": {
+    "Bobby Portis": {
+     "pts": 8,
+     "reb": 9,
+     "ast": 0,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 18
+    },
+    "Bam Adebayo": {
+     "pts": 19,
+     "reb": 9,
+     "ast": 3,
+     "threes": 2,
+     "stl": 2,
+     "blk": 0,
+     "to": 4,
+     "min": 38
+    },
+    "Klay Thompson": {
+     "pts": 17,
+     "reb": 3,
+     "ast": 1,
+     "threes": 3,
+     "stl": 0,
+     "blk": 1,
+     "to": 3,
+     "min": 30
+    },
+    "Davion Mitchell": {
+     "pts": 14,
+     "reb": 1,
+     "ast": 9,
+     "threes": 1,
+     "stl": 1,
+     "blk": 0,
+     "to": 5,
+     "min": 37
+    },
+    "Pelle Larsson": {
+     "pts": 12,
+     "reb": 4,
+     "ast": 5,
+     "threes": 2,
+     "stl": 0,
+     "blk": 1,
+     "to": 1,
+     "min": 30
+    },
+    "Giannis Antetokounmpo": {
+     "pts": 36,
+     "reb": 9,
+     "ast": 4,
+     "threes": 0,
+     "stl": 2,
+     "blk": 1,
+     "to": 4,
+     "min": 32
+    },
+    "Andrew Wiggins": {
+     "pts": 9,
+     "reb": 2,
+     "ast": 2,
+     "threes": 1,
+     "stl": 0,
+     "blk": 1,
+     "to": 1,
+     "min": 22
+    },
+    "Myron Gardner": {
+     "pts": 3,
+     "reb": 1,
+     "ast": 0,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 10
+    },
+    "Tim Hardaway Jr.": {
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 4
+    },
+    "Ryan Conwell": {
+     "pts": 6,
+     "reb": 2,
+     "ast": 3,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 18
+    },
+    "Jarrett Allen": {
+     "pts": 21,
+     "reb": 11,
+     "ast": 2,
+     "threes": 0,
+     "stl": 3,
+     "blk": 1,
+     "to": 2,
+     "min": 33
+    },
+    "James Harden": {
+     "pts": 20,
+     "reb": 4,
+     "ast": 9,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 34
+    },
+    "Donovan Mitchell": {
+     "pts": 27,
+     "reb": 4,
+     "ast": 9,
+     "threes": 2,
+     "stl": 5,
+     "blk": 0,
+     "to": 6,
+     "min": 35
+    },
+    "Peyton Watson": {
+     "pts": 11,
+     "reb": 2,
+     "ast": 1,
+     "threes": 2,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "min": 27
+    },
+    "Jaylon Tyson": {
+     "pts": 4,
+     "reb": 4,
+     "ast": 3,
+     "threes": 0,
+     "stl": 3,
+     "blk": 0,
+     "to": 0,
+     "min": 25
+    },
+    "Mario Hezonja": {
+     "pts": 3,
+     "reb": 2,
+     "ast": 1,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 11
+    },
+    "Thomas Bryant": {
+     "pts": 2,
+     "reb": 4,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 12
+    },
+    "Sam Merrill": {
+     "pts": 3,
+     "reb": 1,
+     "ast": 2,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 20
+    },
+    "Tyrese Proctor": {
+     "pts": 10,
+     "reb": 0,
+     "ast": 1,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 17
+    },
+    "Meleek Thomas": {
+     "pts": 18,
+     "reb": 1,
+     "ast": 2,
+     "threes": 3,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 24
+    }
+   }
+  },
+  "2026-11-29|LAL at MEM": {
+   "espnId": "401910051",
+   "status": "final",
+   "period": 4,
+   "clock": "0.0",
+   "detail": "Final",
+   "home": "MEM",
+   "away": "LAL",
+   "homeScore": 95,
+   "awayScore": 103,
+   "players": {
+    "Jake LaRavia": {
+     "pts": 5,
+     "reb": 6,
+     "ast": 2,
+     "threes": 1,
+     "stl": 2,
+     "blk": 0,
+     "to": 0,
+     "min": 26
+    },
+    "Walker Kessler": {
+     "pts": 11,
+     "reb": 16,
+     "ast": 2,
+     "threes": 0,
+     "stl": 0,
+     "blk": 1,
+     "to": 2,
+     "min": 35
+    },
+    "Matisse Thybulle": {
+     "pts": 3,
+     "reb": 2,
+     "ast": 0,
+     "threes": 1,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "min": 23
+    },
+    "Luka Doncic": {
+     "pts": 38,
+     "reb": 7,
+     "ast": 6,
+     "threes": 6,
+     "stl": 1,
+     "blk": 2,
+     "to": 4,
+     "min": 36
+    },
+    "Austin Reaves": {
+     "pts": 27,
+     "reb": 8,
+     "ast": 6,
+     "threes": 3,
+     "stl": 1,
+     "blk": 0,
+     "to": 3,
+     "min": 37
+    },
+    "Jarred Vanderbilt": {
+     "pts": 0,
+     "reb": 1,
+     "ast": 0,
+     "threes": 0,
+     "stl": 2,
+     "blk": 1,
+     "to": 2,
+     "min": 9
+    },
+    "Sandro Mamukelashvili": {
+     "pts": 1,
+     "reb": 2,
+     "ast": 2,
+     "threes": 0,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "min": 16
+    },
+    "Ziaire Williams": {
+     "pts": 5,
+     "reb": 4,
+     "ast": 0,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 20
+    },
+    "Collin Sexton": {
+     "pts": 6,
+     "reb": 2,
+     "ast": 1,
+     "threes": 0,
+     "stl": 1,
+     "blk": 1,
+     "to": 0,
+     "min": 15
+    },
+    "Quentin Grimes": {
+     "pts": 7,
+     "reb": 1,
+     "ast": 0,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 3,
+     "min": 24
+    },
+    "Kris Murray": {
+     "pts": 15,
+     "reb": 1,
+     "ast": 3,
+     "threes": 1,
+     "stl": 2,
+     "blk": 1,
+     "to": 0,
+     "min": 33
+    },
+    "Cedric Coward": {
+     "pts": 16,
+     "reb": 13,
+     "ast": 4,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 31
+    },
+    "Jaylen Wells": {
+     "pts": 13,
+     "reb": 4,
+     "ast": 1,
+     "threes": 3,
+     "stl": 2,
+     "blk": 1,
+     "to": 0,
+     "min": 27
+    },
+    "Lawson Lovering": {
+     "pts": 1,
+     "reb": 2,
+     "ast": 0,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 2,
+     "min": 13
+    },
+    "Ty Jerome": {
+     "pts": 11,
+     "reb": 3,
+     "ast": 4,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 3,
+     "min": 27
+    },
+    "Olivier-Maxence Prosper": {
+     "pts": 0,
+     "reb": 2,
+     "ast": 0,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 7
+    },
+    "Taylor Hendricks": {
+     "pts": 14,
+     "reb": 3,
+     "ast": 0,
+     "threes": 3,
+     "stl": 0,
+     "blk": 1,
+     "to": 1,
+     "min": 23
+    },
+    "Isaiah Stewart": {
+     "pts": 14,
+     "reb": 7,
+     "ast": 0,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 19
+    },
+    "Cam Spencer": {
+     "pts": 6,
+     "reb": 4,
+     "ast": 6,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 26
+    },
+    "Jahmai Mashack": {
+     "pts": 3,
+     "reb": 2,
+     "ast": 2,
+     "threes": 0,
+     "stl": 3,
+     "blk": 1,
+     "to": 0,
+     "min": 19
+    },
+    "Javon Small": {
+     "pts": 2,
+     "reb": 1,
+     "ast": 2,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 15
+    }
+   }
+  },
+  "2026-11-29|BOS at SAS": {
+   "espnId": "401910052",
+   "status": "final",
+   "period": 4,
+   "clock": "0.0",
+   "detail": "Final",
+   "home": "SAS",
+   "away": "BOS",
+   "homeScore": 126,
+   "awayScore": 105,
+   "players": {
+    "Paul George": {
+     "pts": 12,
+     "reb": 3,
+     "ast": 4,
+     "threes": 1,
+     "stl": 1,
+     "blk": 0,
+     "to": 3,
+     "min": 26
+    },
+    "Jayson Tatum": {
+     "pts": 23,
+     "reb": 7,
+     "ast": 7,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 5,
+     "min": 31
+    },
+    "Neemias Queta": {
+     "pts": 12,
+     "reb": 6,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 21
+    },
+    "Derrick White": {
+     "pts": 14,
+     "reb": 5,
+     "ast": 5,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 27
+    },
+    "Hugo Gonzalez": {
+     "pts": 0,
+     "reb": 0,
+     "ast": 1,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 3,
+     "min": 17
+    },
+    "Sam Hauser": {
+     "pts": 8,
+     "reb": 5,
+     "ast": 1,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 27
+    },
+    "Chris Cenac Jr.": {
+     "pts": 0,
+     "reb": 5,
+     "ast": 2,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 12
+    },
+    "Luka Garza": {
+     "pts": 6,
+     "reb": 0,
+     "ast": 0,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 15
+    },
+    "Mike Conley": {
+     "pts": 6,
+     "reb": 1,
+     "ast": 0,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 7
+    },
+    "Payton Pritchard": {
+     "pts": 9,
+     "reb": 2,
+     "ast": 9,
+     "threes": 3,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 27
+    },
+    "Ron Harper Jr.": {
+     "pts": 5,
+     "reb": 1,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 12
+    },
+    "Baylor Scheierman": {
+     "pts": 10,
+     "reb": 2,
+     "ast": 1,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 18
+    },
+    "Julian Champagnie": {
+     "pts": 14,
+     "reb": 10,
+     "ast": 0,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 4,
+     "min": 30
+    },
+    "Victor Wembanyama": {
+     "pts": 40,
+     "reb": 10,
+     "ast": 3,
+     "threes": 1,
+     "stl": 2,
+     "blk": 7,
+     "to": 1,
+     "min": 31
+    },
+    "De'Aaron Fox": {
+     "pts": 2,
+     "reb": 0,
+     "ast": 3,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 3,
+     "min": 26
+    },
+    "Devin Vassell": {
+     "pts": 8,
+     "reb": 2,
+     "ast": 3,
+     "threes": 2,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "min": 23
+    },
+    "Stephon Castle": {
+     "pts": 17,
+     "reb": 4,
+     "ast": 9,
+     "threes": 3,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "min": 31
+    },
+    "Harrison Barnes": {
+     "pts": 6,
+     "reb": 0,
+     "ast": 1,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 5
+    },
+    "Keldon Johnson": {
+     "pts": 9,
+     "reb": 2,
+     "ast": 1,
+     "threes": 1,
+     "stl": 1,
+     "blk": 0,
+     "to": 2,
+     "min": 21
+    },
+    "Carter Bryant": {
+     "pts": 9,
+     "reb": 8,
+     "ast": 3,
+     "threes": 3,
+     "stl": 2,
+     "blk": 0,
+     "to": 1,
+     "min": 25
+    },
+    "Luke Kornet": {
+     "pts": 0,
+     "reb": 1,
+     "ast": 3,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 11
+    },
+    "Tarris Reed Jr.": {
+     "pts": 0,
+     "reb": 1,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 6
+    },
+    "Jordan McLaughlin": {
+     "pts": 0,
+     "reb": 1,
+     "ast": 2,
+     "threes": 0,
+     "stl": 2,
+     "blk": 0,
+     "to": 1,
+     "min": 5
+    },
+    "Dylan Harper": {
+     "pts": 21,
+     "reb": 5,
+     "ast": 6,
+     "threes": 3,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 27
+    }
+   }
+  },
+  "2026-11-29|PHX at UTA": {
+   "espnId": "401910053",
+   "status": "final",
+   "period": 4,
+   "clock": "0.0",
+   "detail": "Final",
+   "home": "UTA",
+   "away": "PHX",
+   "homeScore": 112,
+   "awayScore": 105,
+   "players": {
+    "Dillon Brooks": {
+     "pts": 13,
+     "reb": 2,
+     "ast": 1,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 28
+    },
+    "Miles Bridges": {
+     "pts": 14,
+     "reb": 7,
+     "ast": 1,
+     "threes": 2,
+     "stl": 0,
+     "blk": 1,
+     "to": 2,
+     "min": 31
+    },
+    "Oso Ighodaro": {
+     "pts": 10,
+     "reb": 6,
+     "ast": 5,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 27
+    },
+    "Devin Booker": {
+     "pts": 23,
+     "reb": 4,
+     "ast": 2,
+     "threes": 2,
+     "stl": 2,
+     "blk": 0,
+     "to": 2,
+     "min": 35
+    },
+    "Jalen Green": {
+     "pts": 15,
+     "reb": 4,
+     "ast": 2,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 24
+    },
+    "Ryan Dunn": {
+     "pts": 0,
+     "reb": 2,
+     "ast": 2,
+     "threes": 0,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "min": 11
+    },
+    "Khaman Maluach": {
+     "pts": 7,
+     "reb": 7,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 3,
+     "to": 1,
+     "min": 21
+    },
+    "Luke Kennard": {
+     "pts": 0,
+     "reb": 0,
+     "ast": 1,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 14
+    },
+    "Jordan Goodwin": {
+     "pts": 13,
+     "reb": 4,
+     "ast": 3,
+     "threes": 3,
+     "stl": 2,
+     "blk": 0,
+     "to": 1,
+     "min": 22
+    },
+    "Collin Gillespie": {
+     "pts": 10,
+     "reb": 6,
+     "ast": 5,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 3,
+     "min": 28
+    },
+    "Jusuf Nurkic": {
+     "pts": 10,
+     "reb": 13,
+     "ast": 13,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 2,
+     "min": 21
+    },
+    "Josh Green": {
+     "pts": 6,
+     "reb": 3,
+     "ast": 2,
+     "threes": 1,
+     "stl": 1,
+     "blk": 1,
+     "to": 1,
+     "min": 29
+    },
+    "Keyonte George": {
+     "pts": 32,
+     "reb": 3,
+     "ast": 5,
+     "threes": 7,
+     "stl": 2,
+     "blk": 1,
+     "to": 3,
+     "min": 39
+    },
+    "Ace Bailey": {
+     "pts": 18,
+     "reb": 6,
+     "ast": 3,
+     "threes": 4,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 34
+    },
+    "Darryn Peterson": {
+     "pts": 19,
+     "reb": 3,
+     "ast": 2,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 3,
+     "min": 33
+    },
+    "Kyle Filipowski": {
+     "pts": 4,
+     "reb": 7,
+     "ast": 2,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 14
+    },
+    "Brice Sensabaugh": {
+     "pts": 12,
+     "reb": 1,
+     "ast": 3,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 26
+    },
+    "Mo Bamba": {
+     "pts": 2,
+     "reb": 2,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 1,
+     "to": 1,
+     "min": 4
+    },
+    "Jaxson Hayes": {
+     "pts": 1,
+     "reb": 6,
+     "ast": 2,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 20
+    },
+    "Josh Okogie": {
+     "pts": 8,
+     "reb": 2,
+     "ast": 0,
+     "threes": 1,
+     "stl": 2,
+     "blk": 0,
+     "to": 0,
+     "min": 20
+    }
+   }
+  },
+  "2026-11-29|ORL at DET": {
+   "espnId": "401910055",
+   "status": "final",
+   "period": 4,
+   "clock": "0.0",
+   "detail": "Final",
+   "home": "DET",
+   "away": "ORL",
+   "homeScore": 101,
+   "awayScore": 108,
+   "players": {
+    "Franz Wagner": {
+     "pts": 31,
+     "reb": 6,
+     "ast": 7,
+     "threes": 1,
+     "stl": 2,
+     "blk": 0,
+     "to": 4,
+     "min": 37
+    },
+    "Wendell Carter Jr.": {
+     "pts": 11,
+     "reb": 10,
+     "ast": 2,
+     "threes": 0,
+     "stl": 2,
+     "blk": 1,
+     "to": 2,
+     "min": 38
+    },
+    "Goga Bitadze": {
+     "pts": 4,
+     "reb": 9,
+     "ast": 2,
+     "threes": 0,
+     "stl": 0,
+     "blk": 2,
+     "to": 0,
+     "min": 25
+    },
+    "Desmond Bane": {
+     "pts": 27,
+     "reb": 6,
+     "ast": 2,
+     "threes": 4,
+     "stl": 0,
+     "blk": 0,
+     "to": 3,
+     "min": 34
+    },
+    "Jalen Suggs": {
+     "pts": 11,
+     "reb": 8,
+     "ast": 6,
+     "threes": 3,
+     "stl": 4,
+     "blk": 0,
+     "to": 7,
+     "min": 33
+    },
+    "Tristan da Silva": {
+     "pts": 9,
+     "reb": 4,
+     "ast": 2,
+     "threes": 3,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 29
+    },
+    "Nikola Vucevic": {
+     "pts": 3,
+     "reb": 5,
+     "ast": 1,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 19
+    },
+    "Jevon Carter": {
+     "pts": 5,
+     "reb": 1,
+     "ast": 2,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 6
+    },
+    "Anthony Black": {
+     "pts": 7,
+     "reb": 2,
+     "ast": 5,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 19
+    },
+    "John Collins": {
+     "pts": 5,
+     "reb": 3,
+     "ast": 1,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 2,
+     "min": 24
+    },
+    "Javonte Green": {
+     "pts": 9,
+     "reb": 1,
+     "ast": 0,
+     "threes": 1,
+     "stl": 3,
+     "blk": 0,
+     "to": 0,
+     "min": 18
+    },
+    "Kevin Huerter": {
+     "pts": 12,
+     "reb": 2,
+     "ast": 3,
+     "threes": 2,
+     "stl": 0,
+     "blk": 1,
+     "to": 2,
+     "min": 27
+    },
+    "Ausar Thompson": {
+     "pts": 11,
+     "reb": 7,
+     "ast": 7,
+     "threes": 0,
+     "stl": 2,
+     "blk": 2,
+     "to": 3,
+     "min": 36
+    },
+    "Daniss Jenkins": {
+     "pts": 9,
+     "reb": 4,
+     "ast": 4,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 4,
+     "min": 34
+    },
+    "Paul Reed": {
+     "pts": 16,
+     "reb": 4,
+     "ast": 3,
+     "threes": 1,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "min": 28
+    },
+    "Tolu Smith": {
+     "pts": 0,
+     "reb": 3,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 7
+    },
+    "Ronald Holland II": {
+     "pts": 16,
+     "reb": 3,
+     "ast": 0,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 20
+    },
+    "Isaiah Joe": {
+     "pts": 23,
+     "reb": 2,
+     "ast": 4,
+     "threes": 4,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 33
+    },
+    "Elijah Harkless": {
+     "pts": 0,
+     "reb": 2,
+     "ast": 5,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 12
+    }
+   }
+  },
+  "2026-11-29|ATL at NYK": {
+   "espnId": "401910056",
+   "status": "final",
+   "period": 4,
+   "clock": "0.0",
+   "detail": "Final",
+   "home": "NYK",
+   "away": "ATL",
+   "homeScore": 108,
+   "awayScore": 132,
+   "players": {
+    "Onyeka Okongwu": {
+     "pts": 11,
+     "reb": 8,
+     "ast": 5,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 27
+    },
+    "Jalen Johnson": {
+     "pts": 26,
+     "reb": 12,
+     "ast": 7,
+     "threes": 1,
+     "stl": 0,
+     "blk": 1,
+     "to": 3,
+     "min": 29
+    },
+    "Nickeil Alexander-Walker": {
+     "pts": 19,
+     "reb": 2,
+     "ast": 2,
+     "threes": 3,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 27
+    },
+    "Dyson Daniels": {
+     "pts": 17,
+     "reb": 9,
+     "ast": 6,
+     "threes": 4,
+     "stl": 2,
+     "blk": 1,
+     "to": 2,
+     "min": 29
+    },
+    "Kingston Flemings": {
+     "pts": 4,
+     "reb": 2,
+     "ast": 7,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 30
+    },
+    "Dorian Finney-Smith": {
+     "pts": 2,
+     "reb": 1,
+     "ast": 0,
+     "threes": 0,
+     "stl": 2,
+     "blk": 0,
+     "to": 0,
+     "min": 4
+    },
+    "Corey Kispert": {
+     "pts": 12,
+     "reb": 10,
+     "ast": 3,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 19
+    },
+    "Zuby Ejiofor": {
+     "pts": 10,
+     "reb": 5,
+     "ast": 1,
+     "threes": 1,
+     "stl": 1,
+     "blk": 1,
+     "to": 0,
+     "min": 21
+    },
+    "Luguentz Dort": {
+     "pts": 16,
+     "reb": 6,
+     "ast": 1,
+     "threes": 3,
+     "stl": 1,
+     "blk": 0,
+     "to": 2,
+     "min": 28
+    },
+    "Aaron Wiggins": {
+     "pts": 15,
+     "reb": 1,
+     "ast": 4,
+     "threes": 3,
+     "stl": 0,
+     "blk": 1,
+     "to": 3,
+     "min": 22
+    },
+    "RayJ Dennis": {
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 4
+    },
+    "OG Anunoby": {
+     "pts": 10,
+     "reb": 5,
+     "ast": 1,
+     "threes": 0,
+     "stl": 5,
+     "blk": 2,
+     "to": 0,
+     "min": 32
+    },
+    "Karl-Anthony Towns": {
+     "pts": 27,
+     "reb": 11,
+     "ast": 4,
+     "threes": 2,
+     "stl": 1,
+     "blk": 1,
+     "to": 2,
+     "min": 33
+    },
+    "Mikal Bridges": {
+     "pts": 6,
+     "reb": 2,
+     "ast": 5,
+     "threes": 0,
+     "stl": 2,
+     "blk": 2,
+     "to": 1,
+     "min": 29
+    },
+    "Landry Shamet": {
+     "pts": 9,
+     "reb": 0,
+     "ast": 0,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 28
+    },
+    "Jalen Brunson": {
+     "pts": 20,
+     "reb": 2,
+     "ast": 3,
+     "threes": 1,
+     "stl": 1,
+     "blk": 1,
+     "to": 2,
+     "min": 31
+    },
+    "Pacome Dadiet": {
+     "pts": 8,
+     "reb": 1,
+     "ast": 3,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 19
+    },
+    "Mohamed Diawara": {
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 1,
+     "to": 1,
+     "min": 4
+    },
+    "James Wiseman": {
+     "pts": 5,
+     "reb": 9,
+     "ast": 0,
+     "threes": 0,
+     "stl": 1,
+     "blk": 2,
+     "to": 2,
+     "min": 15
+    },
+    "Jordan Clarkson": {
+     "pts": 5,
+     "reb": 1,
+     "ast": 0,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 7
+    },
+    "Jose Alvarado": {
+     "pts": 3,
+     "reb": 2,
+     "ast": 3,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 15
+    },
+    "Miles McBride": {
+     "pts": 13,
+     "reb": 3,
+     "ast": 1,
+     "threes": 3,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 18
+    },
+    "Tyler Kolek": {
+     "pts": 2,
+     "reb": 1,
+     "ast": 3,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 9
+    }
+   }
+  },
+  "2026-11-29|DEN at TOR": {
+   "espnId": "401910057",
+   "status": "final",
+   "period": 4,
+   "clock": "0.0",
+   "detail": "Final",
+   "home": "TOR",
+   "away": "DEN",
+   "homeScore": 118,
+   "awayScore": 105,
+   "players": {
+    "Aaron Gordon": {
+     "pts": 13,
+     "reb": 5,
+     "ast": 0,
+     "threes": 1,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 31
+    },
+    "Cameron Johnson": {
+     "pts": 10,
+     "reb": 3,
+     "ast": 3,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 27
+    },
+    "Nikola Jokic": {
+     "pts": 24,
+     "reb": 8,
+     "ast": 4,
+     "threes": 1,
+     "stl": 2,
+     "blk": 0,
+     "to": 3,
+     "min": 39
+    },
+    "Jamal Murray": {
+     "pts": 18,
+     "reb": 3,
+     "ast": 4,
+     "threes": 0,
+     "stl": 2,
+     "blk": 0,
+     "to": 2,
+     "min": 34
+    },
+    "Christian Braun": {
+     "pts": 11,
+     "reb": 5,
+     "ast": 4,
+     "threes": 1,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "min": 31
+    },
+    "Marvin Bagley III": {
+     "pts": 7,
+     "reb": 3,
+     "ast": 1,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 9
+    },
+    "Spencer Jones": {
+     "pts": 0,
+     "reb": 1,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 11
+    },
+    "Trevon Brazile": {
+     "pts": 2,
+     "reb": 4,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 8
+    },
+    "DeMar DeRozan": {
+     "pts": 6,
+     "reb": 2,
+     "ast": 2,
+     "threes": 0,
+     "stl": 2,
+     "blk": 0,
+     "to": 1,
+     "min": 21
+    },
+    "Julian Strawther": {
+     "pts": 12,
+     "reb": 1,
+     "ast": 2,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 17
+    },
+    "Ryan Nembhard": {
+     "pts": 2,
+     "reb": 1,
+     "ast": 2,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 11
+    },
+    "Scottie Barnes": {
+     "pts": 41,
+     "reb": 10,
+     "ast": 4,
+     "threes": 2,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "min": 38
+    },
+    "Allen Graves": {
+     "pts": 7,
+     "reb": 3,
+     "ast": 1,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 23
+    },
+    "Jakob Poeltl": {
+     "pts": 6,
+     "reb": 7,
+     "ast": 3,
+     "threes": 0,
+     "stl": 2,
+     "blk": 2,
+     "to": 3,
+     "min": 27
+    },
+    "Immanuel Quickley": {
+     "pts": 18,
+     "reb": 1,
+     "ast": 14,
+     "threes": 3,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 33
+    },
+    "Ja'Kobe Walter": {
+     "pts": 15,
+     "reb": 4,
+     "ast": 2,
+     "threes": 3,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 36
+    },
+    "Trayce Jackson-Davis": {
+     "pts": 7,
+     "reb": 3,
+     "ast": 1,
+     "threes": 0,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "min": 11
+    },
+    "Jamison Battle": {
+     "pts": 2,
+     "reb": 4,
+     "ast": 1,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 21
+    },
+    "Collin Murray-Boyles": {
+     "pts": 18,
+     "reb": 5,
+     "ast": 0,
+     "threes": 0,
+     "stl": 3,
+     "blk": 2,
+     "to": 2,
+     "min": 27
+    },
+    "Jamal Shead": {
+     "pts": 4,
+     "reb": 3,
+     "ast": 6,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 20
+    },
+    "Alijah Martin": {
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 5
+    }
+   }
+  },
+  "2026-11-29|NOP at POR": {
+   "espnId": "401910058",
+   "status": "final",
+   "period": 4,
+   "clock": "0.0",
+   "detail": "Final",
+   "home": "POR",
+   "away": "NOP",
+   "homeScore": 112,
+   "awayScore": 109,
+   "players": {
+    "Herbert Jones": {
+     "pts": 2,
+     "reb": 5,
+     "ast": 2,
+     "threes": 0,
+     "stl": 2,
+     "blk": 0,
+     "to": 1,
+     "min": 32
+    },
+    "Saddiq Bey": {
+     "pts": 6,
+     "reb": 7,
+     "ast": 5,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 31
+    },
+    "Trey Murphy III": {
+     "pts": 30,
+     "reb": 5,
+     "ast": 3,
+     "threes": 4,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 35
+    },
+    "Yves Missi": {
+     "pts": 2,
+     "reb": 5,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 12
+    },
+    "Jeremiah Fears": {
+     "pts": 11,
+     "reb": 2,
+     "ast": 5,
+     "threes": 1,
+     "stl": 6,
+     "blk": 1,
+     "to": 3,
+     "min": 37
+    },
+    "Trendon Watford": {
+     "pts": 10,
+     "reb": 3,
+     "ast": 1,
+     "threes": 0,
+     "stl": 2,
+     "blk": 0,
+     "to": 2,
+     "min": 24
+    },
+    "Karlo Matkovic": {
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 4
+    },
+    "DeAndre Jordan": {
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 0
+    },
+    "Derik Queen": {
+     "pts": 22,
+     "reb": 12,
+     "ast": 1,
+     "threes": 2,
+     "stl": 2,
+     "blk": 3,
+     "to": 4,
+     "min": 31
+    },
+    "Jordan Poole": {
+     "pts": 23,
+     "reb": 1,
+     "ast": 0,
+     "threes": 3,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 24
+    },
+    "Bryce McGowens": {
+     "pts": 3,
+     "reb": 3,
+     "ast": 1,
+     "threes": 0,
+     "stl": 2,
+     "blk": 0,
+     "to": 0,
+     "min": 11
+    },
+    "Toumani Camara": {
+     "pts": 6,
+     "reb": 5,
+     "ast": 1,
+     "threes": 0,
+     "stl": 0,
+     "blk": 2,
+     "to": 1,
+     "min": 33
+    },
+    "Deni Avdija": {
+     "pts": 7,
+     "reb": 7,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 15
+    },
+    "Donovan Clingan": {
+     "pts": 11,
+     "reb": 13,
+     "ast": 2,
+     "threes": 2,
+     "stl": 1,
+     "blk": 5,
+     "to": 3,
+     "min": 36
+    },
+    "Ja Morant": {
+     "pts": 24,
+     "reb": 3,
+     "ast": 10,
+     "threes": 2,
+     "stl": 1,
+     "blk": 1,
+     "to": 9,
+     "min": 28
+    },
+    "Sidy Cissoko": {
+     "pts": 18,
+     "reb": 6,
+     "ast": 0,
+     "threes": 2,
+     "stl": 1,
+     "blk": 3,
+     "to": 0,
+     "min": 36
+    },
+    "Micah Potter": {
+     "pts": 6,
+     "reb": 5,
+     "ast": 2,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 17
+    },
+    "Branden Carlson": {
+     "pts": 0,
+     "reb": 2,
+     "ast": 1,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 8
+    },
+    "Jrue Holiday": {
+     "pts": 20,
+     "reb": 3,
+     "ast": 0,
+     "threes": 2,
+     "stl": 4,
+     "blk": 1,
+     "to": 4,
+     "min": 34
+    },
+    "Scoot Henderson": {
+     "pts": 20,
+     "reb": 5,
+     "ast": 4,
+     "threes": 2,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "min": 34
+    }
+   }
+  },
+  "2026-11-29|LAC at GSW": {
+   "espnId": "401910059",
+   "status": "final",
+   "period": 4,
+   "clock": "0.0",
+   "detail": "Final",
+   "home": "GSW",
+   "away": "LAC",
+   "homeScore": 105,
+   "awayScore": 103,
+   "players": {
+    "Brandon Ingram": {
+     "pts": 8,
+     "reb": 7,
+     "ast": 4,
+     "threes": 0,
+     "stl": 1,
+     "blk": 1,
+     "to": 2,
+     "min": 30
+    },
+    "Derrick Jones Jr.": {
+     "pts": 16,
+     "reb": 7,
+     "ast": 2,
+     "threes": 1,
+     "stl": 3,
+     "blk": 0,
+     "to": 1,
+     "min": 26
+    },
+    "Rui Hachimura": {
+     "pts": 19,
+     "reb": 7,
+     "ast": 2,
+     "threes": 3,
+     "stl": 2,
+     "blk": 0,
+     "to": 1,
+     "min": 33
+    },
+    "Brook Lopez": {
+     "pts": 14,
+     "reb": 6,
+     "ast": 3,
+     "threes": 1,
+     "stl": 1,
+     "blk": 1,
+     "to": 0,
+     "min": 28
+    },
+    "Darius Garland": {
+     "pts": 10,
+     "reb": 1,
+     "ast": 8,
+     "threes": 1,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 34
+    },
+    "Isaiah Jackson": {
+     "pts": 11,
+     "reb": 4,
+     "ast": 2,
+     "threes": 1,
+     "stl": 1,
+     "blk": 0,
+     "to": 2,
+     "min": 17
+    },
+    "Kris Dunn": {
+     "pts": 9,
+     "reb": 2,
+     "ast": 3,
+     "threes": 1,
+     "stl": 2,
+     "blk": 0,
+     "to": 0,
+     "min": 21
+    },
+    "Max Strus": {
+     "pts": 12,
+     "reb": 3,
+     "ast": 4,
+     "threes": 4,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 25
+    },
+    "Kobe Sanders": {
+     "pts": 0,
+     "reb": 2,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 6
+    },
+    "Keaton Wagler": {
+     "pts": 4,
+     "reb": 2,
+     "ast": 4,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 3,
+     "min": 19
+    },
+    "Draymond Green": {
+     "pts": 6,
+     "reb": 5,
+     "ast": 2,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 4,
+     "min": 26
+    },
+    "Yaxel Lendeborg": {
+     "pts": 26,
+     "reb": 8,
+     "ast": 6,
+     "threes": 3,
+     "stl": 0,
+     "blk": 0,
+     "to": 4,
+     "min": 38
+    },
+    "Charles Bassey": {
+     "pts": 17,
+     "reb": 12,
+     "ast": 0,
+     "threes": 0,
+     "stl": 1,
+     "blk": 1,
+     "to": 3,
+     "min": 23
+    },
+    "De'Anthony Melton": {
+     "pts": 3,
+     "reb": 6,
+     "ast": 9,
+     "threes": 1,
+     "stl": 2,
+     "blk": 1,
+     "to": 0,
+     "min": 30
+    },
+    "Brandin Podziemski": {
+     "pts": 24,
+     "reb": 2,
+     "ast": 2,
+     "threes": 5,
+     "stl": 0,
+     "blk": 0,
+     "to": 3,
+     "min": 34
+    },
+    "Georges Niang": {
+     "pts": 9,
+     "reb": 4,
+     "ast": 2,
+     "threes": 3,
+     "stl": 2,
+     "blk": 0,
+     "to": 0,
+     "min": 20
+    },
+    "Gui Santos": {
+     "pts": 4,
+     "reb": 0,
+     "ast": 2,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 17
+    },
+    "Al Horford": {
+     "pts": 2,
+     "reb": 7,
+     "ast": 1,
+     "threes": 0,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "min": 16
+    },
+    "Gary Payton II": {
+     "pts": 2,
+     "reb": 1,
+     "ast": 1,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 12
+    },
+    "Brandon Williams": {
+     "pts": 9,
+     "reb": 3,
+     "ast": 5,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 14
+    },
+    "Will Richard": {
+     "pts": 3,
+     "reb": 2,
+     "ast": 1,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 9
+    }
+   }
+  },
+  "2026-11-29|MIN at SAC": {
+   "espnId": "401910060",
+   "status": "inprogress",
+   "period": 3,
+   "clock": "1:15",
+   "detail": "1:15 - 3rd",
+   "home": "SAC",
+   "away": "MIN",
+   "homeScore": 67,
+   "awayScore": 80,
+   "players": {
+    "Jaden McDaniels": {
+     "pts": 4,
+     "reb": 3,
+     "ast": 2,
+     "threes": 0,
+     "stl": 2,
+     "blk": 1,
+     "to": 3,
+     "min": 21
+    },
+    "Jonathan Kuminga": {
+     "pts": 11,
+     "reb": 4,
+     "ast": 1,
+     "threes": 1,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 24
+    },
+    "Rudy Gobert": {
+     "pts": 9,
+     "reb": 9,
+     "ast": 1,
+     "threes": 0,
+     "stl": 0,
+     "blk": 1,
+     "to": 1,
+     "min": 18
+    },
+    "Ayo Dosunmu": {
+     "pts": 21,
+     "reb": 5,
+     "ast": 4,
+     "threes": 3,
+     "stl": 2,
+     "blk": 0,
+     "to": 1,
+     "min": 26
+    },
+    "Terrence Shannon Jr.": {
+     "pts": 10,
+     "reb": 3,
+     "ast": 2,
+     "threes": 1,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 24
+    },
+    "Trey Lyles": {
+     "pts": 7,
+     "reb": 5,
+     "ast": 2,
+     "threes": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 15
+    },
+    "Joan Beringer": {
+     "pts": 1,
+     "reb": 3,
+     "ast": 2,
+     "threes": 0,
+     "stl": 1,
+     "blk": 1,
+     "to": 1,
+     "min": 17
+    },
+    "Bones Hyland": {
+     "pts": 10,
+     "reb": 3,
+     "ast": 3,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 17
+    },
+    "Zyon Pullin": {
+     "pts": 7,
+     "reb": 2,
+     "ast": 2,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 11
+    },
+    "Domantas Sabonis": {
+     "pts": 6,
+     "reb": 11,
+     "ast": 1,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 2,
+     "min": 22
+    },
+    "De'Andre Hunter": {
+     "pts": 4,
+     "reb": 2,
+     "ast": 1,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 23
+    },
+    "Keegan Murray": {
+     "pts": 2,
+     "reb": 2,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 18
+    },
+    "Emanuel Sharp": {
+     "pts": 2,
+     "reb": 2,
+     "ast": 2,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "min": 18
+    },
+    "Darius Acuff Jr.": {
+     "pts": 27,
+     "reb": 5,
+     "ast": 4,
+     "threes": 2,
+     "stl": 0,
+     "blk": 1,
+     "to": 3,
+     "min": 26
+    },
+    "Leaky Black": {
+     "pts": 0,
+     "reb": 5,
+     "ast": 1,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 17
+    },
+    "Precious Achiuwa": {
+     "pts": 11,
+     "reb": 3,
+     "ast": 0,
+     "threes": 1,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 11
+    },
+    "Dylan Cardwell": {
+     "pts": 2,
+     "reb": 3,
+     "ast": 0,
+     "threes": 0,
+     "stl": 0,
+     "blk": 2,
+     "to": 1,
+     "min": 12
+    },
+    "Gabe Vincent": {
+     "pts": 3,
+     "reb": 0,
+     "ast": 0,
+     "threes": 1,
+     "stl": 2,
+     "blk": 0,
+     "to": 0,
+     "min": 11
+    },
+    "Malik Monk": {
+     "pts": 10,
+     "reb": 2,
+     "ast": 1,
+     "threes": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 13
+    }
+   }
+  }
+ }
 }
