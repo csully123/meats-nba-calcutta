@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-11-30T21:15:44Z",
- "count": 64,
+ "backedUpAt": "2026-12-02T05:41:14Z",
+ "count": 68,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -630,6 +630,82 @@
    "stake": 43.45,
    "status": "win"
   },
+  "ADAoBDiEP0I0ykQIoWy0": {
+   "_updated": "2026-12-02T04:31:24.714121Z",
+   "boost": null,
+   "createdAt": "2026-12-01T21:24:06.354Z",
+   "eventID": "afiBrs2hSL3qv2FnKtJ0",
+   "game": "NYK at CHI",
+   "gameDate": "2026-12-01",
+   "gameStart": "2026-12-02T01:00:00.000Z",
+   "legResults": [
+    "loss",
+    "win",
+    "loss"
+   ],
+   "legs": [
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "all",
+     "line": 228.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -205,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "short": "Game Under 228.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "JALEN_BRUNSON_1_NBA",
+     "line": 29.5,
+     "name": "Jalen Brunson Points",
+     "oddID": "points-JALEN_BRUNSON_1_NBA-game-ou-under",
+     "odds": -190,
+     "opposing": "points-JALEN_BRUNSON_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "JALEN_BRUNSON_1_NBA",
+     "short": "Jalen Brunson Points Under 29.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "NYK"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "MATAS_BUZELIS_1_NBA",
+     "line": 19.5,
+     "name": "Matas Buzelis Points",
+     "oddID": "points-MATAS_BUZELIS_1_NBA-game-ou-under",
+     "odds": -220,
+     "opposing": "points-MATAS_BUZELIS_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "MATAS_BUZELIS_1_NBA",
+     "short": "Matas Buzelis Points Under 19.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "CHI"
+    }
+   ],
+   "net": -17,
+   "payout": 0,
+   "placedAt": "2026-12-01T21:24:04.512Z",
+   "player": "Beekie",
+   "series": null,
+   "settledAt": "2026-12-02T04:31:24Z",
+   "stage": "regular",
+   "stake": 17,
+   "status": "loss"
+  },
   "BKvYu8SFxWa50myUvgyh": {
    "_updated": "2026-11-20T08:28:26.833771Z",
    "boost": null,
@@ -1255,6 +1331,46 @@
    "stake": 5,
    "status": "loss"
   },
+  "IYAa4x6vPePuj9Eyfi8u": {
+   "_updated": "2026-12-01T04:09:21.997277Z",
+   "boost": null,
+   "createdAt": "2026-11-30T22:39:18.815Z",
+   "eventID": "hpPCysgWMN6znVSytZbF",
+   "game": "SAS at MIL",
+   "gameDate": "2026-11-30",
+   "gameStart": "2026-12-01T01:00:00.000Z",
+   "legResults": [
+    "win"
+   ],
+   "legs": [
+    {
+     "alt": true,
+     "betType": "sp",
+     "book": "fanduel",
+     "entity": "home",
+     "line": 24.5,
+     "name": "Spread",
+     "oddID": "points-home-game-sp-home",
+     "odds": -450,
+     "opposing": "points-away-game-sp-away",
+     "period": "game",
+     "player": null,
+     "short": "MIL +24.5 (alt)",
+     "side": "home",
+     "stat": "points",
+     "team": "MIL"
+    }
+   ],
+   "net": 14.58,
+   "payout": 80.19,
+   "placedAt": "2026-11-30T22:39:18.344Z",
+   "player": "Kev",
+   "series": null,
+   "settledAt": "2026-12-01T04:09:21Z",
+   "stage": "regular",
+   "stake": 65.61,
+   "status": "win"
+  },
   "J9k87g3xl2d9G7qHXpYG": {
    "_updated": "2026-11-08T08:12:24.900241Z",
    "boost": null,
@@ -1452,7 +1568,7 @@
    "status": "win"
   },
   "MUowocMFtiS8k5eaYFPh": {
-   "_updated": "2026-11-30T17:31:01.875471Z",
+   "_updated": "2026-12-01T04:09:22.236469Z",
    "boost": {
     "id": "week:2026-11-30",
     "label": "1.5x weekly",
@@ -1463,6 +1579,11 @@
    "game": "BOS at DAL",
    "gameDate": "2026-11-30",
    "gameStart": "2026-12-01T01:00:00.000Z",
+   "legResults": [
+    "win",
+    "win",
+    "loss"
+   ],
    "legs": [
     {
      "alt": true,
@@ -1516,15 +1637,15 @@
      "team": ""
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -20,
+   "payout": 0,
    "placedAt": "2026-11-30T17:30:59.703Z",
    "player": "Beekie",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-01T04:09:21Z",
    "stage": "regular",
    "stake": 20,
-   "status": "open"
+   "status": "loss"
   },
   "MpflacxAoRuzbpjSK4oL": {
    "_updated": "2026-11-12T08:25:49.846273Z",
@@ -2538,6 +2659,43 @@
    "stake": 30,
    "status": "win"
   },
+  "ZfvY2132yjQsYw2Bd0K1": {
+   "_updated": "2026-12-02T02:27:39.677824Z",
+   "boost": null,
+   "createdAt": "2026-12-02T02:27:39.616Z",
+   "eventID": "p61AqoqXxuPdLp3bVxMe",
+   "game": "MIN at POR",
+   "gameDate": "2026-12-01",
+   "gameStart": "2026-12-02T04:00:00.000Z",
+   "legs": [
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "DONOVAN_CLINGAN_1_NBA",
+     "line": 0.5,
+     "name": "Donovan Clingan Blocks",
+     "oddID": "blocks-DONOVAN_CLINGAN_1_NBA-game-ou-over",
+     "odds": -850,
+     "opposing": "blocks-DONOVAN_CLINGAN_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "DONOVAN_CLINGAN_1_NBA",
+     "short": "Donovan Clingan Blocks Over 0.5 (alt)",
+     "side": "over",
+     "stat": "blocks",
+     "team": "POR"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2026-12-02T02:27:38.584Z",
+   "player": "Kev",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 69.26,
+   "status": "open"
+  },
   "a8IefjmX7Mh9mDQB6wtx": {
    "_updated": "2026-11-10T08:25:16.114287Z",
    "boost": {
@@ -2837,7 +2995,7 @@
    "status": "win"
   },
   "eRpIv1kXkpfsB1Av0Zxz": {
-   "_updated": "2026-11-30T17:06:18.455804Z",
+   "_updated": "2026-12-01T04:09:22.378588Z",
    "boost": {
     "id": "week:2026-11-30",
     "label": "1.5x weekly",
@@ -2848,6 +3006,10 @@
    "game": "DEN at DET",
    "gameDate": "2026-11-30",
    "gameStart": "2026-12-01T00:00:00.000Z",
+   "legResults": [
+    "win",
+    "win"
+   ],
    "legs": [
     {
      "alt": true,
@@ -2884,15 +3046,15 @@
      "team": "DET"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": 21.84,
+   "payout": 51.84,
    "placedAt": "2026-11-30T17:06:18.009Z",
    "player": "Mio",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-01T04:09:21Z",
    "stage": "regular",
    "stake": 30,
-   "status": "open"
+   "status": "win"
   },
   "fAMIch9LTpaRn74Td13g": {
    "_updated": "2026-11-19T08:32:22.620469Z",
@@ -3225,6 +3387,64 @@
    "settledAt": "2026-11-24T05:14:16Z",
    "stage": "regular",
    "stake": 20,
+   "status": "win"
+  },
+  "ktJwsCz5OB7bRPWAtik5": {
+   "_updated": "2026-12-01T04:09:22.530836Z",
+   "boost": null,
+   "createdAt": "2026-11-30T22:36:57.435Z",
+   "eventID": "J26hpRLR0sW2XQvjGaxO",
+   "game": "WAS at CHA",
+   "gameDate": "2026-11-30",
+   "gameStart": "2026-12-01T00:00:00.000Z",
+   "legResults": [
+    "win",
+    "win"
+   ],
+   "legs": [
+    {
+     "alt": true,
+     "betType": "sp",
+     "book": "fanduel",
+     "entity": "away",
+     "line": 12.5,
+     "name": "Spread",
+     "oddID": "points-away-game-sp-away",
+     "odds": -385,
+     "opposing": "points-home-game-sp-home",
+     "period": "game",
+     "player": null,
+     "short": "WAS +12.5 (alt)",
+     "side": "away",
+     "stat": "points",
+     "team": "WAS"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "ANTHONY_DAVIS_1_NBA",
+     "line": 27.5,
+     "name": "Anthony Davis Pts + Reb + Ast",
+     "oddID": "points+rebounds+assists-ANTHONY_DAVIS_1_NBA-game-ou-over",
+     "odds": -450,
+     "opposing": "points+rebounds+assists-ANTHONY_DAVIS_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "ANTHONY_DAVIS_1_NBA",
+     "short": "Anthony Davis Pts + Reb + Ast Over 27.5 (alt)",
+     "side": "over",
+     "stat": "points+rebounds+assists",
+     "team": "WAS"
+    }
+   ],
+   "net": 21.58,
+   "payout": 61.58,
+   "placedAt": "2026-11-30T22:36:56.420Z",
+   "player": "Mio",
+   "series": null,
+   "settledAt": "2026-12-01T04:09:21Z",
+   "stage": "regular",
+   "stake": 40,
    "status": "win"
   },
   "lAHjwGT829bONaYTtAwZ": {
