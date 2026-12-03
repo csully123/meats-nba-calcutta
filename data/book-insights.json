@@ -2822,6 +2822,115 @@
     "why": "This is the cleanest usage play on the board. LaVine is out, and Acuff, already at 37 minutes and a 36.8% usage rate, has scored 28.3 a game over his last three. Phoenix is on a back-to-back after scoring 94 at home, ranks 26th in opponent three-point percentage, and has lost four straight. The line sits barely above his recent form, and the market has not priced in the shots LaVine leaves behind."
    },
    "updated": "2026-12-02T13:54:33Z"
+  },
+  "2026-12-03": {
+   "single": {
+    "eventID": "EszZktiCexA6CoZyCfPG",
+    "oddID": "points-home-game-sp-home",
+    "line": 4.5,
+    "odds": -118,
+    "label": "Bulls +4.5",
+    "team": "CHI",
+    "why": "This is the clearest mispricing on the board. Cleveland's net rating is -0.4 and Chicago's -3.1, a gap smaller than home court, yet the Cavaliers are laying 4.5 on the road where they are 2-6. Chicago has won four straight and plays the league's fastest pace against the 27th-ranked defense, which is still without Mobley, and Harden is fighting an illness. Take the points with the hotter home team."
+   },
+   "parlay": {
+    "eventID": "nFS6tjCvI1ObSWP5E7dd",
+    "legs": [
+     {
+      "oddID": "points-home-game-sp-home",
+      "line": -6.5,
+      "odds": -200,
+      "label": "Blazers -6.5 (alt)"
+     },
+     {
+      "oddID": "points-away-game-ou-under",
+      "line": 106.5,
+      "odds": -104,
+      "label": "Jazz under 106.5 points"
+     },
+     {
+      "oddID": "rebounds-DONOVAN_CLINGAN_1_NBA-game-ou-over",
+      "line": 11.5,
+      "odds": -138,
+      "label": "Clingan over 11.5 rebounds"
+     }
+    ],
+    "price": 407,
+    "why": "One script: Portland's defense, 7th in rating and 4th in opponent eFG, smothers a Utah offense that ranks 28th and has lost Markkanen and Jaren Jackson Jr. The Jazz scored 90 in the first meeting and turn it over at a bottom-three rate, so the Blazers pull away at home while Utah stays under 106.5. Clingan has 12 or more rebounds in three straight, and with Utah's bigs out the glass is his."
+   },
+   "updated": "2026-12-03T13:50:06Z",
+   "personal": {
+    "Kev": {
+     "eventID": "kiC0R8DC3mrtMnstbWGz",
+     "legs": [
+      {
+       "oddID": "points-away-game-sp-away",
+       "line": 14.5,
+       "odds": -192,
+       "label": "Wizards +14.5 (alt)"
+      }
+     ],
+     "price": -192,
+     "why": "A road side with the number bought up is your bread and butter, and your alt legs are 5-2. Miami's last three wins came by 3, 5 and 5, Washington has an extra day of rest, and the Wizards are in their second game under a new coach. Taking 14.5 instead of 10.5 means Miami has to win by 15 to beat you."
+    },
+    "Beekie": {
+     "eventID": "EszZktiCexA6CoZyCfPG",
+     "legs": [
+      {
+       "oddID": "points-JOSH_GIDDEY_1_NBA-game-ou-under",
+       "line": 16.5,
+       "odds": -260,
+       "label": "Giddey under 16.5 points (alt)"
+      },
+      {
+       "oddID": "points-ISAAC_OKORO_1_NBA-game-ou-under",
+       "line": 10.5,
+       "odds": -180,
+       "label": "Okoro under 10.5 points (alt)"
+      },
+      {
+       "oddID": "points-BUDDY_HIELD_1_NBA-game-ou-under",
+       "line": 13.5,
+       "odds": -128,
+       "label": "Hield under 13.5 points"
+      }
+     ],
+     "price": 284,
+     "why": "Points unders on safer alt numbers are your winning leg type, and totals have been the drag, so this is all points props and no total, priced in your underdog band rather than the long shots that are 0-8. Giddey has scored 4, 12 and 6 his last three, Okoro has averaged 5.3, and Hield is a pass-first role player tonight in a game run by Buzelis and Smith."
+    },
+    "Mio": {
+     "eventID": "EszZktiCexA6CoZyCfPG",
+     "legs": [
+      {
+       "oddID": "points-home-game-sp-home",
+       "line": 8.5,
+       "odds": -210,
+       "label": "Bulls +8.5 (alt)"
+      },
+      {
+       "oddID": "points+rebounds+assists-MATAS_BUZELIS_1_NBA-game-ou-over",
+       "line": 24.5,
+       "odds": -186,
+       "label": "Buzelis over 24.5 PRA (alt)"
+      }
+     ],
+     "price": 127,
+     "why": "Two legs, alt numbers bought safe, an underdog side and a PRA over: this is exactly your formula, and you are 10-0 backing dogs. Chicago has won four straight and Cleveland is 2-6 on the road with a 27th-ranked defense. With Powell out, Buzelis has put up 29, 29 and 34 PRA his last three."
+    },
+    "Sulliver": {
+     "eventID": "EszZktiCexA6CoZyCfPG",
+     "legs": [
+      {
+       "oddID": "points-DONOVAN_MITCHELL_1_NBA-game-ou-over",
+       "line": 24.5,
+       "odds": -235,
+       "label": "Mitchell over 24.5 points (alt)"
+      }
+     ],
+     "price": -235,
+     "why": "You love star overs, but the plus-money ones keep missing, so here is the same idea at a shorter price. Mitchell has scored 30, 27 and 27 his last three, Harden is fighting an illness, and Chicago ranks 26th in defensive rating while playing the fastest pace in the league. Twenty-five gets there."
+    }
+   }
   }
  },
  "games": {
@@ -20560,28 +20669,288 @@
     "why": "Washington ranks 28th in offensive rating and fell to a 97.0 rating over its last three, scoring 75, 111 and 101. Now it plays on a back-to-back after landing around 1:20 am, its fourth game in six nights, against the league's top defense by opponent eFG."
    },
    "updated": "2026-11-12T13:51:05Z"
+  },
+  "kiC0R8DC3mrtMnstbWGz": {
+   "date": "2026-12-03",
+   "away": "WAS",
+   "home": "MIA",
+   "blurb": "Miami (13-7) has won three straight, but all by five or fewer, the latest 105-100 over Atlanta with Giannis scoring 27. Washington (7-14) has lost three in a row, fell 115-103 at Charlotte in Adam Caporn's debut after Brian Keefe was fired, per the AP. The Heat play the 3rd-fastest pace with the 6th-best offense, and Washington ranks 25th on defense and 26th on the defensive glass. The Wizards do get two days off to Miami's one. The 10.5 spread and 231.5 total lean Miami, though the close finishes argue for an alt number.",
+   "angles": [
+    "MIA last three wins by 3, 5 and 5",
+    "WAS 26th in defensive rebounding",
+    "MIA 3rd in pace, 6th in offense",
+    "WAS 2 days rest, MIA 1",
+    "Interim coach Caporn's 2nd game"
+   ],
+   "injuries": [
+    {
+     "team": "WAS",
+     "player": "Tristan Vukcevic",
+     "status": "Out",
+     "stats": "Backup big",
+     "impact": "Low",
+     "note": "A hip injury keeps him out, thinning Washington's frontcourt depth behind Davis and Sarr."
+    }
+   ],
+   "single": {
+    "oddID": "rebounds-GIANNIS_ANTETOKOUNMPO_1_NBA-game-ou-over",
+    "line": 12.5,
+    "odds": -125,
+    "label": "Giannis over 12.5 rebounds",
+    "team": "MIA",
+    "why": "Giannis averages 13.3 rebounds this season and grabbed 23 a week ago. Washington ranks 26th in defensive rebounding and 28th on the offensive glass, and Miami plays the 3rd-fastest pace, so there are more misses to chase against a front line without Vukcevic."
+   },
+   "parlay": {
+    "legs": [
+     {
+      "oddID": "points-home-game-sp-home",
+      "line": -6.5,
+      "odds": -186,
+      "label": "Heat -6.5 (alt)"
+     },
+     {
+      "oddID": "rebounds-GIANNIS_ANTETOKOUNMPO_1_NBA-game-ou-over",
+      "line": 11.5,
+      "odds": -192,
+      "label": "Giannis over 11.5 rebounds (alt)"
+     },
+     {
+      "oddID": "points-home-game-ou-over",
+      "line": 116.5,
+      "odds": -198,
+      "label": "Heat over 116.5 points (alt)"
+     }
+    ],
+    "price": 252,
+    "why": "Miami's pace and 6th-ranked offense run a 25th-ranked Wizards defense out of the gym, with Giannis owning a glass Washington ranks 26th in defending. The alt spread covers the tight finishes Miami keeps playing, and the Heat clearing 116.5 is the same blowout script."
+   },
+   "updated": "2026-12-03T13:50:06Z"
+  },
+  "EszZktiCexA6CoZyCfPG": {
+   "date": "2026-12-03",
+   "away": "CLE",
+   "home": "CHI",
+   "blurb": "Chicago (8-12) has won four straight, including a 123-117 comeback over the Knicks on Tuesday, and is 7-3 in its last ten, per Field Level Media. Cleveland (9-12) has lost four in a row, the last a 124-107 home loss to Indiana, and is 2-6 on the road. The Bulls play the league's fastest pace, Cleveland ranks 27th in defensive rating, and both defenses sit in the bottom five. Even rest. The market makes Cleveland a 4.5-point road favorite, more than the ratings support, so the lean is Chicago, with the 237.5 total already priced for the shootout.",
+   "angles": [
+    "CHI won 4 straight, CLE lost 4",
+    "CHI 1st in pace",
+    "CLE 27th in defensive rating",
+    "CLE 2-6 on the road",
+    "Harden illness, Mobley still out"
+   ],
+   "injuries": [
+    {
+     "team": "CLE",
+     "player": "James Harden",
+     "status": "Questionable",
+     "stats": "19.3 pts, 6.3 ast this season",
+     "impact": "High",
+     "note": "An illness kept him out Tuesday; without him Mitchell carries even more of the creation load."
+    },
+    {
+     "team": "CLE",
+     "player": "Evan Mobley",
+     "status": "Out",
+     "stats": "Starting big",
+     "impact": "High",
+     "note": "A sprained big toe has cost him nine straight games, and Cleveland's defense has sunk to 27th without him."
+    },
+    {
+     "team": "CLE",
+     "player": "Nae'Qwan Tomlin",
+     "status": "Out",
+     "impact": "Low",
+     "note": "A back injury that showed no improvement on re-evaluation; frontcourt depth only."
+    },
+    {
+     "team": "CHI",
+     "player": "Norman Powell",
+     "status": "Out",
+     "stats": "Bulls leading scorer",
+     "impact": "High",
+     "note": "A hamstring strain sidelines him a sixth straight game, pushing shots to Buzelis and Jalen Smith."
+    },
+    {
+     "team": "CHI",
+     "player": "Leonard Miller",
+     "status": "Questionable",
+     "impact": "Low",
+     "note": "A hamstring issue; he is a reserve forward."
+    },
+    {
+     "team": "CHI",
+     "player": "Caleb Wilson",
+     "status": "Out",
+     "impact": "Medium",
+     "note": "A hand injury keeps the rookie forward out until mid-December."
+    }
+   ],
+   "single": {
+    "oddID": "points-home-game-sp-home",
+    "line": 4.5,
+    "odds": -118,
+    "label": "Bulls +4.5",
+    "team": "CHI",
+    "why": "Cleveland is only 0.4 points per 100 better than even and Chicago -3.1, a gap smaller than home court, yet the Cavs lay 4.5 on the road. Chicago has won four straight, and Cleveland is 2-6 away with the 27th-ranked defense and Mobley out."
+   },
+   "parlay": {
+    "legs": [
+     {
+      "oddID": "points-home-game-sp-home",
+      "line": 4.5,
+      "odds": -118,
+      "label": "Bulls +4.5"
+     },
+     {
+      "oddID": "points-MATAS_BUZELIS_1_NBA-game-ou-over",
+      "line": 19.5,
+      "odds": -106,
+      "label": "Buzelis over 19.5 points"
+     },
+     {
+      "oddID": "assists-JOSH_GIDDEY_1_NBA-game-ou-over",
+      "line": 9.5,
+      "odds": -144,
+      "label": "Giddey over 9.5 assists"
+     }
+    ],
+    "price": 508,
+    "why": "Chicago's league-leading pace keeps it close against a Cleveland defense ranked 27th. With Powell out, Buzelis has scored 22, 24 and 26 his last three, and Giddey has dished 11 and 12 in two of his last three while Cleveland forces the fewest turnovers in the league."
+   },
+   "updated": "2026-12-03T13:50:06Z"
+  },
+  "nFS6tjCvI1ObSWP5E7dd": {
+   "date": "2026-12-03",
+   "away": "UTA",
+   "home": "POR",
+   "blurb": "Portland (14-7) had a four-game win streak snapped by Minnesota, 113-104, on Tuesday. Utah (5-17) has won two straight, including 114-110 at Golden State. The Blazers rank 7th in defensive rating and 4th in opponent eFG, while Utah is 28th in offensive rating and turns it over more than almost anyone. Lillard sits again with calf tightness, per Hoops Rumors, so Ja Morant, back from a 15-game absence, and Avdija carry the ball. Portland won the first meeting 112-90. The 10.5 spread and 224.5 total point to a Portland grind, and the lean is the Jazz under.",
+   "angles": [
+    "UTA 28th in offensive rating",
+    "POR 4th in opponent eFG",
+    "Lillard out, Morant back from hamstring",
+    "Markkanen and Jackson Jr. out for UTA",
+    "POR won first meeting 112-90"
+   ],
+   "injuries": [
+    {
+     "team": "POR",
+     "player": "Damian Lillard",
+     "status": "Out",
+     "impact": "High",
+     "note": "Right calf tightness costs him a fourth game, leaving the backcourt to Morant and Holiday."
+    },
+    {
+     "team": "POR",
+     "player": "Shaedon Sharpe",
+     "status": "Out",
+     "impact": "High",
+     "note": "A torn meniscus sidelines him until March, removing a starting wing scorer."
+    },
+    {
+     "team": "POR",
+     "player": "Yang Hansen",
+     "status": "Out",
+     "impact": "Low",
+     "note": "An ankle injury takes away a backup center."
+    },
+    {
+     "team": "POR",
+     "player": "Robert Williams III",
+     "status": "Questionable",
+     "impact": "Medium",
+     "note": "Illness kept him out Tuesday; Portland loses rim protection off the bench without him."
+    },
+    {
+     "team": "POR",
+     "player": "Vit Krejci",
+     "status": "Out",
+     "impact": "Low",
+     "note": "Recovering from ankle surgery; wing depth."
+    },
+    {
+     "team": "UTA",
+     "player": "Lauri Markkanen",
+     "status": "Out",
+     "impact": "High",
+     "note": "A fractured right hand removes Utah's best scorer until January."
+    },
+    {
+     "team": "UTA",
+     "player": "Jaren Jackson Jr.",
+     "status": "Out",
+     "impact": "High",
+     "note": "A torn MCL keeps Utah's top big and shot blocker out until mid-December."
+    },
+    {
+     "team": "UTA",
+     "player": "Josh Green",
+     "status": "Out",
+     "impact": "Low",
+     "note": "An ankle injury from Tuesday; wing depth."
+    },
+    {
+     "team": "UTA",
+     "player": "Svi Mykhailiuk",
+     "status": "Out",
+     "impact": "Low",
+     "note": "A calf injury; bench shooting."
+    }
+   ],
+   "single": {
+    "oddID": "points-away-game-ou-under",
+    "line": 106.5,
+    "odds": -104,
+    "label": "Jazz under 106.5 points",
+    "team": "",
+    "why": "Utah ranks 28th in offensive rating and 28th in turnover rate, now without Markkanen, against a Portland defense 7th in rating and 4th in opponent eFG. The Jazz scored 90 in the first meeting."
+   },
+   "parlay": {
+    "legs": [
+     {
+      "oddID": "points-home-game-sp-home",
+      "line": -6.5,
+      "odds": -200,
+      "label": "Blazers -6.5 (alt)"
+     },
+     {
+      "oddID": "points-away-game-ou-under",
+      "line": 106.5,
+      "odds": -104,
+      "label": "Jazz under 106.5 points"
+     },
+     {
+      "oddID": "rebounds-DONOVAN_CLINGAN_1_NBA-game-ou-over",
+      "line": 11.5,
+      "odds": -138,
+      "label": "Clingan over 11.5 rebounds"
+     }
+    ],
+    "price": 407,
+    "why": "Portland's 7th-ranked defense chokes a Jazz offense ranked 28th and missing Markkanen, and the Blazers win by margin at home. Clingan has 12, 13 and 13 boards his last three and Utah is without Jaren Jackson Jr., so the glass is his in a low-scoring game."
+   },
+   "updated": "2026-12-03T13:50:06Z"
   }
  },
  "players": {
   "Beekie": {
-   "settled": 17,
-   "text": "Beekie only plays parlays: 17 of them, all about three legs, all points props and totals, and only 4-13. Even so, the boosts that hit have him up $360, the second-best net in the group. The leg record tells the story. Points props are 17-17 and alt legs bought to safer numbers are 18-9, but totals are 5-12, and the long-shot slips at +300 or more are 0-8. He leans hard to unders (24 of 34 props) and on guards like Booker and Mitchell, at small $11 stakes, and has never copied Claude. He is a lottery-ticket prop parlayer whose boosts carry the bankroll.",
-   "updated": "2026-12-02T13:54:33Z"
+   "text": "Beekie only plays parlays: 18 of them, three legs each, built from points props and totals, and just 5-13. Boosts still have him up $399, second in the group. The legs explain it. Points props are 19-17 and alt legs bought to safer numbers are 21-9, but totals are 6-12, and slips at +300 or longer are 0-8 against 5-5 in the +131 to +300 band. He leans hard to unders (26 of 36 props, 13 of 18 totals), splits guards and forwards, and loves Booker and Mitchell at $11 stakes. Never copies Claude. A lottery-ticket prop parlayer whose boosts carry the bankroll.",
+   "settled": 18,
+   "updated": "2026-12-03T13:50:32Z"
   },
   "Kev": {
-   "settled": 13,
-   "text": "Kev is the road-spread grinder: 11 of his 13 settled bets are singles (8-3), and spreads make up most of his legs at 7-3, with 10 of 12 sides on the away team. He lives near even money (7-4) and backs favorites more than dogs (6-2 vs 3-1). Every alt leg he has played bought a safer number, and those are 4-1, while all five weekly boosts went on spreads or a moneyline (3-2). He sticks to steady $36 stakes, a few hours before tip, and has copied Claude twice. At 9-4 and +77, it is working: a grinder who buys safety.",
-   "updated": "2026-12-02T13:54:33Z"
+   "text": "Kev is the road-spread grinder: 13 of his 15 settled bets are singles (9-4), spreads are 11 of his legs at 7-4, and 10 of 13 sides were on the away team. He lives near even money (7-5) and is 3-0 when he lays a heavy price. Every alt leg bought a safer number, and those are 5-2. All six weekly boosts went on spreads or a moneyline, and they are only 3-3. Steady $40 stakes, about five hours before tip, and he has copied Claude twice. At 10-5 but just +$14, the wins are coming cheap: a grinder who buys safety.",
+   "settled": 15,
+   "updated": "2026-12-03T13:50:32Z"
   },
   "Mio": {
+   "text": "Mio is the sharpest in the group: 22-5 and +$485, almost all on two-leg parlays (21-5) built from alt lines bought to safer numbers. That is 51 alt legs at 44-6, and 47 of 53 legs hit overall. Most slips land between -131 and -199, where he is 16-2. He pairs PRA overs (props 22-3, all overs) with spreads (14-3), and totals are 7-0. He is 10-0 backing underdogs and 6-1 on boosted parlays. Memphis and Cameron Boozer are his regulars, stakes average $32, and the only real misses are two long shots. A safety-first alt-line parlay builder.",
    "settled": 27,
-   "text": "Mio is the sharpest in the group: 22-5 and +$485 on two-leg parlays (21-5) built almost entirely from alt lines bought to safer numbers. That is 51 alt legs at 44-6, and 47 of 53 legs hit overall. Most slips land around -131 to -199, where he is 16-2. He mixes PRA overs (props 22-3, every one an over) with spreads (14-3) and totals (7-0), and he is 10-0 on underdog sides. Boosts go on parlays at 6-1. He backs Memphis and rides Boozer props. The only misses are two long shots. He is a safety-first alt-line parlay builder.",
-   "updated": "2026-12-02T13:54:33Z"
+   "updated": "2026-12-03T13:50:32Z"
   },
   "Sulliver": {
+   "text": "Sulliver is a star-overs bettor still looking for his footing: 2-8 and down about $96. Every prop leg has been an over, mostly points on names like SGA, Giannis and Wemby, and those legs are 2-6. Singles are 2-5 and his three parlays are 0-3. Plus-money bets are 0-4, and alt lines are 0-3. Boosts are 1-3 at an average price of +249. He has copied Claude's pick of the day five times, half his slips, and bets early at small $16 stakes. The read: a star-overs bettor leaning on Claude, who needs shorter prices more than bigger names.",
    "settled": 10,
-   "text": "Sulliver is a star-overs bettor still looking for his footing: 2-8 and down about $96. Every prop leg has been an over, mostly points on names like SGA, Giannis and Wemby, and those legs are 2-6. His three parlays are 0-3. Singles have gone 2-5, and the plus-money and long-shot bets are 0-4. Alt lines are 0-3, and boosts are 1-3 at an average of +249. He has copied Claude's pick of the day five times, half his slips. The read: a star-overs bettor leaning on Claude, who needs shorter prices more than bigger names.",
-   "updated": "2026-12-02T13:54:33Z"
+   "updated": "2026-12-03T13:50:32Z"
   }
  },
  "results": {
@@ -24146,11 +24515,11 @@
  },
  "winOdds": {
   "odds": {
-   "Beekie": 56,
-   "Kev": 20,
-   "Mio": 12,
+   "Kev": 17,
+   "Beekie": 58,
+   "Mio": 13,
    "Sulliver": 12
   },
-  "updated": "2026-12-02T13:54:33Z"
+  "updated": "2026-12-03T13:50:32Z"
  }
 }
