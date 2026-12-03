@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-02T05:41:14Z",
- "count": 68,
+ "backedUpAt": "2026-12-03T10:07:50Z",
+ "count": 70,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -1371,6 +1371,50 @@
    "stake": 65.61,
    "status": "win"
   },
+  "Ii8QDaGG88yjiex2UKkt": {
+   "_updated": "2026-12-03T09:04:56.058054Z",
+   "boost": {
+    "id": "week:2026-11-30",
+    "label": "1.5x weekly",
+    "mult": 1.5
+   },
+   "createdAt": "2026-12-02T19:48:27.297Z",
+   "eventID": "QF6s84D4mBY8P5V2Tdr7",
+   "game": "IND at ATL",
+   "gameDate": "2026-12-02",
+   "gameStart": "2026-12-03T01:00:00.000Z",
+   "legResults": [
+    "loss"
+   ],
+   "legs": [
+    {
+     "alt": true,
+     "betType": "sp",
+     "book": "fanduel",
+     "entity": "home",
+     "line": -5.5,
+     "name": "Spread",
+     "oddID": "points-home-game-sp-home",
+     "odds": -122,
+     "opposing": "points-away-game-sp-away",
+     "period": "game",
+     "player": null,
+     "short": "ATL -5.5 (alt)",
+     "side": "home",
+     "stat": "points",
+     "team": "ATL"
+    }
+   ],
+   "net": -71.29,
+   "payout": 0,
+   "placedAt": "2026-12-02T19:48:26.280Z",
+   "player": "Kev",
+   "series": null,
+   "settledAt": "2026-12-03T09:04:55Z",
+   "stage": "regular",
+   "stake": 71.29,
+   "status": "loss"
+  },
   "J9k87g3xl2d9G7qHXpYG": {
    "_updated": "2026-11-08T08:12:24.900241Z",
    "boost": null,
@@ -2660,13 +2704,16 @@
    "status": "win"
   },
   "ZfvY2132yjQsYw2Bd0K1": {
-   "_updated": "2026-12-02T02:27:39.677824Z",
+   "_updated": "2026-12-02T10:46:27.307126Z",
    "boost": null,
    "createdAt": "2026-12-02T02:27:39.616Z",
    "eventID": "p61AqoqXxuPdLp3bVxMe",
    "game": "MIN at POR",
    "gameDate": "2026-12-01",
    "gameStart": "2026-12-02T04:00:00.000Z",
+   "legResults": [
+    "win"
+   ],
    "legs": [
     {
      "alt": true,
@@ -2686,15 +2733,15 @@
      "team": "POR"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": 8.14,
+   "payout": 77.4,
    "placedAt": "2026-12-02T02:27:38.584Z",
    "player": "Kev",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-02T10:46:27Z",
    "stage": "regular",
    "stake": 69.26,
-   "status": "open"
+   "status": "win"
   },
   "a8IefjmX7Mh9mDQB6wtx": {
    "_updated": "2026-11-10T08:25:16.114287Z",
@@ -3308,6 +3355,82 @@
    "stage": "regular",
    "stake": 5,
    "status": "loss"
+  },
+  "ivLRzkW9LyUWx6uX4w3l": {
+   "_updated": "2026-12-03T09:04:56.231530Z",
+   "boost": null,
+   "createdAt": "2026-12-02T22:29:59.416Z",
+   "eventID": "QXLBCHdYNmjPJcAvXiLF",
+   "game": "CHA at BOS",
+   "gameDate": "2026-12-02",
+   "gameStart": "2026-12-03T00:30:00.000Z",
+   "legResults": [
+    "win",
+    "win",
+    "win"
+   ],
+   "legs": [
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "all",
+     "line": 212.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -198,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "short": "Game Under 212.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "JAYSON_TATUM_1_NBA",
+     "line": 28.5,
+     "name": "Jayson Tatum Points",
+     "oddID": "points-JAYSON_TATUM_1_NBA-game-ou-under",
+     "odds": -200,
+     "opposing": "points-JAYSON_TATUM_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "JAYSON_TATUM_1_NBA",
+     "short": "Jayson Tatum Points Under 28.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "BOS"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "BRANDON_MILLER_1_NBA",
+     "line": 20.5,
+     "name": "Brandon Miller Points",
+     "oddID": "points-BRANDON_MILLER_1_NBA-game-ou-under",
+     "odds": -220,
+     "opposing": "points-BRANDON_MILLER_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "BRANDON_MILLER_1_NBA",
+     "short": "Brandon Miller Points Under 20.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "CHA"
+    }
+   ],
+   "net": 38.82,
+   "payout": 55.82,
+   "placedAt": "2026-12-02T22:29:57.225Z",
+   "player": "Beekie",
+   "series": null,
+   "settledAt": "2026-12-03T09:04:55Z",
+   "stage": "regular",
+   "stake": 17,
+   "status": "win"
   },
   "jNi8CJfxer9bQEHVonRz": {
    "_updated": "2026-11-24T05:14:16.450355Z",
