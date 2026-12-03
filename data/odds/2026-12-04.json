@@ -12210,7 +12210,7 @@
      "team": "DAL"
     }
    ],
-   "pulledAt": "2026-12-03T15:00:43Z",
+   "pulledAt": "2026-12-03T15:19:31Z",
    "start": "2026-12-05T02:30:00.000Z",
    "started": false
   },
@@ -15801,11 +15801,15 @@
      "line": null,
      "name": "LeBron James Double-double",
      "oddID": "doubleDouble-LEBRON_JAMES_1_NBA-game-yn-no",
-     "odds": -140,
+     "odds": -150,
      "opposing": "doubleDouble-LEBRON_JAMES_1_NBA-game-yn-yes",
      "period": "game",
      "player": "LEBRON_JAMES_1_NBA",
      "seen": [
+      [
+       null,
+       -150
+      ],
       [
        null,
        -140
@@ -21699,11 +21703,15 @@
      "line": null,
      "name": "Onyeka Okongwu Double-double",
      "oddID": "doubleDouble-ONYEKA_OKONGWU_1_NBA-game-yn-no",
-     "odds": -210,
+     "odds": -250,
      "opposing": "doubleDouble-ONYEKA_OKONGWU_1_NBA-game-yn-yes",
      "period": "game",
      "player": "ONYEKA_OKONGWU_1_NBA",
      "seen": [
+      [
+       null,
+       -250
+      ],
       [
        null,
        -210
@@ -25373,7 +25381,7 @@
      "team": "ATL"
     }
    ],
-   "pulledAt": "2026-12-03T15:00:43Z",
+   "pulledAt": "2026-12-03T15:19:31Z",
    "start": "2026-12-05T00:00:00.000Z",
    "started": false
   }
