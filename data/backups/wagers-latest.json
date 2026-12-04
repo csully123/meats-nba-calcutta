@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-03T10:07:50Z",
- "count": 70,
+ "backedUpAt": "2026-12-04T16:53:30Z",
+ "count": 71,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -2374,6 +2374,64 @@
    "stage": "regular",
    "stake": 5,
    "status": "loss"
+  },
+  "UN4NwXsQbZ1BIT24plbG": {
+   "_updated": "2026-12-04T10:35:52.978441Z",
+   "boost": null,
+   "createdAt": "2026-12-03T22:34:53.041Z",
+   "eventID": "kiC0R8DC3mrtMnstbWGz",
+   "game": "WAS at MIA",
+   "gameDate": "2026-12-03",
+   "gameStart": "2026-12-04T00:30:00.000Z",
+   "legResults": [
+    "win",
+    "win"
+   ],
+   "legs": [
+    {
+     "alt": true,
+     "betType": "sp",
+     "book": "fanduel",
+     "entity": "away",
+     "line": 19.5,
+     "name": "Spread",
+     "oddID": "points-away-game-sp-away",
+     "odds": -350,
+     "opposing": "points-home-game-sp-home",
+     "period": "game",
+     "player": null,
+     "short": "WAS +19.5 (alt)",
+     "side": "away",
+     "stat": "points",
+     "team": "WAS"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "ANTHONY_DAVIS_1_NBA",
+     "line": 27.5,
+     "name": "Anthony Davis Pts + Reb + Ast",
+     "oddID": "points+rebounds+assists-ANTHONY_DAVIS_1_NBA-game-ou-over",
+     "odds": -470,
+     "opposing": "points+rebounds+assists-ANTHONY_DAVIS_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "ANTHONY_DAVIS_1_NBA",
+     "short": "Anthony Davis Pts + Reb + Ast Over 27.5 (alt)",
+     "side": "over",
+     "stat": "points+rebounds+assists",
+     "team": "WAS"
+    }
+   ],
+   "net": 20.13,
+   "payout": 56.13,
+   "placedAt": "2026-12-03T22:34:51.960Z",
+   "player": "Mio",
+   "series": null,
+   "settledAt": "2026-12-04T10:35:52Z",
+   "stage": "regular",
+   "stake": 36,
+   "status": "win"
   },
   "UTKrTsVAa1J0x9Tv2Mvu": {
    "_updated": "2026-11-23T08:46:11.771827Z",
