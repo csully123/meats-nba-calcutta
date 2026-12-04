@@ -24,11 +24,15 @@
      "line": null,
      "name": "Moneyline",
      "oddID": "points-away-game-ml-away",
-     "odds": -146,
+     "odds": -148,
      "opposing": "points-home-game-ml-home",
      "period": "game",
      "player": null,
      "seen": [
+      [
+       null,
+       -148
+      ],
       [
        null,
        -146
@@ -48,7 +52,7 @@
      "line": null,
      "name": "Moneyline",
      "oddID": "points-home-game-ml-home",
-     "odds": 124,
+     "odds": 126,
      "opposing": "points-away-game-ml-away",
      "period": "game",
      "player": null,
@@ -56,6 +60,10 @@
       [
        null,
        124
+      ],
+      [
+       null,
+       126
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -2284,7 +2292,7 @@
      "line": null,
      "name": "Cade Cunningham First basket",
      "oddID": "firstBasket-CADE_CUNNINGHAM_1_NBA-game-yn-yes",
-     "odds": 650,
+     "odds": 700,
      "opposing": "firstBasket-CADE_CUNNINGHAM_1_NBA-game-yn-no",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
@@ -2292,6 +2300,10 @@
       [
        null,
        650
+      ],
+      [
+       null,
+       700
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -2428,11 +2440,15 @@
      "line": null,
      "name": "Neemias Queta First basket",
      "oddID": "firstBasket-NEEMIAS_QUETA_1_NBA-game-yn-yes",
-     "odds": 650,
+     "odds": 600,
      "opposing": "firstBasket-NEEMIAS_QUETA_1_NBA-game-yn-no",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
      "seen": [
+      [
+       null,
+       600
+      ],
       [
        null,
        650
@@ -2499,19 +2515,19 @@
       ],
       [
        5.5,
-       -220
+       -215
       ],
       [
        7.5,
-       172
+       176
       ],
       [
        9.5,
-       450
+       480
       ],
       [
        11.5,
-       1300
+       1400
       ]
      ],
      "available": true,
@@ -2522,7 +2538,7 @@
      "line": 6.5,
      "name": "Jayson Tatum Assists",
      "oddID": "assists-JAYSON_TATUM_1_NBA-game-ou-over",
-     "odds": -112,
+     "odds": -110,
      "opposing": "assists-JAYSON_TATUM_1_NBA-game-ou-under",
      "period": "game",
      "player": "JAYSON_TATUM_1_NBA",
@@ -2536,20 +2552,40 @@
        -220
       ],
       [
+       5.5,
+       -215
+      ],
+      [
        6.5,
        -112
+      ],
+      [
+       6.5,
+       -110
       ],
       [
        7.5,
        172
       ],
       [
+       7.5,
+       176
+      ],
+      [
        9.5,
        450
       ],
       [
+       9.5,
+       480
+      ],
+      [
        11.5,
        1300
+      ],
+      [
+       11.5,
+       1400
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -2566,11 +2602,15 @@
      "line": 6.5,
      "name": "Jayson Tatum Assists",
      "oddID": "assists-JAYSON_TATUM_1_NBA-game-ou-under",
-     "odds": -118,
+     "odds": -120,
      "opposing": "assists-JAYSON_TATUM_1_NBA-game-ou-over",
      "period": "game",
      "player": "JAYSON_TATUM_1_NBA",
      "seen": [
+      [
+       6.5,
+       -120
+      ],
       [
        6.5,
        -118
@@ -2585,11 +2625,11 @@
      "alts": [
       [
        19.5,
-       -520
+       -480
       ],
       [
        24.5,
-       -154
+       -150
       ],
       [
        29.5,
@@ -2597,7 +2637,7 @@
       ],
       [
        34.5,
-       430
+       450
       ],
       [
        39.5,
@@ -2622,8 +2662,16 @@
        -520
       ],
       [
+       19.5,
+       -480
+      ],
+      [
        24.5,
        -154
+      ],
+      [
+       24.5,
+       -150
       ],
       [
        25.5,
@@ -2636,6 +2684,10 @@
       [
        34.5,
        430
+      ],
+      [
+       34.5,
+       450
       ],
       [
        39.5,
@@ -2675,7 +2727,7 @@
      "alts": [
       [
        5.5,
-       -400
+       -440
       ],
       [
        9.5,
@@ -2683,7 +2735,7 @@
       ],
       [
        11.5,
-       560
+       600
       ],
       [
        13.5,
@@ -2698,14 +2750,22 @@
      "line": 7.5,
      "name": "Jayson Tatum Rebounds",
      "oddID": "rebounds-JAYSON_TATUM_1_NBA-game-ou-over",
-     "odds": -114,
+     "odds": -120,
      "opposing": "rebounds-JAYSON_TATUM_1_NBA-game-ou-under",
      "period": "game",
      "player": "JAYSON_TATUM_1_NBA",
      "seen": [
       [
        5.5,
+       -440
+      ],
+      [
+       5.5,
        -400
+      ],
+      [
+       7.5,
+       -120
       ],
       [
        7.5,
@@ -2718,6 +2778,10 @@
       [
        11.5,
        560
+      ],
+      [
+       11.5,
+       600
       ],
       [
        13.5,
@@ -2738,7 +2802,7 @@
      "line": 7.5,
      "name": "Jayson Tatum Rebounds",
      "oddID": "rebounds-JAYSON_TATUM_1_NBA-game-ou-under",
-     "odds": -114,
+     "odds": -110,
      "opposing": "rebounds-JAYSON_TATUM_1_NBA-game-ou-over",
      "period": "game",
      "player": "JAYSON_TATUM_1_NBA",
@@ -2746,6 +2810,10 @@
       [
        7.5,
        -114
+      ],
+      [
+       7.5,
+       -110
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -2757,7 +2825,7 @@
      "alts": [
       [
        1.5,
-       -480
+       -460
       ],
       [
        3.5,
@@ -2792,6 +2860,10 @@
       [
        1.5,
        -480
+      ],
+      [
+       1.5,
+       -460
       ],
       [
        2.5,
@@ -2895,19 +2967,19 @@
      "alts": [
       [
        24.5,
-       -750
+       -700
       ],
       [
        29.5,
-       -230
+       -220
       ],
       [
        34.5,
-       110
+       115
       ],
       [
        39.5,
-       290
+       300
       ],
       [
        44.5,
@@ -2922,7 +2994,7 @@
      "line": 32.5,
      "name": "Jayson Tatum Pts + Ast",
      "oddID": "points+assists-JAYSON_TATUM_1_NBA-game-ou-over",
-     "odds": -122,
+     "odds": -118,
      "opposing": "points+assists-JAYSON_TATUM_1_NBA-game-ou-under",
      "period": "game",
      "player": "JAYSON_TATUM_1_NBA",
@@ -2932,20 +3004,40 @@
        -750
       ],
       [
+       24.5,
+       -700
+      ],
+      [
        29.5,
        -230
+      ],
+      [
+       29.5,
+       -220
       ],
       [
        32.5,
        -122
       ],
       [
+       32.5,
+       -118
+      ],
+      [
        34.5,
        110
       ],
       [
+       34.5,
+       115
+      ],
+      [
        39.5,
        290
+      ],
+      [
+       39.5,
+       300
       ],
       [
        44.5,
@@ -2966,11 +3058,15 @@
      "line": 32.5,
      "name": "Jayson Tatum Pts + Ast",
      "oddID": "points+assists-JAYSON_TATUM_1_NBA-game-ou-under",
-     "odds": -108,
+     "odds": -112,
      "opposing": "points+assists-JAYSON_TATUM_1_NBA-game-ou-over",
      "period": "game",
      "player": "JAYSON_TATUM_1_NBA",
      "seen": [
+      [
+       32.5,
+       -112
+      ],
       [
        32.5,
        -108
@@ -2985,19 +3081,19 @@
      "alts": [
       [
        29.5,
-       -1200
+       -1100
       ],
       [
        34.5,
-       -350
+       -330
       ],
       [
        39.5,
-       -136
+       -138
       ],
       [
        44.5,
-       172
+       176
       ],
       [
        49.5,
@@ -3005,7 +3101,7 @@
       ],
       [
        54.5,
-       800
+       830
       ],
       [
        59.5,
@@ -3020,7 +3116,7 @@
      "line": 40.5,
      "name": "Jayson Tatum Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-JAYSON_TATUM_1_NBA-game-ou-over",
-     "odds": -118,
+     "odds": -114,
      "opposing": "points+rebounds+assists-JAYSON_TATUM_1_NBA-game-ou-under",
      "period": "game",
      "player": "JAYSON_TATUM_1_NBA",
@@ -3030,8 +3126,20 @@
        -1200
       ],
       [
+       29.5,
+       -1100
+      ],
+      [
        34.5,
        -350
+      ],
+      [
+       34.5,
+       -330
+      ],
+      [
+       39.5,
+       -138
       ],
       [
        39.5,
@@ -3042,8 +3150,16 @@
        -118
       ],
       [
+       40.5,
+       -114
+      ],
+      [
        44.5,
        172
+      ],
+      [
+       44.5,
+       176
       ],
       [
        49.5,
@@ -3052,6 +3168,10 @@
       [
        54.5,
        800
+      ],
+      [
+       54.5,
+       830
       ],
       [
        59.5,
@@ -3072,11 +3192,15 @@
      "line": 40.5,
      "name": "Jayson Tatum Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-JAYSON_TATUM_1_NBA-game-ou-under",
-     "odds": -112,
+     "odds": -114,
      "opposing": "points+rebounds+assists-JAYSON_TATUM_1_NBA-game-ou-over",
      "period": "game",
      "player": "JAYSON_TATUM_1_NBA",
      "seen": [
+      [
+       40.5,
+       -114
+      ],
       [
        40.5,
        -112
@@ -3091,15 +3215,15 @@
      "alts": [
       [
        24.5,
-       -850
+       -770
       ],
       [
        29.5,
-       -265
+       -260
       ],
       [
        34.5,
-       100
+       102
       ],
       [
        39.5,
@@ -3111,7 +3235,7 @@
       ],
       [
        49.5,
-       1060
+       1100
       ]
      ],
      "available": true,
@@ -3132,8 +3256,16 @@
        -850
       ],
       [
+       24.5,
+       -770
+      ],
+      [
        29.5,
        -265
+      ],
+      [
+       29.5,
+       -260
       ],
       [
        33.5,
@@ -3142,6 +3274,10 @@
       [
        34.5,
        100
+      ],
+      [
+       34.5,
+       102
       ],
       [
        39.5,
@@ -3154,6 +3290,10 @@
       [
        49.5,
        1060
+      ],
+      [
+       49.5,
+       1100
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -3193,7 +3333,7 @@
       ],
       [
        19.5,
-       560
+       600
       ]
      ],
      "available": true,
@@ -3204,7 +3344,7 @@
      "line": 14.5,
      "name": "Jayson Tatum Reb + Ast",
      "oddID": "rebounds+assists-JAYSON_TATUM_1_NBA-game-ou-over",
-     "odds": -102,
+     "odds": -106,
      "opposing": "rebounds+assists-JAYSON_TATUM_1_NBA-game-ou-under",
      "period": "game",
      "player": "JAYSON_TATUM_1_NBA",
@@ -3215,11 +3355,19 @@
       ],
       [
        14.5,
+       -106
+      ],
+      [
+       14.5,
        -102
       ],
       [
        19.5,
        560
+      ],
+      [
+       19.5,
+       600
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -3236,7 +3384,7 @@
      "line": 14.5,
      "name": "Jayson Tatum Reb + Ast",
      "oddID": "rebounds+assists-JAYSON_TATUM_1_NBA-game-ou-under",
-     "odds": -130,
+     "odds": -125,
      "opposing": "rebounds+assists-JAYSON_TATUM_1_NBA-game-ou-over",
      "period": "game",
      "player": "JAYSON_TATUM_1_NBA",
@@ -3244,6 +3392,10 @@
       [
        14.5,
        -130
+      ],
+      [
+       14.5,
+       -125
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -3284,7 +3436,7 @@
      "line": null,
      "name": "Jayson Tatum Triple-double",
      "oddID": "tripleDouble-JAYSON_TATUM_1_NBA-game-yn-yes",
-     "odds": 800,
+     "odds": 900,
      "opposing": "tripleDouble-JAYSON_TATUM_1_NBA-game-yn-no",
      "period": "game",
      "player": "JAYSON_TATUM_1_NBA",
@@ -3292,6 +3444,10 @@
       [
        null,
        800
+      ],
+      [
+       null,
+       900
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -3303,11 +3459,11 @@
      "alts": [
       [
        1.5,
-       -900
+       -850
       ],
       [
        5.5,
-       450
+       500
       ],
       [
        7.5,
@@ -3322,7 +3478,7 @@
      "line": 3.5,
      "name": "Paul George Assists",
      "oddID": "assists-PAUL_GEORGE_1_NBA-game-ou-over",
-     "odds": -102,
+     "odds": 102,
      "opposing": "assists-PAUL_GEORGE_1_NBA-game-ou-under",
      "period": "game",
      "player": "PAUL_GEORGE_1_NBA",
@@ -3332,12 +3488,24 @@
        -900
       ],
       [
+       1.5,
+       -850
+      ],
+      [
        3.5,
        -102
       ],
       [
+       3.5,
+       102
+      ],
+      [
        5.5,
        450
+      ],
+      [
+       5.5,
+       500
       ],
       [
        7.5,
@@ -3358,11 +3526,15 @@
      "line": 3.5,
      "name": "Paul George Assists",
      "oddID": "assists-PAUL_GEORGE_1_NBA-game-ou-under",
-     "odds": -130,
+     "odds": -136,
      "opposing": "assists-PAUL_GEORGE_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAUL_GEORGE_1_NBA",
      "seen": [
+      [
+       3.5,
+       -136
+      ],
       [
        3.5,
        -130
@@ -3377,15 +3549,15 @@
      "alts": [
       [
        9.5,
-       -1400
+       -1200
       ],
       [
        14.5,
-       -245
+       -250
       ],
       [
        19.5,
-       144
+       142
       ],
       [
        24.5,
@@ -3393,7 +3565,7 @@
       ],
       [
        29.5,
-       1060
+       1100
       ]
      ],
      "available": true,
@@ -3404,7 +3576,7 @@
      "line": 17.5,
      "name": "Paul George Points",
      "oddID": "points-PAUL_GEORGE_1_NBA-game-ou-over",
-     "odds": -114,
+     "odds": -118,
      "opposing": "points-PAUL_GEORGE_1_NBA-game-ou-under",
      "period": "game",
      "player": "PAUL_GEORGE_1_NBA",
@@ -3414,12 +3586,28 @@
        -1400
       ],
       [
+       9.5,
+       -1200
+      ],
+      [
+       14.5,
+       -250
+      ],
+      [
        14.5,
        -245
       ],
       [
        17.5,
+       -118
+      ],
+      [
+       17.5,
        -114
+      ],
+      [
+       19.5,
+       142
       ],
       [
        19.5,
@@ -3432,6 +3620,10 @@
       [
        29.5,
        1060
+      ],
+      [
+       29.5,
+       1100
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -3448,7 +3640,7 @@
      "line": 17.5,
      "name": "Paul George Points",
      "oddID": "points-PAUL_GEORGE_1_NBA-game-ou-under",
-     "odds": -114,
+     "odds": -112,
      "opposing": "points-PAUL_GEORGE_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAUL_GEORGE_1_NBA",
@@ -3456,6 +3648,10 @@
       [
        17.5,
        -114
+      ],
+      [
+       17.5,
+       -112
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -3467,15 +3663,15 @@
      "alts": [
       [
        3.5,
-       -350
+       -310
       ],
       [
        5.5,
-       126
+       140
       ],
       [
        7.5,
-       420
+       460
       ],
       [
        9.5,
@@ -3490,7 +3686,7 @@
      "line": 4.5,
      "name": "Paul George Rebounds",
      "oddID": "rebounds-PAUL_GEORGE_1_NBA-game-ou-over",
-     "odds": -166,
+     "odds": -146,
      "opposing": "rebounds-PAUL_GEORGE_1_NBA-game-ou-under",
      "period": "game",
      "player": "PAUL_GEORGE_1_NBA",
@@ -3500,16 +3696,32 @@
        -350
       ],
       [
+       3.5,
+       -310
+      ],
+      [
        4.5,
        -166
+      ],
+      [
+       4.5,
+       -146
       ],
       [
        5.5,
        126
       ],
       [
+       5.5,
+       140
+      ],
+      [
        7.5,
        420
+      ],
+      [
+       7.5,
+       460
       ],
       [
        9.5,
@@ -3530,11 +3742,15 @@
      "line": 4.5,
      "name": "Paul George Rebounds",
      "oddID": "rebounds-PAUL_GEORGE_1_NBA-game-ou-under",
-     "odds": 124,
+     "odds": 110,
      "opposing": "rebounds-PAUL_GEORGE_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAUL_GEORGE_1_NBA",
      "seen": [
+      [
+       4.5,
+       110
+      ],
       [
        4.5,
        124
@@ -3549,19 +3765,19 @@
      "alts": [
       [
        1.5,
-       -400
+       -390
       ],
       [
        3.5,
-       200
+       210
       ],
       [
        4.5,
-       490
+       500
       ],
       [
        5.5,
-       1000
+       1060
       ],
       [
        6.5,
@@ -3586,6 +3802,10 @@
        -400
       ],
       [
+       1.5,
+       -390
+      ],
+      [
        2.5,
        -128
       ],
@@ -3594,12 +3814,24 @@
        200
       ],
       [
+       3.5,
+       210
+      ],
+      [
        4.5,
        490
       ],
       [
+       4.5,
+       500
+      ],
+      [
        5.5,
        1000
+      ],
+      [
+       5.5,
+       1060
       ],
       [
        6.5,
@@ -3671,7 +3903,7 @@
       ],
       [
        24.5,
-       175
+       170
       ],
       [
        29.5,
@@ -3706,6 +3938,10 @@
       [
        21.5,
        -104
+      ],
+      [
+       24.5,
+       170
       ],
       [
        24.5,
@@ -3753,19 +3989,19 @@
      "alts": [
       [
        19.5,
-       -530
+       -520
       ],
       [
        24.5,
-       -166
+       -164
       ],
       [
        29.5,
-       164
+       172
       ],
       [
        34.5,
-       420
+       430
       ],
       [
        39.5,
@@ -3794,8 +4030,16 @@
        -530
       ],
       [
+       19.5,
+       -520
+      ],
+      [
        24.5,
        -166
+      ],
+      [
+       24.5,
+       -164
       ],
       [
        26.5,
@@ -3806,8 +4050,16 @@
        164
       ],
       [
+       29.5,
+       172
+      ],
+      [
        34.5,
        420
+      ],
+      [
+       34.5,
+       430
       ],
       [
        39.5,
@@ -3832,11 +4084,15 @@
      "line": 26.5,
      "name": "Paul George Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-PAUL_GEORGE_1_NBA-game-ou-under",
-     "odds": -118,
+     "odds": -120,
      "opposing": "points+rebounds+assists-PAUL_GEORGE_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAUL_GEORGE_1_NBA",
      "seen": [
+      [
+       26.5,
+       -120
+      ],
       [
        26.5,
        -118
@@ -3851,11 +4107,11 @@
      "alts": [
       [
        14.5,
-       -1000
+       -900
       ],
       [
        19.5,
-       -235
+       -230
       ],
       [
        24.5,
@@ -3867,7 +4123,7 @@
       ],
       [
        34.5,
-       870
+       900
       ],
       [
        39.5,
@@ -3882,7 +4138,7 @@
      "line": 22.5,
      "name": "Paul George Pts + Reb",
      "oddID": "points+rebounds-PAUL_GEORGE_1_NBA-game-ou-over",
-     "odds": -122,
+     "odds": -118,
      "opposing": "points+rebounds-PAUL_GEORGE_1_NBA-game-ou-under",
      "period": "game",
      "player": "PAUL_GEORGE_1_NBA",
@@ -3892,12 +4148,24 @@
        -1000
       ],
       [
+       14.5,
+       -900
+      ],
+      [
        19.5,
        -235
       ],
       [
+       19.5,
+       -230
+      ],
+      [
        22.5,
        -122
+      ],
+      [
+       22.5,
+       -118
       ],
       [
        24.5,
@@ -3910,6 +4178,10 @@
       [
        34.5,
        870
+      ],
+      [
+       34.5,
+       900
       ],
       [
        39.5,
@@ -3930,11 +4202,15 @@
      "line": 22.5,
      "name": "Paul George Pts + Reb",
      "oddID": "points+rebounds-PAUL_GEORGE_1_NBA-game-ou-under",
-     "odds": -108,
+     "odds": -112,
      "opposing": "points+rebounds-PAUL_GEORGE_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAUL_GEORGE_1_NBA",
      "seen": [
+      [
+       22.5,
+       -112
+      ],
       [
        22.5,
        -108
@@ -3949,15 +4225,15 @@
      "alts": [
       [
        4.5,
-       -1800
+       -1600
       ],
       [
        9.5,
-       144
+       162
       ],
       [
        14.5,
-       1100
+       1300
       ]
      ],
      "available": true,
@@ -3968,7 +4244,7 @@
      "line": 8.5,
      "name": "Paul George Reb + Ast",
      "oddID": "rebounds+assists-PAUL_GEORGE_1_NBA-game-ou-over",
-     "odds": -118,
+     "odds": -106,
      "opposing": "rebounds+assists-PAUL_GEORGE_1_NBA-game-ou-under",
      "period": "game",
      "player": "PAUL_GEORGE_1_NBA",
@@ -3978,16 +4254,32 @@
        -1800
       ],
       [
+       4.5,
+       -1600
+      ],
+      [
        8.5,
        -118
+      ],
+      [
+       8.5,
+       -106
       ],
       [
        9.5,
        144
       ],
       [
+       9.5,
+       162
+      ],
+      [
        14.5,
        1100
+      ],
+      [
+       14.5,
+       1300
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -4004,11 +4296,15 @@
      "line": 8.5,
      "name": "Paul George Reb + Ast",
      "oddID": "rebounds+assists-PAUL_GEORGE_1_NBA-game-ou-under",
-     "odds": -112,
+     "odds": -125,
      "opposing": "rebounds+assists-PAUL_GEORGE_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAUL_GEORGE_1_NBA",
      "seen": [
+      [
+       8.5,
+       -125
+      ],
       [
        8.5,
        -112
@@ -4097,15 +4393,15 @@
      "alts": [
       [
        9.5,
-       -235
+       -240
       ],
       [
        14.5,
-       190
+       186
       ],
       [
        19.5,
-       680
+       630
       ],
       [
        24.5,
@@ -4127,6 +4423,10 @@
      "seen": [
       [
        9.5,
+       -240
+      ],
+      [
+       9.5,
        -235
       ],
       [
@@ -4135,7 +4435,15 @@
       ],
       [
        14.5,
+       186
+      ],
+      [
+       14.5,
        190
+      ],
+      [
+       19.5,
+       630
       ],
       [
        19.5,
@@ -4179,7 +4487,11 @@
      "alts": [
       [
        5.5,
-       680
+       630
+      ],
+      [
+       7.5,
+       2000
       ]
      ],
      "available": true,
@@ -4190,7 +4502,7 @@
      "line": 3.5,
      "name": "Derrick White Rebounds",
      "oddID": "rebounds-DERRICK_WHITE_1_NBA-game-ou-over",
-     "odds": 142,
+     "odds": 144,
      "opposing": "rebounds-DERRICK_WHITE_1_NBA-game-ou-under",
      "period": "game",
      "player": "DERRICK_WHITE_1_NBA",
@@ -4200,8 +4512,20 @@
        142
       ],
       [
+       3.5,
+       144
+      ],
+      [
+       5.5,
+       630
+      ],
+      [
        5.5,
        680
+      ],
+      [
+       7.5,
+       2000
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -4218,11 +4542,15 @@
      "line": 3.5,
      "name": "Derrick White Rebounds",
      "oddID": "rebounds-DERRICK_WHITE_1_NBA-game-ou-under",
-     "odds": -192,
+     "odds": -194,
      "opposing": "rebounds-DERRICK_WHITE_1_NBA-game-ou-over",
      "period": "game",
      "player": "DERRICK_WHITE_1_NBA",
      "seen": [
+      [
+       3.5,
+       -194
+      ],
       [
        3.5,
        -192
@@ -4237,11 +4565,11 @@
      "alts": [
       [
        0.5,
-       -900
+       -850
       ],
       [
        2.5,
-       190
+       200
       ],
       [
        3.5,
@@ -4260,7 +4588,7 @@
      "line": 1.5,
      "name": "Derrick White 3-pointers made",
      "oddID": "threePointersMade-DERRICK_WHITE_1_NBA-game-ou-over",
-     "odds": -174,
+     "odds": -168,
      "opposing": "threePointersMade-DERRICK_WHITE_1_NBA-game-ou-under",
      "period": "game",
      "player": "DERRICK_WHITE_1_NBA",
@@ -4270,12 +4598,24 @@
        -900
       ],
       [
+       0.5,
+       -850
+      ],
+      [
        1.5,
        -174
       ],
       [
+       1.5,
+       -168
+      ],
+      [
        2.5,
        190
+      ],
+      [
+       2.5,
+       200
       ],
       [
        3.5,
@@ -4300,11 +4640,15 @@
      "line": 1.5,
      "name": "Derrick White 3-pointers made",
      "oddID": "threePointersMade-DERRICK_WHITE_1_NBA-game-ou-under",
-     "odds": 130,
+     "odds": 126,
      "opposing": "threePointersMade-DERRICK_WHITE_1_NBA-game-ou-over",
      "period": "game",
      "player": "DERRICK_WHITE_1_NBA",
      "seen": [
+      [
+       1.5,
+       126
+      ],
       [
        1.5,
        130
@@ -4347,7 +4691,7 @@
       ],
       [
        14.5,
-       -190
+       -185
       ],
       [
        19.5,
@@ -4378,6 +4722,10 @@
       [
        14.5,
        -190
+      ],
+      [
+       14.5,
+       -185
       ],
       [
        16.5,
@@ -4425,7 +4773,7 @@
      "alts": [
       [
        14.5,
-       -410
+       -430
       ],
       [
        24.5,
@@ -4433,7 +4781,7 @@
       ],
       [
        29.5,
-       900
+       870
       ],
       [
        34.5,
@@ -4455,6 +4803,10 @@
      "seen": [
       [
        14.5,
+       -430
+      ],
+      [
+       14.5,
        -410
       ],
       [
@@ -4464,6 +4816,10 @@
       [
        24.5,
        300
+      ],
+      [
+       29.5,
+       870
       ],
       [
        29.5,
@@ -4612,7 +4968,7 @@
      "line": 7.5,
      "name": "Derrick White Reb + Ast",
      "oddID": "rebounds+assists-DERRICK_WHITE_1_NBA-game-ou-over",
-     "odds": 114,
+     "odds": 116,
      "opposing": "rebounds+assists-DERRICK_WHITE_1_NBA-game-ou-under",
      "period": "game",
      "player": "DERRICK_WHITE_1_NBA",
@@ -4624,6 +4980,10 @@
       [
        7.5,
        114
+      ],
+      [
+       7.5,
+       116
       ],
       [
        9.5,
@@ -4644,11 +5004,15 @@
      "line": 7.5,
      "name": "Derrick White Reb + Ast",
      "oddID": "rebounds+assists-DERRICK_WHITE_1_NBA-game-ou-under",
-     "odds": -152,
+     "odds": -154,
      "opposing": "rebounds+assists-DERRICK_WHITE_1_NBA-game-ou-over",
      "period": "game",
      "player": "DERRICK_WHITE_1_NBA",
      "seen": [
+      [
+       7.5,
+       -154
+      ],
       [
        7.5,
        -152
@@ -4668,7 +5032,7 @@
      "line": null,
      "name": "Derrick White 3-pointers made",
      "oddID": "threePointersMade-DERRICK_WHITE_1_NBA-game-yn-yes",
-     "odds": -900,
+     "odds": -850,
      "opposing": "threePointersMade-DERRICK_WHITE_1_NBA-game-yn-no",
      "period": "game",
      "player": "DERRICK_WHITE_1_NBA",
@@ -4676,6 +5040,10 @@
       [
        null,
        -900
+      ],
+      [
+       null,
+       -850
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -4734,7 +5102,7 @@
      "line": 8.5,
      "name": "Neemias Queta Points",
      "oddID": "points-NEEMIAS_QUETA_1_NBA-game-ou-over",
-     "odds": -128,
+     "odds": -125,
      "opposing": "points-NEEMIAS_QUETA_1_NBA-game-ou-under",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
@@ -4746,6 +5114,10 @@
       [
        8.5,
        -128
+      ],
+      [
+       8.5,
+       -125
       ],
       [
        9.5,
@@ -4774,11 +5146,15 @@
      "line": 8.5,
      "name": "Neemias Queta Points",
      "oddID": "points-NEEMIAS_QUETA_1_NBA-game-ou-under",
-     "odds": -104,
+     "odds": -106,
      "opposing": "points-NEEMIAS_QUETA_1_NBA-game-ou-over",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
      "seen": [
+      [
+       8.5,
+       -106
+      ],
       [
        8.5,
        -104
@@ -4797,15 +5173,15 @@
       ],
       [
        5.5,
-       -180
+       -174
       ],
       [
        7.5,
-       180
+       190
       ],
       [
        9.5,
-       430
+       440
       ],
       [
        11.5,
@@ -4820,7 +5196,7 @@
      "line": 6.5,
      "name": "Neemias Queta Rebounds",
      "oddID": "rebounds-NEEMIAS_QUETA_1_NBA-game-ou-over",
-     "odds": 102,
+     "odds": 106,
      "opposing": "rebounds-NEEMIAS_QUETA_1_NBA-game-ou-under",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
@@ -4834,16 +5210,32 @@
        -180
       ],
       [
+       5.5,
+       -174
+      ],
+      [
        6.5,
        102
+      ],
+      [
+       6.5,
+       106
       ],
       [
        7.5,
        180
       ],
       [
+       7.5,
+       190
+      ],
+      [
        9.5,
        430
+      ],
+      [
+       9.5,
+       440
       ],
       [
        11.5,
@@ -4864,11 +5256,15 @@
      "line": 6.5,
      "name": "Neemias Queta Rebounds",
      "oddID": "rebounds-NEEMIAS_QUETA_1_NBA-game-ou-under",
-     "odds": -136,
+     "odds": -140,
      "opposing": "rebounds-NEEMIAS_QUETA_1_NBA-game-ou-over",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
      "seen": [
+      [
+       6.5,
+       -140
+      ],
       [
        6.5,
        -136
@@ -4883,11 +5279,11 @@
      "alts": [
       [
        3.5,
-       440
+       420
       ],
       [
        5.5,
-       1700
+       1800
       ]
      ],
      "available": true,
@@ -4898,7 +5294,7 @@
      "line": 1.5,
      "name": "Neemias Queta Assists",
      "oddID": "assists-NEEMIAS_QUETA_1_NBA-game-ou-over",
-     "odds": -170,
+     "odds": -166,
      "opposing": "assists-NEEMIAS_QUETA_1_NBA-game-ou-under",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
@@ -4908,12 +5304,24 @@
        -170
       ],
       [
+       1.5,
+       -166
+      ],
+      [
+       3.5,
+       420
+      ],
+      [
        3.5,
        440
       ],
       [
        5.5,
        1700
+      ],
+      [
+       5.5,
+       1800
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -4949,11 +5357,11 @@
      "alts": [
       [
        1.5,
-       -1100
+       -1200
       ],
       [
        5.5,
-       330
+       320
       ],
       [
        7.5,
@@ -4968,18 +5376,30 @@
      "line": 3.5,
      "name": "Payton Pritchard Assists",
      "oddID": "assists-PAYTON_PRITCHARD_1_NBA-game-ou-over",
-     "odds": -132,
+     "odds": -138,
      "opposing": "assists-PAYTON_PRITCHARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "PAYTON_PRITCHARD_1_NBA",
      "seen": [
       [
        1.5,
+       -1200
+      ],
+      [
+       1.5,
        -1100
       ],
       [
        3.5,
+       -138
+      ],
+      [
+       3.5,
        -132
+      ],
+      [
+       5.5,
+       320
       ],
       [
        5.5,
@@ -5004,7 +5424,7 @@
      "line": 3.5,
      "name": "Payton Pritchard Assists",
      "oddID": "assists-PAYTON_PRITCHARD_1_NBA-game-ou-under",
-     "odds": 100,
+     "odds": 104,
      "opposing": "assists-PAYTON_PRITCHARD_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAYTON_PRITCHARD_1_NBA",
@@ -5012,6 +5432,10 @@
       [
        3.5,
        100
+      ],
+      [
+       3.5,
+       104
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -5023,7 +5447,7 @@
      "alts": [
       [
        9.5,
-       -260
+       -250
       ],
       [
        14.5,
@@ -5031,7 +5455,7 @@
       ],
       [
        19.5,
-       560
+       520
       ],
       [
        24.5,
@@ -5056,12 +5480,20 @@
        -260
       ],
       [
+       9.5,
+       -250
+      ],
+      [
        12.5,
        -104
       ],
       [
        14.5,
        164
+      ],
+      [
+       19.5,
+       520
       ],
       [
        19.5,
@@ -5105,11 +5537,11 @@
      "alts": [
       [
        3.5,
-       200
+       186
       ],
       [
        5.5,
-       1000
+       900
       ]
      ],
      "available": true,
@@ -5120,18 +5552,30 @@
      "line": 2.5,
      "name": "Payton Pritchard Rebounds",
      "oddID": "rebounds-PAYTON_PRITCHARD_1_NBA-game-ou-over",
-     "odds": -130,
+     "odds": -138,
      "opposing": "rebounds-PAYTON_PRITCHARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "PAYTON_PRITCHARD_1_NBA",
      "seen": [
       [
        2.5,
+       -138
+      ],
+      [
+       2.5,
        -130
       ],
       [
        3.5,
+       186
+      ],
+      [
+       3.5,
        200
+      ],
+      [
+       5.5,
+       900
       ],
       [
        5.5,
@@ -5152,7 +5596,7 @@
      "line": 2.5,
      "name": "Payton Pritchard Rebounds",
      "oddID": "rebounds-PAYTON_PRITCHARD_1_NBA-game-ou-under",
-     "odds": -102,
+     "odds": 104,
      "opposing": "rebounds-PAYTON_PRITCHARD_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAYTON_PRITCHARD_1_NBA",
@@ -5160,6 +5604,10 @@
       [
        2.5,
        -102
+      ],
+      [
+       2.5,
+       104
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -5171,7 +5619,7 @@
      "alts": [
       [
        0.5,
-       -1600
+       -1800
       ],
       [
        1.5,
@@ -5183,7 +5631,7 @@
       ],
       [
        4.5,
-       650
+       750
       ],
       [
        5.5,
@@ -5198,11 +5646,15 @@
      "line": 2.5,
      "name": "Payton Pritchard 3-pointers made",
      "oddID": "threePointersMade-PAYTON_PRITCHARD_1_NBA-game-ou-over",
-     "odds": 118,
+     "odds": 116,
      "opposing": "threePointersMade-PAYTON_PRITCHARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "PAYTON_PRITCHARD_1_NBA",
      "seen": [
+      [
+       0.5,
+       -1800
+      ],
       [
        0.5,
        -1600
@@ -5210,6 +5662,10 @@
       [
        1.5,
        -265
+      ],
+      [
+       2.5,
+       116
       ],
       [
        2.5,
@@ -5222,6 +5678,10 @@
       [
        4.5,
        650
+      ],
+      [
+       4.5,
+       750
       ],
       [
        5.5,
@@ -5242,7 +5702,7 @@
      "line": 2.5,
      "name": "Payton Pritchard 3-pointers made",
      "oddID": "threePointersMade-PAYTON_PRITCHARD_1_NBA-game-ou-under",
-     "odds": -158,
+     "odds": -154,
      "opposing": "threePointersMade-PAYTON_PRITCHARD_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAYTON_PRITCHARD_1_NBA",
@@ -5250,6 +5710,10 @@
       [
        2.5,
        -158
+      ],
+      [
+       2.5,
+       -154
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -5261,11 +5725,11 @@
      "alts": [
       [
        9.5,
-       -670
+       -650
       ],
       [
        14.5,
-       -140
+       -136
       ],
       [
        19.5,
@@ -5288,7 +5752,7 @@
      "line": 15.5,
      "name": "Neemias Queta Pts + Reb",
      "oddID": "points+rebounds-NEEMIAS_QUETA_1_NBA-game-ou-over",
-     "odds": -106,
+     "odds": -104,
      "opposing": "points+rebounds-NEEMIAS_QUETA_1_NBA-game-ou-under",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
@@ -5298,12 +5762,24 @@
        -670
       ],
       [
+       9.5,
+       -650
+      ],
+      [
        14.5,
        -140
       ],
       [
+       14.5,
+       -136
+      ],
+      [
        15.5,
        -106
+      ],
+      [
+       15.5,
+       -104
       ],
       [
        19.5,
@@ -5332,11 +5808,15 @@
      "line": 15.5,
      "name": "Neemias Queta Pts + Reb",
      "oddID": "points+rebounds-NEEMIAS_QUETA_1_NBA-game-ou-under",
-     "odds": -125,
+     "odds": -128,
      "opposing": "points+rebounds-NEEMIAS_QUETA_1_NBA-game-ou-over",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
      "seen": [
+      [
+       15.5,
+       -128
+      ],
       [
        15.5,
        -125
@@ -5355,11 +5835,11 @@
       ],
       [
        14.5,
-       -245
+       -230
       ],
       [
        19.5,
-       148
+       150
       ],
       [
        24.5,
@@ -5378,7 +5858,7 @@
      "line": 17.5,
      "name": "Neemias Queta Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-NEEMIAS_QUETA_1_NBA-game-ou-over",
-     "odds": -110,
+     "odds": -108,
      "opposing": "points+rebounds+assists-NEEMIAS_QUETA_1_NBA-game-ou-under",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
@@ -5392,12 +5872,24 @@
        -245
       ],
       [
+       14.5,
+       -230
+      ],
+      [
        17.5,
        -110
       ],
       [
+       17.5,
+       -108
+      ],
+      [
        19.5,
        148
+      ],
+      [
+       19.5,
+       150
       ],
       [
        24.5,
@@ -5422,11 +5914,15 @@
      "line": 17.5,
      "name": "Neemias Queta Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-NEEMIAS_QUETA_1_NBA-game-ou-under",
-     "odds": -120,
+     "odds": -122,
      "opposing": "points+rebounds+assists-NEEMIAS_QUETA_1_NBA-game-ou-over",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
      "seen": [
+      [
+       17.5,
+       -122
+      ],
       [
        17.5,
        -120
@@ -5470,7 +5966,7 @@
      "line": null,
      "name": "Neemias Queta Double-double",
      "oddID": "doubleDouble-NEEMIAS_QUETA_1_NBA-game-yn-yes",
-     "odds": 640,
+     "odds": 680,
      "opposing": "doubleDouble-NEEMIAS_QUETA_1_NBA-game-yn-no",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
@@ -5478,6 +5974,10 @@
       [
        null,
        640
+      ],
+      [
+       null,
+       680
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -5513,7 +6013,7 @@
      "alts": [
       [
        9.5,
-       -190
+       -185
       ],
       [
        14.5,
@@ -5532,7 +6032,7 @@
      "line": 10.5,
      "name": "Neemias Queta Pts + Ast",
      "oddID": "points+assists-NEEMIAS_QUETA_1_NBA-game-ou-over",
-     "odds": -132,
+     "odds": -125,
      "opposing": "points+assists-NEEMIAS_QUETA_1_NBA-game-ou-under",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
@@ -5542,8 +6042,16 @@
        -190
       ],
       [
+       9.5,
+       -185
+      ],
+      [
        10.5,
        -132
+      ],
+      [
+       10.5,
+       -125
       ],
       [
        14.5,
@@ -5568,11 +6076,15 @@
      "line": 10.5,
      "name": "Neemias Queta Pts + Ast",
      "oddID": "points+assists-NEEMIAS_QUETA_1_NBA-game-ou-under",
-     "odds": 100,
+     "odds": -106,
      "opposing": "points+assists-NEEMIAS_QUETA_1_NBA-game-ou-over",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
      "seen": [
+      [
+       10.5,
+       -106
+      ],
       [
        10.5,
        100
@@ -5595,11 +6107,15 @@
       ],
       [
        19.5,
-       185
+       180
       ],
       [
        24.5,
-       650
+       600
+      ],
+      [
+       29.5,
+       1900
       ]
      ],
      "available": true,
@@ -5610,7 +6126,7 @@
      "line": 16.5,
      "name": "Payton Pritchard Pts + Ast",
      "oddID": "points+assists-PAYTON_PRITCHARD_1_NBA-game-ou-over",
-     "odds": -108,
+     "odds": -106,
      "opposing": "points+assists-PAYTON_PRITCHARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "PAYTON_PRITCHARD_1_NBA",
@@ -5628,12 +6144,28 @@
        -108
       ],
       [
+       16.5,
+       -106
+      ],
+      [
+       19.5,
+       180
+      ],
+      [
        19.5,
        185
       ],
       [
        24.5,
+       600
+      ],
+      [
+       24.5,
        650
+      ],
+      [
+       29.5,
+       1900
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -5650,11 +6182,15 @@
      "line": 16.5,
      "name": "Payton Pritchard Pts + Ast",
      "oddID": "points+assists-PAYTON_PRITCHARD_1_NBA-game-ou-under",
-     "odds": -122,
+     "odds": -125,
      "opposing": "points+assists-PAYTON_PRITCHARD_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAYTON_PRITCHARD_1_NBA",
      "seen": [
+      [
+       16.5,
+       -125
+      ],
       [
        16.5,
        -122
@@ -5669,19 +6205,19 @@
      "alts": [
       [
        14.5,
-       -360
+       -370
       ],
       [
        24.5,
-       310
+       285
       ],
       [
        29.5,
-       900
+       800
       ],
       [
        34.5,
-       2000
+       1800
       ]
      ],
      "available": true,
@@ -5692,11 +6228,15 @@
      "line": 19.5,
      "name": "Payton Pritchard Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-PAYTON_PRITCHARD_1_NBA-game-ou-over",
-     "odds": -104,
+     "odds": -102,
      "opposing": "points+rebounds+assists-PAYTON_PRITCHARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "PAYTON_PRITCHARD_1_NBA",
      "seen": [
+      [
+       14.5,
+       -370
+      ],
       [
        14.5,
        -360
@@ -5706,12 +6246,28 @@
        -104
       ],
       [
+       19.5,
+       -102
+      ],
+      [
+       24.5,
+       285
+      ],
+      [
        24.5,
        310
       ],
       [
        29.5,
+       800
+      ],
+      [
+       29.5,
        900
+      ],
+      [
+       34.5,
+       1800
       ],
       [
        34.5,
@@ -5751,7 +6307,7 @@
      "alts": [
       [
        9.5,
-       -590
+       -620
       ],
       [
        14.5,
@@ -5759,15 +6315,15 @@
       ],
       [
        19.5,
-       260
+       250
       ],
       [
        24.5,
-       830
+       750
       ],
       [
        29.5,
-       1800
+       1700
       ]
      ],
      "available": true,
@@ -5785,6 +6341,10 @@
      "seen": [
       [
        9.5,
+       -620
+      ],
+      [
+       9.5,
        -590
       ],
       [
@@ -5797,11 +6357,23 @@
       ],
       [
        19.5,
+       250
+      ],
+      [
+       19.5,
        260
       ],
       [
        24.5,
+       750
+      ],
+      [
+       24.5,
        830
+      ],
+      [
+       29.5,
+       1700
       ],
       [
        29.5,
@@ -5845,7 +6417,7 @@
       ],
       [
        9.5,
-       158
+       162
       ],
       [
        14.5,
@@ -5860,7 +6432,7 @@
      "line": 8.5,
      "name": "Neemias Queta Reb + Ast",
      "oddID": "rebounds+assists-NEEMIAS_QUETA_1_NBA-game-ou-over",
-     "odds": -102,
+     "odds": 100,
      "opposing": "rebounds+assists-NEEMIAS_QUETA_1_NBA-game-ou-under",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
@@ -5874,8 +6446,16 @@
        -102
       ],
       [
+       8.5,
+       100
+      ],
+      [
        9.5,
        158
+      ],
+      [
+       9.5,
+       162
       ],
       [
        14.5,
@@ -5896,11 +6476,15 @@
      "line": 8.5,
      "name": "Neemias Queta Reb + Ast",
      "oddID": "rebounds+assists-NEEMIAS_QUETA_1_NBA-game-ou-under",
-     "odds": -130,
+     "odds": -132,
      "opposing": "rebounds+assists-NEEMIAS_QUETA_1_NBA-game-ou-over",
      "period": "game",
      "player": "NEEMIAS_QUETA_1_NBA",
      "seen": [
+      [
+       8.5,
+       -132
+      ],
       [
        8.5,
        -130
@@ -5919,7 +6503,7 @@
       ],
       [
        9.5,
-       440
+       400
       ]
      ],
      "available": true,
@@ -5930,7 +6514,7 @@
      "line": 6.5,
      "name": "Payton Pritchard Reb + Ast",
      "oddID": "rebounds+assists-PAYTON_PRITCHARD_1_NBA-game-ou-over",
-     "odds": -112,
+     "odds": -122,
      "opposing": "rebounds+assists-PAYTON_PRITCHARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "PAYTON_PRITCHARD_1_NBA",
@@ -5941,7 +6525,15 @@
       ],
       [
        6.5,
+       -122
+      ],
+      [
+       6.5,
        -112
+      ],
+      [
+       9.5,
+       400
       ],
       [
        9.5,
@@ -5962,7 +6554,7 @@
      "line": 6.5,
      "name": "Payton Pritchard Reb + Ast",
      "oddID": "rebounds+assists-PAYTON_PRITCHARD_1_NBA-game-ou-under",
-     "odds": -118,
+     "odds": -108,
      "opposing": "rebounds+assists-PAYTON_PRITCHARD_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAYTON_PRITCHARD_1_NBA",
@@ -5970,6 +6562,10 @@
       [
        6.5,
        -118
+      ],
+      [
+       6.5,
+       -108
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -5986,11 +6582,15 @@
      "line": null,
      "name": "Payton Pritchard 3-pointers made",
      "oddID": "threePointersMade-PAYTON_PRITCHARD_1_NBA-game-yn-yes",
-     "odds": -1600,
+     "odds": -1800,
      "opposing": "threePointersMade-PAYTON_PRITCHARD_1_NBA-game-yn-no",
      "period": "game",
      "player": "PAYTON_PRITCHARD_1_NBA",
      "seen": [
+      [
+       null,
+       -1800
+      ],
       [
        null,
        -1600
@@ -6005,19 +6605,19 @@
      "alts": [
       [
        5.5,
-       -530
+       -520
       ],
       [
        9.5,
-       180
+       186
       ],
       [
        11.5,
-       480
+       520
       ],
       [
        13.5,
-       1200
+       1300
       ]
      ],
      "available": true,
@@ -6028,7 +6628,7 @@
      "line": 7.5,
      "name": "Cade Cunningham Assists",
      "oddID": "assists-CADE_CUNNINGHAM_1_NBA-game-ou-over",
-     "odds": -152,
+     "odds": -148,
      "opposing": "assists-CADE_CUNNINGHAM_1_NBA-game-ou-under",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
@@ -6038,20 +6638,40 @@
        -530
       ],
       [
+       5.5,
+       -520
+      ],
+      [
        7.5,
        -152
+      ],
+      [
+       7.5,
+       -148
       ],
       [
        9.5,
        180
       ],
       [
+       9.5,
+       186
+      ],
+      [
        11.5,
        480
       ],
       [
+       11.5,
+       520
+      ],
+      [
        13.5,
        1200
+      ],
+      [
+       13.5,
+       1300
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -6068,11 +6688,15 @@
      "line": 7.5,
      "name": "Cade Cunningham Assists",
      "oddID": "assists-CADE_CUNNINGHAM_1_NBA-game-ou-under",
-     "odds": 114,
+     "odds": 112,
      "opposing": "assists-CADE_CUNNINGHAM_1_NBA-game-ou-over",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
      "seen": [
+      [
+       7.5,
+       112
+      ],
       [
        7.5,
        114
@@ -6095,7 +6719,7 @@
       ],
       [
        29.5,
-       680
+       630
       ],
       [
        34.5,
@@ -6110,7 +6734,7 @@
      "line": 19.5,
      "name": "Cade Cunningham Points",
      "oddID": "points-CADE_CUNNINGHAM_1_NBA-game-ou-over",
-     "odds": -125,
+     "odds": -122,
      "opposing": "points-CADE_CUNNINGHAM_1_NBA-game-ou-under",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
@@ -6124,8 +6748,16 @@
        -125
       ],
       [
+       19.5,
+       -122
+      ],
+      [
        24.5,
        250
+      ],
+      [
+       29.5,
+       630
       ],
       [
        29.5,
@@ -6150,11 +6782,15 @@
      "line": 19.5,
      "name": "Cade Cunningham Points",
      "oddID": "points-CADE_CUNNINGHAM_1_NBA-game-ou-under",
-     "odds": -106,
+     "odds": -108,
      "opposing": "points-CADE_CUNNINGHAM_1_NBA-game-ou-over",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
      "seen": [
+      [
+       19.5,
+       -108
+      ],
       [
        19.5,
        -106
@@ -6169,19 +6805,19 @@
      "alts": [
       [
        3.5,
-       -184
+       -172
       ],
       [
        5.5,
-       250
+       260
       ],
       [
        7.5,
-       870
+       1000
       ],
       [
        9.5,
-       1800
+       2000
       ]
      ],
      "available": true,
@@ -6192,7 +6828,7 @@
      "line": 4.5,
      "name": "Cade Cunningham Rebounds",
      "oddID": "rebounds-CADE_CUNNINGHAM_1_NBA-game-ou-over",
-     "odds": 120,
+     "odds": 126,
      "opposing": "rebounds-CADE_CUNNINGHAM_1_NBA-game-ou-under",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
@@ -6202,20 +6838,40 @@
        -184
       ],
       [
+       3.5,
+       -172
+      ],
+      [
        4.5,
        120
+      ],
+      [
+       4.5,
+       126
       ],
       [
        5.5,
        250
       ],
       [
+       5.5,
+       260
+      ],
+      [
        7.5,
        870
       ],
       [
+       7.5,
+       1000
+      ],
+      [
        9.5,
        1800
+      ],
+      [
+       9.5,
+       2000
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -6232,11 +6888,15 @@
      "line": 4.5,
      "name": "Cade Cunningham Rebounds",
      "oddID": "rebounds-CADE_CUNNINGHAM_1_NBA-game-ou-under",
-     "odds": -160,
+     "odds": -168,
      "opposing": "rebounds-CADE_CUNNINGHAM_1_NBA-game-ou-over",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
      "seen": [
+      [
+       4.5,
+       -168
+      ],
       [
        4.5,
        -160
@@ -6259,11 +6919,11 @@
       ],
       [
        3.5,
-       630
+       680
       ],
       [
        4.5,
-       1600
+       1700
       ]
      ],
      "available": true,
@@ -6296,8 +6956,16 @@
        630
       ],
       [
+       3.5,
+       680
+      ],
+      [
        4.5,
        1600
+      ],
+      [
+       4.5,
+       1700
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -6337,7 +7005,7 @@
       ],
       [
        24.5,
-       -270
+       -260
       ],
       [
        29.5,
@@ -6349,7 +7017,7 @@
       ],
       [
        39.5,
-       750
+       800
       ]
      ],
      "available": true,
@@ -6360,7 +7028,7 @@
      "line": 28.5,
      "name": "Cade Cunningham Pts + Ast",
      "oddID": "points+assists-CADE_CUNNINGHAM_1_NBA-game-ou-over",
-     "odds": -106,
+     "odds": -102,
      "opposing": "points+assists-CADE_CUNNINGHAM_1_NBA-game-ou-under",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
@@ -6374,8 +7042,16 @@
        -270
       ],
       [
+       24.5,
+       -260
+      ],
+      [
        28.5,
        -106
+      ],
+      [
+       28.5,
+       -102
       ],
       [
        29.5,
@@ -6388,6 +7064,10 @@
       [
        39.5,
        750
+      ],
+      [
+       39.5,
+       800
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -6404,11 +7084,15 @@
      "line": 28.5,
      "name": "Cade Cunningham Pts + Ast",
      "oddID": "points+assists-CADE_CUNNINGHAM_1_NBA-game-ou-under",
-     "odds": -125,
+     "odds": -130,
      "opposing": "points+assists-CADE_CUNNINGHAM_1_NBA-game-ou-over",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
      "seen": [
+      [
+       28.5,
+       -130
+      ],
       [
        28.5,
        -125
@@ -6427,15 +7111,15 @@
       ],
       [
        29.5,
-       -205
+       -192
       ],
       [
        34.5,
-       132
+       136
       ],
       [
        39.5,
-       310
+       330
       ],
       [
        44.5,
@@ -6454,7 +7138,7 @@
      "line": 32.5,
      "name": "Cade Cunningham Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-CADE_CUNNINGHAM_1_NBA-game-ou-over",
-     "odds": -114,
+     "odds": -112,
      "opposing": "points+rebounds+assists-CADE_CUNNINGHAM_1_NBA-game-ou-under",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
@@ -6468,16 +7152,32 @@
        -205
       ],
       [
+       29.5,
+       -192
+      ],
+      [
        32.5,
        -114
+      ],
+      [
+       32.5,
+       -112
       ],
       [
        34.5,
        132
       ],
       [
+       34.5,
+       136
+      ],
+      [
        39.5,
        310
+      ],
+      [
+       39.5,
+       330
       ],
       [
        44.5,
@@ -6521,11 +7221,11 @@
      "alts": [
       [
        14.5,
-       -1600
+       -1450
       ],
       [
        19.5,
-       -320
+       -310
       ],
       [
        29.5,
@@ -6548,7 +7248,7 @@
      "line": 24.5,
      "name": "Cade Cunningham Pts + Reb",
      "oddID": "points+rebounds-CADE_CUNNINGHAM_1_NBA-game-ou-over",
-     "odds": -106,
+     "odds": -102,
      "opposing": "points+rebounds-CADE_CUNNINGHAM_1_NBA-game-ou-under",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
@@ -6558,12 +7258,24 @@
        -1600
       ],
       [
+       14.5,
+       -1450
+      ],
+      [
        19.5,
        -320
       ],
       [
+       19.5,
+       -310
+      ],
+      [
        24.5,
        -106
+      ],
+      [
+       24.5,
+       -102
       ],
       [
        29.5,
@@ -6592,11 +7304,15 @@
      "line": 24.5,
      "name": "Cade Cunningham Pts + Reb",
      "oddID": "points+rebounds-CADE_CUNNINGHAM_1_NBA-game-ou-under",
-     "odds": -125,
+     "odds": -130,
      "opposing": "points+rebounds-CADE_CUNNINGHAM_1_NBA-game-ou-over",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
      "seen": [
+      [
+       24.5,
+       -130
+      ],
       [
        24.5,
        -125
@@ -6611,15 +7327,15 @@
      "alts": [
       [
        9.5,
-       -400
+       -390
       ],
       [
        14.5,
-       215
+       230
       ],
       [
        19.5,
-       1100
+       1300
       ]
      ],
      "available": true,
@@ -6630,7 +7346,7 @@
      "line": 12.5,
      "name": "Cade Cunningham Reb + Ast",
      "oddID": "rebounds+assists-CADE_CUNNINGHAM_1_NBA-game-ou-over",
-     "odds": -102,
+     "odds": 100,
      "opposing": "rebounds+assists-CADE_CUNNINGHAM_1_NBA-game-ou-under",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
@@ -6640,16 +7356,32 @@
        -400
       ],
       [
+       9.5,
+       -390
+      ],
+      [
        12.5,
        -102
+      ],
+      [
+       12.5,
+       100
       ],
       [
        14.5,
        215
       ],
       [
+       14.5,
+       230
+      ],
+      [
        19.5,
        1100
+      ],
+      [
+       19.5,
+       1300
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -6666,11 +7398,15 @@
      "line": 12.5,
      "name": "Cade Cunningham Reb + Ast",
      "oddID": "rebounds+assists-CADE_CUNNINGHAM_1_NBA-game-ou-under",
-     "odds": -130,
+     "odds": -132,
      "opposing": "rebounds+assists-CADE_CUNNINGHAM_1_NBA-game-ou-over",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
      "seen": [
+      [
+       12.5,
+       -132
+      ],
       [
        12.5,
        -130
@@ -6714,7 +7450,7 @@
      "line": null,
      "name": "Cade Cunningham Double-double",
      "oddID": "doubleDouble-CADE_CUNNINGHAM_1_NBA-game-yn-yes",
-     "odds": 182,
+     "odds": 188,
      "opposing": "doubleDouble-CADE_CUNNINGHAM_1_NBA-game-yn-no",
      "period": "game",
      "player": "CADE_CUNNINGHAM_1_NBA",
@@ -6722,6 +7458,10 @@
       [
        null,
        182
+      ],
+      [
+       null,
+       188
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -6757,19 +7497,19 @@
      "alts": [
       [
        3.5,
-       -260
+       -240
       ],
       [
        5.5,
-       186
+       196
       ],
       [
        7.5,
-       600
+       700
       ],
       [
        9.5,
-       1500
+       1700
       ]
      ],
      "available": true,
@@ -6780,7 +7520,7 @@
      "line": 4.5,
      "name": "Daniss Jenkins Assists",
      "oddID": "assists-DANISS_JENKINS_1_NBA-game-ou-over",
-     "odds": -112,
+     "odds": -114,
      "opposing": "assists-DANISS_JENKINS_1_NBA-game-ou-under",
      "period": "game",
      "player": "DANISS_JENKINS_1_NBA",
@@ -6788,6 +7528,14 @@
       [
        3.5,
        -260
+      ],
+      [
+       3.5,
+       -240
+      ],
+      [
+       4.5,
+       -114
       ],
       [
        4.5,
@@ -6798,12 +7546,24 @@
        186
       ],
       [
+       5.5,
+       196
+      ],
+      [
        7.5,
        600
       ],
       [
+       7.5,
+       700
+      ],
+      [
        9.5,
        1500
+      ],
+      [
+       9.5,
+       1700
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -6820,7 +7580,7 @@
      "line": 4.5,
      "name": "Daniss Jenkins Assists",
      "oddID": "assists-DANISS_JENKINS_1_NBA-game-ou-under",
-     "odds": -118,
+     "odds": -114,
      "opposing": "assists-DANISS_JENKINS_1_NBA-game-ou-over",
      "period": "game",
      "player": "DANISS_JENKINS_1_NBA",
@@ -6828,6 +7588,10 @@
       [
        4.5,
        -118
+      ],
+      [
+       4.5,
+       -114
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -6839,15 +7603,15 @@
      "alts": [
       [
        9.5,
-       -310
+       -330
       ],
       [
        14.5,
-       140
+       144
       ],
       [
        19.5,
-       460
+       500
       ],
       [
        24.5,
@@ -6862,11 +7626,15 @@
      "line": 12.5,
      "name": "Daniss Jenkins Points",
      "oddID": "points-DANISS_JENKINS_1_NBA-game-ou-over",
-     "odds": -128,
+     "odds": -125,
      "opposing": "points-DANISS_JENKINS_1_NBA-game-ou-under",
      "period": "game",
      "player": "DANISS_JENKINS_1_NBA",
      "seen": [
+      [
+       9.5,
+       -330
+      ],
       [
        9.5,
        -310
@@ -6876,12 +7644,24 @@
        -128
       ],
       [
+       12.5,
+       -125
+      ],
+      [
        14.5,
        140
       ],
       [
+       14.5,
+       144
+      ],
+      [
        19.5,
        460
+      ],
+      [
+       19.5,
+       500
       ],
       [
        24.5,
@@ -6902,11 +7682,15 @@
      "line": 12.5,
      "name": "Daniss Jenkins Points",
      "oddID": "points-DANISS_JENKINS_1_NBA-game-ou-under",
-     "odds": -104,
+     "odds": -106,
      "opposing": "points-DANISS_JENKINS_1_NBA-game-ou-over",
      "period": "game",
      "player": "DANISS_JENKINS_1_NBA",
      "seen": [
+      [
+       12.5,
+       -106
+      ],
       [
        12.5,
        -104
@@ -6987,11 +7771,11 @@
      "alts": [
       [
        0.5,
-       -530
+       -560
       ],
       [
        2.5,
-       290
+       285
       ],
       [
        3.5,
@@ -7017,11 +7801,19 @@
      "seen": [
       [
        0.5,
+       -560
+      ],
+      [
+       0.5,
        -530
       ],
       [
        1.5,
        -112
+      ],
+      [
+       2.5,
+       285
       ],
       [
        2.5,
@@ -7074,7 +7866,7 @@
      "line": null,
      "name": "Daniss Jenkins Double-double",
      "oddID": "doubleDouble-DANISS_JENKINS_1_NBA-game-yn-yes",
-     "odds": 1400,
+     "odds": 1500,
      "opposing": "doubleDouble-DANISS_JENKINS_1_NBA-game-yn-no",
      "period": "game",
      "player": "DANISS_JENKINS_1_NBA",
@@ -7082,6 +7874,10 @@
       [
        null,
        1400
+      ],
+      [
+       null,
+       1500
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -7097,19 +7893,19 @@
       ],
       [
        14.5,
-       -270
+       -280
       ],
       [
        19.5,
-       130
+       135
       ],
       [
        24.5,
-       440
+       470
       ],
       [
        29.5,
-       1500
+       1600
       ]
      ],
      "available": true,
@@ -7131,6 +7927,10 @@
       ],
       [
        14.5,
+       -280
+      ],
+      [
+       14.5,
        -270
       ],
       [
@@ -7142,12 +7942,24 @@
        130
       ],
       [
+       19.5,
+       135
+      ],
+      [
        24.5,
        440
       ],
       [
+       24.5,
+       470
+      ],
+      [
        29.5,
        1500
+      ],
+      [
+       29.5,
+       1600
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -7187,15 +7999,15 @@
       ],
       [
        19.5,
-       -174
+       -178
       ],
       [
        24.5,
-       180
+       186
       ],
       [
        29.5,
-       500
+       520
       ],
       [
        34.5,
@@ -7210,7 +8022,7 @@
      "line": 21.5,
      "name": "Daniss Jenkins Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-DANISS_JENKINS_1_NBA-game-ou-over",
-     "odds": -110,
+     "odds": -112,
      "opposing": "points+rebounds+assists-DANISS_JENKINS_1_NBA-game-ou-under",
      "period": "game",
      "player": "DANISS_JENKINS_1_NBA",
@@ -7221,7 +8033,15 @@
       ],
       [
        19.5,
+       -178
+      ],
+      [
+       19.5,
        -174
+      ],
+      [
+       21.5,
+       -112
       ],
       [
        21.5,
@@ -7232,8 +8052,16 @@
        180
       ],
       [
+       24.5,
+       186
+      ],
+      [
        29.5,
        500
+      ],
+      [
+       29.5,
+       520
       ],
       [
        34.5,
@@ -7254,7 +8082,7 @@
      "line": 21.5,
      "name": "Daniss Jenkins Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-DANISS_JENKINS_1_NBA-game-ou-under",
-     "odds": -120,
+     "odds": -118,
      "opposing": "points+rebounds+assists-DANISS_JENKINS_1_NBA-game-ou-over",
      "period": "game",
      "player": "DANISS_JENKINS_1_NBA",
@@ -7262,6 +8090,10 @@
       [
        21.5,
        -120
+      ],
+      [
+       21.5,
+       -118
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -7273,19 +8105,19 @@
      "alts": [
       [
        9.5,
-       -1100
+       -1200
       ],
       [
        14.5,
-       -194
+       -205
       ],
       [
        19.5,
-       176
+       182
       ],
       [
        24.5,
-       520
+       560
       ],
       [
        29.5,
@@ -7307,7 +8139,15 @@
      "seen": [
       [
        9.5,
+       -1200
+      ],
+      [
+       9.5,
        -1100
+      ],
+      [
+       14.5,
+       -205
       ],
       [
        14.5,
@@ -7322,8 +8162,16 @@
        176
       ],
       [
+       19.5,
+       182
+      ],
+      [
        24.5,
        520
+      ],
+      [
+       24.5,
+       560
       ],
       [
        29.5,
@@ -7367,11 +8215,11 @@
       ],
       [
        9.5,
-       164
+       168
       ],
       [
        14.5,
-       1300
+       1400
       ]
      ],
      "available": true,
@@ -7382,7 +8230,7 @@
      "line": 8.5,
      "name": "Daniss Jenkins Reb + Ast",
      "oddID": "rebounds+assists-DANISS_JENKINS_1_NBA-game-ou-over",
-     "odds": -102,
+     "odds": 100,
      "opposing": "rebounds+assists-DANISS_JENKINS_1_NBA-game-ou-under",
      "period": "game",
      "player": "DANISS_JENKINS_1_NBA",
@@ -7396,12 +8244,24 @@
        -102
       ],
       [
+       8.5,
+       100
+      ],
+      [
        9.5,
        164
       ],
       [
+       9.5,
+       168
+      ],
+      [
        14.5,
        1300
+      ],
+      [
+       14.5,
+       1400
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -7418,11 +8278,15 @@
      "line": 8.5,
      "name": "Daniss Jenkins Reb + Ast",
      "oddID": "rebounds+assists-DANISS_JENKINS_1_NBA-game-ou-under",
-     "odds": -130,
+     "odds": -132,
      "opposing": "rebounds+assists-DANISS_JENKINS_1_NBA-game-ou-over",
      "period": "game",
      "player": "DANISS_JENKINS_1_NBA",
      "seen": [
+      [
+       8.5,
+       -132
+      ],
       [
        8.5,
        -130
@@ -7442,11 +8306,15 @@
      "line": null,
      "name": "Daniss Jenkins 3-pointers made",
      "oddID": "threePointersMade-DANISS_JENKINS_1_NBA-game-yn-yes",
-     "odds": -530,
+     "odds": -560,
      "opposing": "threePointersMade-DANISS_JENKINS_1_NBA-game-yn-no",
      "period": "game",
      "player": "DANISS_JENKINS_1_NBA",
      "seen": [
+      [
+       null,
+       -560
+      ],
       [
        null,
        -530
@@ -7465,11 +8333,11 @@
       ],
       [
        7.5,
-       390
+       420
       ],
       [
        9.5,
-       1000
+       1060
       ]
      ],
      "available": true,
@@ -7480,7 +8348,7 @@
      "line": 5.5,
      "name": "Ausar Thompson Assists",
      "oddID": "assists-AUSAR_THOMPSON_1_NBA-game-ou-over",
-     "odds": 114,
+     "odds": 116,
      "opposing": "assists-AUSAR_THOMPSON_1_NBA-game-ou-under",
      "period": "game",
      "player": "AUSAR_THOMPSON_1_NBA",
@@ -7494,12 +8362,24 @@
        114
       ],
       [
+       5.5,
+       116
+      ],
+      [
        7.5,
        390
       ],
       [
+       7.5,
+       420
+      ],
+      [
        9.5,
        1000
+      ],
+      [
+       9.5,
+       1060
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -7516,11 +8396,15 @@
      "line": 5.5,
      "name": "Ausar Thompson Assists",
      "oddID": "assists-AUSAR_THOMPSON_1_NBA-game-ou-under",
-     "odds": -152,
+     "odds": -154,
      "opposing": "assists-AUSAR_THOMPSON_1_NBA-game-ou-over",
      "period": "game",
      "player": "AUSAR_THOMPSON_1_NBA",
      "seen": [
+      [
+       5.5,
+       -154
+      ],
       [
        5.5,
        -152
@@ -7543,11 +8427,11 @@
       ],
       [
        14.5,
-       255
+       260
       ],
       [
        19.5,
-       900
+       1000
       ]
      ],
      "available": true,
@@ -7580,8 +8464,16 @@
        255
       ],
       [
+       14.5,
+       260
+      ],
+      [
        19.5,
        900
+      ],
+      [
+       19.5,
+       1000
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -7617,7 +8509,7 @@
      "alts": [
       [
        5.5,
-       -370
+       -390
       ],
       [
        9.5,
@@ -7625,11 +8517,11 @@
       ],
       [
        11.5,
-       600
+       630
       ],
       [
        13.5,
-       1400
+       1500
       ]
      ],
      "available": true,
@@ -7640,11 +8532,15 @@
      "line": 7.5,
      "name": "Ausar Thompson Rebounds",
      "oddID": "rebounds-AUSAR_THOMPSON_1_NBA-game-ou-over",
-     "odds": -108,
+     "odds": -106,
      "opposing": "rebounds-AUSAR_THOMPSON_1_NBA-game-ou-under",
      "period": "game",
      "player": "AUSAR_THOMPSON_1_NBA",
      "seen": [
+      [
+       5.5,
+       -390
+      ],
       [
        5.5,
        -370
@@ -7652,6 +8548,10 @@
       [
        7.5,
        -108
+      ],
+      [
+       7.5,
+       -106
       ],
       [
        9.5,
@@ -7662,8 +8562,16 @@
        600
       ],
       [
+       11.5,
+       630
+      ],
+      [
        13.5,
        1400
+      ],
+      [
+       13.5,
+       1500
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -7680,11 +8588,15 @@
      "line": 7.5,
      "name": "Ausar Thompson Rebounds",
      "oddID": "rebounds-AUSAR_THOMPSON_1_NBA-game-ou-under",
-     "odds": -122,
+     "odds": -125,
      "opposing": "rebounds-AUSAR_THOMPSON_1_NBA-game-ou-over",
      "period": "game",
      "player": "AUSAR_THOMPSON_1_NBA",
      "seen": [
+      [
+       7.5,
+       -125
+      ],
       [
        7.5,
        -122
@@ -7728,7 +8640,7 @@
      "line": null,
      "name": "Ausar Thompson Double-double",
      "oddID": "doubleDouble-AUSAR_THOMPSON_1_NBA-game-yn-yes",
-     "odds": 290,
+     "odds": 300,
      "opposing": "doubleDouble-AUSAR_THOMPSON_1_NBA-game-yn-no",
      "period": "game",
      "player": "AUSAR_THOMPSON_1_NBA",
@@ -7736,6 +8648,10 @@
       [
        null,
        290
+      ],
+      [
+       null,
+       300
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -7755,11 +8671,11 @@
       ],
       [
        19.5,
-       190
+       195
       ],
       [
        24.5,
-       700
+       750
       ]
      ],
      "available": true,
@@ -7770,7 +8686,7 @@
      "line": 16.5,
      "name": "Ausar Thompson Pts + Ast",
      "oddID": "points+assists-AUSAR_THOMPSON_1_NBA-game-ou-over",
-     "odds": -110,
+     "odds": -106,
      "opposing": "points+assists-AUSAR_THOMPSON_1_NBA-game-ou-under",
      "period": "game",
      "player": "AUSAR_THOMPSON_1_NBA",
@@ -7788,12 +8704,24 @@
        -110
       ],
       [
+       16.5,
+       -106
+      ],
+      [
        19.5,
        190
       ],
       [
+       19.5,
+       195
+      ],
+      [
        24.5,
        700
+      ],
+      [
+       24.5,
+       750
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -7810,11 +8738,15 @@
      "line": 16.5,
      "name": "Ausar Thompson Pts + Ast",
      "oddID": "points+assists-AUSAR_THOMPSON_1_NBA-game-ou-under",
-     "odds": -120,
+     "odds": -125,
      "opposing": "points+assists-AUSAR_THOMPSON_1_NBA-game-ou-over",
      "period": "game",
      "player": "AUSAR_THOMPSON_1_NBA",
      "seen": [
+      [
+       16.5,
+       -125
+      ],
       [
        16.5,
        -120
@@ -7832,8 +8764,12 @@
        -350
       ],
       [
+       24.5,
+       100
+      ],
+      [
        29.5,
-       285
+       300
       ],
       [
        34.5,
@@ -7841,7 +8777,7 @@
       ],
       [
        39.5,
-       1700
+       1800
       ]
      ],
      "available": true,
@@ -7849,10 +8785,10 @@
      "book": "fanduel",
      "entity": "AUSAR_THOMPSON_1_NBA",
      "kind": "prop",
-     "line": 24.5,
+     "line": 23.5,
      "name": "Ausar Thompson Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-AUSAR_THOMPSON_1_NBA-game-ou-over",
-     "odds": -102,
+     "odds": -130,
      "opposing": "points+rebounds+assists-AUSAR_THOMPSON_1_NBA-game-ou-under",
      "period": "game",
      "player": "AUSAR_THOMPSON_1_NBA",
@@ -7862,12 +8798,24 @@
        -350
       ],
       [
+       23.5,
+       -130
+      ],
+      [
        24.5,
        -102
       ],
       [
+       24.5,
+       100
+      ],
+      [
        29.5,
        285
+      ],
+      [
+       29.5,
+       300
       ],
       [
        34.5,
@@ -7876,6 +8824,10 @@
       [
        39.5,
        1700
+      ],
+      [
+       39.5,
+       1800
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -7889,14 +8841,18 @@
      "book": "fanduel",
      "entity": "AUSAR_THOMPSON_1_NBA",
      "kind": "prop",
-     "line": 24.5,
+     "line": 23.5,
      "name": "Ausar Thompson Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-AUSAR_THOMPSON_1_NBA-game-ou-under",
-     "odds": -130,
+     "odds": -102,
      "opposing": "points+rebounds+assists-AUSAR_THOMPSON_1_NBA-game-ou-over",
      "period": "game",
      "player": "AUSAR_THOMPSON_1_NBA",
      "seen": [
+      [
+       23.5,
+       -102
+      ],
       [
        24.5,
        -130
@@ -7915,15 +8871,15 @@
       ],
       [
        19.5,
-       110
+       112
       ],
       [
        24.5,
-       340
+       350
       ],
       [
        29.5,
-       1000
+       1060
       ]
      ],
      "available": true,
@@ -7952,12 +8908,24 @@
        110
       ],
       [
+       19.5,
+       112
+      ],
+      [
        24.5,
        340
       ],
       [
+       24.5,
+       350
+      ],
+      [
        29.5,
        1000
+      ],
+      [
+       29.5,
+       1060
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -7993,15 +8961,15 @@
      "alts": [
       [
        9.5,
-       -500
+       -520
       ],
       [
        14.5,
-       172
+       180
       ],
       [
        19.5,
-       900
+       1000
       ]
      ],
      "available": true,
@@ -8012,11 +8980,15 @@
      "line": 12.5,
      "name": "Ausar Thompson Reb + Ast",
      "oddID": "rebounds+assists-AUSAR_THOMPSON_1_NBA-game-ou-over",
-     "odds": -132,
+     "odds": -128,
      "opposing": "rebounds+assists-AUSAR_THOMPSON_1_NBA-game-ou-under",
      "period": "game",
      "player": "AUSAR_THOMPSON_1_NBA",
      "seen": [
+      [
+       9.5,
+       -520
+      ],
       [
        9.5,
        -500
@@ -8026,12 +8998,24 @@
        -132
       ],
       [
+       12.5,
+       -128
+      ],
+      [
        14.5,
        172
       ],
       [
+       14.5,
+       180
+      ],
+      [
        19.5,
        900
+      ],
+      [
+       19.5,
+       1000
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -8048,11 +9032,15 @@
      "line": 12.5,
      "name": "Ausar Thompson Reb + Ast",
      "oddID": "rebounds+assists-AUSAR_THOMPSON_1_NBA-game-ou-under",
-     "odds": 100,
+     "odds": -102,
      "opposing": "rebounds+assists-AUSAR_THOMPSON_1_NBA-game-ou-over",
      "period": "game",
      "player": "AUSAR_THOMPSON_1_NBA",
      "seen": [
+      [
+       12.5,
+       -102
+      ],
       [
        12.5,
        100
@@ -8092,10 +9080,6 @@
       [
        3.5,
        470
-      ],
-      [
-       5.5,
-       2000
       ]
      ],
      "available": true,
@@ -8106,7 +9090,7 @@
      "line": 1.5,
      "name": "Duncan Robinson Assists",
      "oddID": "assists-DUNCAN_ROBINSON_1_NBA-game-ou-over",
-     "odds": -162,
+     "odds": -158,
      "opposing": "assists-DUNCAN_ROBINSON_1_NBA-game-ou-under",
      "period": "game",
      "player": "DUNCAN_ROBINSON_1_NBA",
@@ -8114,6 +9098,10 @@
       [
        1.5,
        -162
+      ],
+      [
+       1.5,
+       -158
       ],
       [
        3.5,
@@ -8157,11 +9145,11 @@
      "alts": [
       [
        4.5,
-       -1800
+       -1700
       ],
       [
        9.5,
-       -186
+       -184
       ],
       [
        14.5,
@@ -8169,11 +9157,11 @@
       ],
       [
        19.5,
-       680
+       750
       ],
       [
        24.5,
-       1800
+       1700
       ]
      ],
      "available": true,
@@ -8194,8 +9182,16 @@
        -1800
       ],
       [
+       4.5,
+       -1700
+      ],
+      [
        9.5,
        -186
+      ],
+      [
+       9.5,
+       -184
       ],
       [
        11.5,
@@ -8208,6 +9204,14 @@
       [
        19.5,
        680
+      ],
+      [
+       19.5,
+       750
+      ],
+      [
+       24.5,
+       1700
       ],
       [
        24.5,
@@ -8247,7 +9251,7 @@
      "alts": [
       [
        4.5,
-       -1400
+       -1500
       ],
       [
        9.5,
@@ -8255,7 +9259,7 @@
       ],
       [
        14.5,
-       280
+       265
       ],
       [
        19.5,
@@ -8270,11 +9274,15 @@
      "line": 10.5,
      "name": "John Collins Points",
      "oddID": "points-JOHN_COLLINS_1_NBA-game-ou-over",
-     "odds": -118,
+     "odds": -120,
      "opposing": "points-JOHN_COLLINS_1_NBA-game-ou-under",
      "period": "game",
      "player": "JOHN_COLLINS_1_NBA",
      "seen": [
+      [
+       4.5,
+       -1500
+      ],
       [
        4.5,
        -1400
@@ -8285,7 +9293,15 @@
       ],
       [
        10.5,
+       -120
+      ],
+      [
+       10.5,
        -118
+      ],
+      [
+       14.5,
+       265
       ],
       [
        14.5,
@@ -8310,7 +9326,7 @@
      "line": 10.5,
      "name": "John Collins Points",
      "oddID": "points-JOHN_COLLINS_1_NBA-game-ou-under",
-     "odds": -112,
+     "odds": -110,
      "opposing": "points-JOHN_COLLINS_1_NBA-game-ou-over",
      "period": "game",
      "player": "JOHN_COLLINS_1_NBA",
@@ -8318,6 +9334,10 @@
       [
        10.5,
        -112
+      ],
+      [
+       10.5,
+       -110
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -8403,7 +9423,7 @@
      "alts": [
       [
        3.5,
-       -370
+       -360
       ],
       [
        7.5,
@@ -8411,7 +9431,7 @@
       ],
       [
        9.5,
-       900
+       1000
       ]
      ],
      "available": true,
@@ -8422,7 +9442,7 @@
      "line": 5.5,
      "name": "John Collins Rebounds",
      "oddID": "rebounds-JOHN_COLLINS_1_NBA-game-ou-over",
-     "odds": 116,
+     "odds": 118,
      "opposing": "rebounds-JOHN_COLLINS_1_NBA-game-ou-under",
      "period": "game",
      "player": "JOHN_COLLINS_1_NBA",
@@ -8432,8 +9452,16 @@
        -370
       ],
       [
+       3.5,
+       -360
+      ],
+      [
        5.5,
        116
+      ],
+      [
+       5.5,
+       118
       ],
       [
        7.5,
@@ -8442,6 +9470,10 @@
       [
        9.5,
        900
+      ],
+      [
+       9.5,
+       1000
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -8458,11 +9490,15 @@
      "line": 5.5,
      "name": "John Collins Rebounds",
      "oddID": "rebounds-JOHN_COLLINS_1_NBA-game-ou-under",
-     "odds": -154,
+     "odds": -158,
      "opposing": "rebounds-JOHN_COLLINS_1_NBA-game-ou-over",
      "period": "game",
      "player": "JOHN_COLLINS_1_NBA",
      "seen": [
+      [
+       5.5,
+       -158
+      ],
       [
        5.5,
        -154
@@ -8485,7 +9521,7 @@
       ],
       [
        3.5,
-       285
+       265
       ],
       [
        4.5,
@@ -8520,6 +9556,10 @@
       [
        2.5,
        106
+      ],
+      [
+       3.5,
+       265
       ],
       [
        3.5,
@@ -8567,7 +9607,7 @@
      "alts": [
       [
        0.5,
-       -265
+       -260
       ],
       [
        2.5,
@@ -8586,7 +9626,7 @@
      "line": 1.5,
      "name": "John Collins 3-pointers made",
      "oddID": "threePointersMade-JOHN_COLLINS_1_NBA-game-ou-over",
-     "odds": 182,
+     "odds": 188,
      "opposing": "threePointersMade-JOHN_COLLINS_1_NBA-game-ou-under",
      "period": "game",
      "player": "JOHN_COLLINS_1_NBA",
@@ -8596,8 +9636,16 @@
        -265
       ],
       [
+       0.5,
+       -260
+      ],
+      [
        1.5,
        182
+      ],
+      [
+       1.5,
+       188
       ],
       [
        2.5,
@@ -8622,11 +9670,15 @@
      "line": 1.5,
      "name": "John Collins 3-pointers made",
      "oddID": "threePointersMade-JOHN_COLLINS_1_NBA-game-ou-under",
-     "odds": -250,
+     "odds": -260,
      "opposing": "threePointersMade-JOHN_COLLINS_1_NBA-game-ou-over",
      "period": "game",
      "player": "JOHN_COLLINS_1_NBA",
      "seen": [
+      [
+       1.5,
+       -260
+      ],
       [
        1.5,
        -250
@@ -8641,7 +9693,7 @@
      "alts": [
       [
        4.5,
-       -970
+       -850
       ],
       [
        14.5,
@@ -8668,6 +9720,10 @@
       [
        4.5,
        -970
+      ],
+      [
+       4.5,
+       -850
       ],
       [
        9.5,
@@ -8715,27 +9771,27 @@
      "alts": [
       [
        3.5,
-       -900
+       -850
       ],
       [
        5.5,
-       -200
+       -205
       ],
       [
        7.5,
-       164
+       158
       ],
       [
        9.5,
-       390
+       360
       ],
       [
        11.5,
-       1000
+       900
       ],
       [
        13.5,
-       2000
+       1800
       ]
      ],
      "available": true,
@@ -8746,7 +9802,7 @@
      "line": 6.5,
      "name": "Paul Reed Rebounds",
      "oddID": "rebounds-PAUL_REED_1_NBA-game-ou-over",
-     "odds": -110,
+     "odds": -112,
      "opposing": "rebounds-PAUL_REED_1_NBA-game-ou-under",
      "period": "game",
      "player": "PAUL_REED_1_NBA",
@@ -8756,8 +9812,20 @@
        -900
       ],
       [
+       3.5,
+       -850
+      ],
+      [
+       5.5,
+       -205
+      ],
+      [
        5.5,
        -200
+      ],
+      [
+       6.5,
+       -112
       ],
       [
        6.5,
@@ -8765,7 +9833,15 @@
       ],
       [
        7.5,
+       158
+      ],
+      [
+       7.5,
        164
+      ],
+      [
+       9.5,
+       360
       ],
       [
        9.5,
@@ -8773,7 +9849,15 @@
       ],
       [
        11.5,
+       900
+      ],
+      [
+       11.5,
        1000
+      ],
+      [
+       13.5,
+       1800
       ],
       [
        13.5,
@@ -8794,7 +9878,7 @@
      "line": 6.5,
      "name": "Paul Reed Rebounds",
      "oddID": "rebounds-PAUL_REED_1_NBA-game-ou-under",
-     "odds": -120,
+     "odds": -118,
      "opposing": "rebounds-PAUL_REED_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAUL_REED_1_NBA",
@@ -8802,6 +9886,10 @@
       [
        6.5,
        -120
+      ],
+      [
+       6.5,
+       -118
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -8821,7 +9909,7 @@
       ],
       [
        19.5,
-       390
+       410
       ],
       [
        24.5,
@@ -8836,7 +9924,7 @@
      "line": 13.5,
      "name": "Duncan Robinson Pts + Ast",
      "oddID": "points+assists-DUNCAN_ROBINSON_1_NBA-game-ou-over",
-     "odds": -104,
+     "odds": -102,
      "opposing": "points+assists-DUNCAN_ROBINSON_1_NBA-game-ou-under",
      "period": "game",
      "player": "DUNCAN_ROBINSON_1_NBA",
@@ -8850,12 +9938,20 @@
        -104
       ],
       [
+       13.5,
+       -102
+      ],
+      [
        14.5,
        115
       ],
       [
        19.5,
        390
+      ],
+      [
+       19.5,
+       410
       ],
       [
        24.5,
@@ -8899,7 +9995,7 @@
       ],
       [
        14.5,
-       -136
+       -132
       ],
       [
        19.5,
@@ -8907,7 +10003,7 @@
       ],
       [
        24.5,
-       700
+       750
       ],
       [
        29.5,
@@ -8936,6 +10032,10 @@
        -136
       ],
       [
+       14.5,
+       -132
+      ],
+      [
        15.5,
        -102
       ],
@@ -8946,6 +10046,10 @@
       [
        24.5,
        700
+      ],
+      [
+       24.5,
+       750
       ],
       [
        29.5,
@@ -8985,7 +10089,7 @@
      "alts": [
       [
        9.5,
-       -330
+       -340
       ],
       [
        14.5,
@@ -8993,11 +10097,11 @@
       ],
       [
        19.5,
-       400
+       420
       ],
       [
        24.5,
-       1100
+       1200
       ]
      ],
      "available": true,
@@ -9008,14 +10112,22 @@
      "line": 13.5,
      "name": "Duncan Robinson Pts + Reb",
      "oddID": "points+rebounds-DUNCAN_ROBINSON_1_NBA-game-ou-over",
-     "odds": -102,
+     "odds": -104,
      "opposing": "points+rebounds-DUNCAN_ROBINSON_1_NBA-game-ou-under",
      "period": "game",
      "player": "DUNCAN_ROBINSON_1_NBA",
      "seen": [
       [
        9.5,
+       -340
+      ],
+      [
+       9.5,
        -330
+      ],
+      [
+       13.5,
+       -104
       ],
       [
        13.5,
@@ -9030,8 +10142,16 @@
        400
       ],
       [
+       19.5,
+       420
+      ],
+      [
        24.5,
        1100
+      ],
+      [
+       24.5,
+       1200
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -9048,7 +10168,7 @@
      "line": 13.5,
      "name": "Duncan Robinson Pts + Reb",
      "oddID": "points+rebounds-DUNCAN_ROBINSON_1_NBA-game-ou-under",
-     "odds": -130,
+     "odds": -128,
      "opposing": "points+rebounds-DUNCAN_ROBINSON_1_NBA-game-ou-over",
      "period": "game",
      "player": "DUNCAN_ROBINSON_1_NBA",
@@ -9056,6 +10176,10 @@
       [
        13.5,
        -130
+      ],
+      [
+       13.5,
+       -128
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -9067,7 +10191,7 @@
      "alts": [
       [
        9.5,
-       -850
+       -900
       ],
       [
        14.5,
@@ -9094,11 +10218,15 @@
      "line": 15.5,
      "name": "John Collins Pts + Reb",
      "oddID": "points+rebounds-JOHN_COLLINS_1_NBA-game-ou-over",
-     "odds": -130,
+     "odds": -128,
      "opposing": "points+rebounds-JOHN_COLLINS_1_NBA-game-ou-under",
      "period": "game",
      "player": "JOHN_COLLINS_1_NBA",
      "seen": [
+      [
+       9.5,
+       -900
+      ],
       [
        9.5,
        -850
@@ -9110,6 +10238,10 @@
       [
        15.5,
        -130
+      ],
+      [
+       15.5,
+       -128
       ],
       [
        19.5,
@@ -9138,11 +10270,15 @@
      "line": 15.5,
      "name": "John Collins Pts + Reb",
      "oddID": "points+rebounds-JOHN_COLLINS_1_NBA-game-ou-under",
-     "odds": -102,
+     "odds": -104,
      "opposing": "points+rebounds-JOHN_COLLINS_1_NBA-game-ou-over",
      "period": "game",
      "player": "JOHN_COLLINS_1_NBA",
      "seen": [
+      [
+       15.5,
+       -104
+      ],
       [
        15.5,
        -102
@@ -9162,7 +10298,7 @@
      "line": null,
      "name": "John Collins Double-double",
      "oddID": "doubleDouble-JOHN_COLLINS_1_NBA-game-yn-yes",
-     "odds": 920,
+     "odds": 1100,
      "opposing": "doubleDouble-JOHN_COLLINS_1_NBA-game-yn-no",
      "period": "game",
      "player": "JOHN_COLLINS_1_NBA",
@@ -9170,6 +10306,10 @@
       [
        null,
        920
+      ],
+      [
+       null,
+       1100
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -9205,11 +10345,65 @@
      "alts": [
       [
        9.5,
+       -900
+      ],
+      [
+       14.5,
+       -194
+      ],
+      [
+       19.5,
+       168
+      ],
+      [
+       24.5,
+       500
+      ],
+      [
+       29.5,
+       1300
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "PAUL_REED_1_NBA",
+     "kind": "prop",
+     "line": 16.5,
+     "name": "Paul Reed Pts + Reb",
+     "oddID": "points+rebounds-PAUL_REED_1_NBA-game-ou-over",
+     "odds": -120,
+     "opposing": "points+rebounds-PAUL_REED_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "PAUL_REED_1_NBA",
+     "seen": [
+      [
+       9.5,
        -1100
+      ],
+      [
+       9.5,
+       -900
       ],
       [
        14.5,
        -200
+      ],
+      [
+       14.5,
+       -194
+      ],
+      [
+       16.5,
+       -120
+      ],
+      [
+       16.5,
+       -118
+      ],
+      [
+       19.5,
+       168
       ],
       [
        19.5,
@@ -9221,41 +10415,7 @@
       ],
       [
        29.5,
-       1400
-      ]
-     ],
-     "available": true,
-     "betType": "ou",
-     "book": "fanduel",
-     "entity": "PAUL_REED_1_NBA",
-     "kind": "prop",
-     "line": 16.5,
-     "name": "Paul Reed Pts + Reb",
-     "oddID": "points+rebounds-PAUL_REED_1_NBA-game-ou-over",
-     "odds": -118,
-     "opposing": "points+rebounds-PAUL_REED_1_NBA-game-ou-under",
-     "period": "game",
-     "player": "PAUL_REED_1_NBA",
-     "seen": [
-      [
-       9.5,
-       -1100
-      ],
-      [
-       14.5,
-       -200
-      ],
-      [
-       16.5,
-       -118
-      ],
-      [
-       19.5,
-       172
-      ],
-      [
-       24.5,
-       500
+       1300
       ],
       [
        29.5,
@@ -9276,7 +10436,7 @@
      "line": 16.5,
      "name": "Paul Reed Pts + Reb",
      "oddID": "points+rebounds-PAUL_REED_1_NBA-game-ou-under",
-     "odds": -112,
+     "odds": -110,
      "opposing": "points+rebounds-PAUL_REED_1_NBA-game-ou-over",
      "period": "game",
      "player": "PAUL_REED_1_NBA",
@@ -9284,6 +10444,10 @@
       [
        16.5,
        -112
+      ],
+      [
+       16.5,
+       -110
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -9295,7 +10459,7 @@
      "alts": [
       [
        4.5,
-       158
+       154
       ]
      ],
      "available": true,
@@ -9306,7 +10470,7 @@
      "line": 3.5,
      "name": "Duncan Robinson Reb + Ast",
      "oddID": "rebounds+assists-DUNCAN_ROBINSON_1_NBA-game-ou-over",
-     "odds": -144,
+     "odds": -140,
      "opposing": "rebounds+assists-DUNCAN_ROBINSON_1_NBA-game-ou-under",
      "period": "game",
      "player": "DUNCAN_ROBINSON_1_NBA",
@@ -9314,6 +10478,14 @@
       [
        3.5,
        -144
+      ],
+      [
+       3.5,
+       -140
+      ],
+      [
+       4.5,
+       154
       ],
       [
        4.5,
@@ -9334,11 +10506,15 @@
      "line": 3.5,
      "name": "Duncan Robinson Reb + Ast",
      "oddID": "rebounds+assists-DUNCAN_ROBINSON_1_NBA-game-ou-under",
-     "odds": 108,
+     "odds": 106,
      "opposing": "rebounds+assists-DUNCAN_ROBINSON_1_NBA-game-ou-over",
      "period": "game",
      "player": "DUNCAN_ROBINSON_1_NBA",
      "seen": [
+      [
+       3.5,
+       106
+      ],
       [
        3.5,
        108
@@ -9382,7 +10558,7 @@
      "line": null,
      "name": "John Collins 3-pointers made",
      "oddID": "threePointersMade-JOHN_COLLINS_1_NBA-game-yn-yes",
-     "odds": -265,
+     "odds": -260,
      "opposing": "threePointersMade-JOHN_COLLINS_1_NBA-game-yn-no",
      "period": "game",
      "player": "JOHN_COLLINS_1_NBA",
@@ -9390,6 +10566,10 @@
       [
        null,
        -265
+      ],
+      [
+       null,
+       -260
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -9401,15 +10581,15 @@
      "alts": [
       [
        4.5,
-       -220
+       -225
       ],
       [
        9.5,
-       265
+       285
       ],
       [
        14.5,
-       1060
+       1100
       ]
      ],
      "available": true,
@@ -9420,11 +10600,15 @@
      "line": 6.5,
      "name": "Sam Hauser Points",
      "oddID": "points-SAM_HAUSER_1_NBA-game-ou-over",
-     "odds": -104,
+     "odds": -102,
      "opposing": "points-SAM_HAUSER_1_NBA-game-ou-under",
      "period": "game",
      "player": "SAM_HAUSER_1_NBA",
      "seen": [
+      [
+       4.5,
+       -225
+      ],
       [
        4.5,
        -220
@@ -9434,12 +10618,24 @@
        -104
       ],
       [
+       6.5,
+       -102
+      ],
+      [
        9.5,
        265
       ],
       [
+       9.5,
+       285
+      ],
+      [
        14.5,
        1060
+      ],
+      [
+       14.5,
+       1100
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -9456,11 +10652,15 @@
      "line": 6.5,
      "name": "Sam Hauser Points",
      "oddID": "points-SAM_HAUSER_1_NBA-game-ou-under",
-     "odds": -125,
+     "odds": -130,
      "opposing": "points-SAM_HAUSER_1_NBA-game-ou-over",
      "period": "game",
      "player": "SAM_HAUSER_1_NBA",
      "seen": [
+      [
+       6.5,
+       -130
+      ],
       [
        6.5,
        -125
@@ -9475,11 +10675,11 @@
      "alts": [
       [
        3.5,
-       168
+       176
       ],
       [
        5.5,
-       630
+       750
       ],
       [
        7.5,
@@ -9494,11 +10694,15 @@
      "line": 2.5,
      "name": "Sam Hauser Rebounds",
      "oddID": "rebounds-SAM_HAUSER_1_NBA-game-ou-over",
-     "odds": -138,
+     "odds": -140,
      "opposing": "rebounds-SAM_HAUSER_1_NBA-game-ou-under",
      "period": "game",
      "player": "SAM_HAUSER_1_NBA",
      "seen": [
+      [
+       2.5,
+       -140
+      ],
       [
        2.5,
        -138
@@ -9508,8 +10712,16 @@
        168
       ],
       [
+       3.5,
+       176
+      ],
+      [
        5.5,
        630
+      ],
+      [
+       5.5,
+       750
       ],
       [
        7.5,
@@ -9530,7 +10742,7 @@
      "line": 2.5,
      "name": "Sam Hauser Rebounds",
      "oddID": "rebounds-SAM_HAUSER_1_NBA-game-ou-under",
-     "odds": 104,
+     "odds": 106,
      "opposing": "rebounds-SAM_HAUSER_1_NBA-game-ou-over",
      "period": "game",
      "player": "SAM_HAUSER_1_NBA",
@@ -9538,6 +10750,10 @@
       [
        2.5,
        104
+      ],
+      [
+       2.5,
+       106
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -9549,11 +10765,11 @@
      "alts": [
       [
        14.5,
-       400
+       420
       ],
       [
        19.5,
-       1200
+       1300
       ]
      ],
      "available": true,
@@ -9564,7 +10780,7 @@
      "line": 9.5,
      "name": "Sam Hauser Pts + Reb",
      "oddID": "points+rebounds-SAM_HAUSER_1_NBA-game-ou-over",
-     "odds": -104,
+     "odds": -102,
      "opposing": "points+rebounds-SAM_HAUSER_1_NBA-game-ou-under",
      "period": "game",
      "player": "SAM_HAUSER_1_NBA",
@@ -9574,12 +10790,24 @@
        -104
       ],
       [
+       9.5,
+       -102
+      ],
+      [
        14.5,
        400
       ],
       [
+       14.5,
+       420
+      ],
+      [
        19.5,
        1200
+      ],
+      [
+       19.5,
+       1300
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -9596,11 +10824,15 @@
      "line": 9.5,
      "name": "Sam Hauser Pts + Reb",
      "oddID": "points+rebounds-SAM_HAUSER_1_NBA-game-ou-under",
-     "odds": -128,
+     "odds": -130,
      "opposing": "points+rebounds-SAM_HAUSER_1_NBA-game-ou-over",
      "period": "game",
      "player": "SAM_HAUSER_1_NBA",
      "seen": [
+      [
+       9.5,
+       -130
+      ],
       [
        9.5,
        -128
@@ -9612,7 +10844,7 @@
      "team": "BOS"
     }
    ],
-   "pulledAt": "2026-12-04T13:31:47Z",
+   "pulledAt": "2026-12-04T15:58:36Z",
    "start": "2026-12-06T00:30:00.000Z",
    "started": false
   },
@@ -11899,11 +13131,15 @@
      "line": null,
      "name": "Deni Avdija First basket",
      "oddID": "firstBasket-DENI_AVDIJA_1_NBA-game-yn-yes",
-     "odds": 600,
+     "odds": 550,
      "opposing": "firstBasket-DENI_AVDIJA_1_NBA-game-yn-no",
      "period": "game",
      "player": "DENI_AVDIJA_1_NBA",
      "seen": [
+      [
+       null,
+       550
+      ],
       [
        null,
        600
@@ -11923,7 +13159,7 @@
      "line": null,
      "name": "Donovan Clingan First basket",
      "oddID": "firstBasket-DONOVAN_CLINGAN_1_NBA-game-yn-yes",
-     "odds": 800,
+     "odds": 850,
      "opposing": "firstBasket-DONOVAN_CLINGAN_1_NBA-game-yn-no",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
@@ -11931,6 +13167,10 @@
       [
        null,
        800
+      ],
+      [
+       null,
+       850
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -11947,7 +13187,7 @@
      "line": null,
      "name": "Jaylen Wells First basket",
      "oddID": "firstBasket-JAYLEN_WELLS_1_NBA-game-yn-yes",
-     "odds": 950,
+     "odds": 1000,
      "opposing": "firstBasket-JAYLEN_WELLS_1_NBA-game-yn-no",
      "period": "game",
      "player": "JAYLEN_WELLS_1_NBA",
@@ -11955,6 +13195,10 @@
       [
        null,
        950
+      ],
+      [
+       null,
+       1000
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -11971,7 +13215,7 @@
      "line": null,
      "name": "Ja Morant First basket",
      "oddID": "firstBasket-JA_MORANT_1_NBA-game-yn-yes",
-     "odds": 700,
+     "odds": 800,
      "opposing": "firstBasket-JA_MORANT_1_NBA-game-yn-no",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
@@ -11979,6 +13223,10 @@
       [
        null,
        700
+      ],
+      [
+       null,
+       800
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -12090,19 +13338,19 @@
       ],
       [
        19.5,
-       -150
+       -154
       ],
       [
        24.5,
-       190
+       180
       ],
       [
        29.5,
-       450
+       460
       ],
       [
        34.5,
-       1100
+       1060
       ]
      ],
      "available": true,
@@ -12124,6 +13372,10 @@
       ],
       [
        19.5,
+       -154
+      ],
+      [
+       19.5,
        -150
       ],
       [
@@ -12132,11 +13384,23 @@
       ],
       [
        24.5,
+       180
+      ],
+      [
+       24.5,
        190
       ],
       [
        29.5,
        450
+      ],
+      [
+       29.5,
+       460
+      ],
+      [
+       34.5,
+       1060
       ],
       [
        34.5,
@@ -12176,7 +13440,7 @@
      "alts": [
       [
        1.5,
-       -295
+       -310
       ],
       [
        3.5,
@@ -12184,11 +13448,11 @@
       ],
       [
        4.5,
-       650
+       600
       ],
       [
        5.5,
-       1200
+       1100
       ]
      ],
      "available": true,
@@ -12199,14 +13463,22 @@
      "line": 2.5,
      "name": "Ty Jerome 3-pointers made",
      "oddID": "threePointersMade-TY_JEROME_1_NBA-game-ou-over",
-     "odds": 102,
+     "odds": 100,
      "opposing": "threePointersMade-TY_JEROME_1_NBA-game-ou-under",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
      "seen": [
       [
        1.5,
+       -310
+      ],
+      [
+       1.5,
        -295
+      ],
+      [
+       2.5,
+       100
       ],
       [
        2.5,
@@ -12218,7 +13490,15 @@
       ],
       [
        4.5,
+       600
+      ],
+      [
+       4.5,
        650
+      ],
+      [
+       5.5,
+       1100
       ],
       [
        5.5,
@@ -12239,7 +13519,7 @@
      "line": 2.5,
      "name": "Ty Jerome 3-pointers made",
      "oddID": "threePointersMade-TY_JEROME_1_NBA-game-ou-under",
-     "odds": -136,
+     "odds": -132,
      "opposing": "threePointersMade-TY_JEROME_1_NBA-game-ou-over",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
@@ -12247,6 +13527,10 @@
       [
        2.5,
        -136
+      ],
+      [
+       2.5,
+       -132
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -12258,15 +13542,15 @@
      "alts": [
       [
        3.5,
-       -230
+       -245
       ],
       [
        5.5,
-       190
+       196
       ],
       [
        7.5,
-       630
+       680
       ],
       [
        9.5,
@@ -12281,11 +13565,15 @@
      "line": 4.5,
      "name": "Ty Jerome Assists",
      "oddID": "assists-TY_JEROME_1_NBA-game-ou-over",
-     "odds": -108,
+     "odds": -106,
      "opposing": "assists-TY_JEROME_1_NBA-game-ou-under",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
      "seen": [
+      [
+       3.5,
+       -245
+      ],
       [
        3.5,
        -230
@@ -12295,12 +13583,24 @@
        -108
       ],
       [
+       4.5,
+       -106
+      ],
+      [
        5.5,
        190
       ],
       [
+       5.5,
+       196
+      ],
+      [
        7.5,
        630
+      ],
+      [
+       7.5,
+       680
       ],
       [
        9.5,
@@ -12341,10 +13641,6 @@
       [
        5.5,
        630
-      ],
-      [
-       7.5,
-       2000
       ]
      ],
      "available": true,
@@ -12355,11 +13651,15 @@
      "line": 3.5,
      "name": "Ty Jerome Rebounds",
      "oddID": "rebounds-TY_JEROME_1_NBA-game-ou-over",
-     "odds": 142,
+     "odds": 140,
      "opposing": "rebounds-TY_JEROME_1_NBA-game-ou-under",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
      "seen": [
+      [
+       3.5,
+       140
+      ],
       [
        3.5,
        142
@@ -12387,7 +13687,7 @@
      "line": 3.5,
      "name": "Ty Jerome Rebounds",
      "oddID": "rebounds-TY_JEROME_1_NBA-game-ou-under",
-     "odds": -192,
+     "odds": -188,
      "opposing": "rebounds-TY_JEROME_1_NBA-game-ou-over",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
@@ -12395,6 +13695,10 @@
       [
        3.5,
        -192
+      ],
+      [
+       3.5,
+       -188
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -12406,11 +13710,11 @@
      "alts": [
       [
        1.5,
-       -950
+       -1000
       ],
       [
        5.5,
-       360
+       350
       ],
       [
        7.5,
@@ -12425,18 +13729,30 @@
      "line": 3.5,
      "name": "Cedric Coward Assists",
      "oddID": "assists-CEDRIC_COWARD_1_NBA-game-ou-over",
-     "odds": -118,
+     "odds": -125,
      "opposing": "assists-CEDRIC_COWARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
      "seen": [
       [
        1.5,
+       -1000
+      ],
+      [
+       1.5,
        -950
       ],
       [
        3.5,
+       -125
+      ],
+      [
+       3.5,
        -118
+      ],
+      [
+       5.5,
+       350
       ],
       [
        5.5,
@@ -12461,7 +13777,7 @@
      "line": 3.5,
      "name": "Cedric Coward Assists",
      "oddID": "assists-CEDRIC_COWARD_1_NBA-game-ou-under",
-     "odds": -112,
+     "odds": -106,
      "opposing": "assists-CEDRIC_COWARD_1_NBA-game-ou-over",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
@@ -12469,6 +13785,10 @@
       [
        3.5,
        -112
+      ],
+      [
+       3.5,
+       -106
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -12484,15 +13804,15 @@
       ],
       [
        14.5,
-       -210
+       -205
       ],
       [
        19.5,
-       164
+       168
       ],
       [
        24.5,
-       480
+       470
       ],
       [
        29.5,
@@ -12507,7 +13827,7 @@
      "line": 16.5,
      "name": "Cedric Coward Points",
      "oddID": "points-CEDRIC_COWARD_1_NBA-game-ou-over",
-     "odds": -130,
+     "odds": -128,
      "opposing": "points-CEDRIC_COWARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
@@ -12521,12 +13841,28 @@
        -210
       ],
       [
+       14.5,
+       -205
+      ],
+      [
        16.5,
        -130
       ],
       [
+       16.5,
+       -128
+      ],
+      [
        19.5,
        164
+      ],
+      [
+       19.5,
+       168
+      ],
+      [
+       24.5,
+       470
       ],
       [
        24.5,
@@ -12558,11 +13894,15 @@
      "line": 16.5,
      "name": "Cedric Coward Points",
      "oddID": "points-CEDRIC_COWARD_1_NBA-game-ou-under",
-     "odds": -102,
+     "odds": -104,
      "opposing": "points-CEDRIC_COWARD_1_NBA-game-ou-over",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
      "seen": [
+      [
+       16.5,
+       -104
+      ],
       [
        16.5,
        -103
@@ -12581,7 +13921,7 @@
      "alts": [
       [
        3.5,
-       -1600
+       -1800
       ],
       [
        5.5,
@@ -12589,7 +13929,7 @@
       ],
       [
        9.5,
-       285
+       280
       ],
       [
        11.5,
@@ -12608,11 +13948,15 @@
      "line": 7.5,
      "name": "Cedric Coward Rebounds",
      "oddID": "rebounds-CEDRIC_COWARD_1_NBA-game-ou-over",
-     "odds": 120,
+     "odds": 116,
      "opposing": "rebounds-CEDRIC_COWARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
      "seen": [
+      [
+       3.5,
+       -1800
+      ],
       [
        3.5,
        -1600
@@ -12623,7 +13967,15 @@
       ],
       [
        7.5,
+       116
+      ],
+      [
+       7.5,
        120
+      ],
+      [
+       9.5,
+       280
       ],
       [
        9.5,
@@ -12652,7 +14004,7 @@
      "line": 7.5,
      "name": "Cedric Coward Rebounds",
      "oddID": "rebounds-CEDRIC_COWARD_1_NBA-game-ou-under",
-     "odds": -158,
+     "odds": -154,
      "opposing": "rebounds-CEDRIC_COWARD_1_NBA-game-ou-over",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
@@ -12660,6 +14012,10 @@
       [
        7.5,
        -158
+      ],
+      [
+       7.5,
+       -154
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -12671,15 +14027,15 @@
      "alts": [
       [
        0.5,
-       -1200
+       -1100
       ],
       [
        1.5,
-       -210
+       -215
       ],
       [
        3.5,
-       390
+       400
       ],
       [
        4.5,
@@ -12708,6 +14064,14 @@
        -1200
       ],
       [
+       0.5,
+       -1100
+      ],
+      [
+       1.5,
+       -215
+      ],
+      [
        1.5,
        -210
       ],
@@ -12718,6 +14082,10 @@
       [
        3.5,
        390
+      ],
+      [
+       3.5,
+       400
       ],
       [
        4.5,
@@ -12765,7 +14133,7 @@
       ],
       [
        9.5,
-       -158
+       -154
       ],
       [
        14.5,
@@ -12773,7 +14141,7 @@
       ],
       [
        19.5,
-       1000
+       870
       ]
      ],
      "available": true,
@@ -12784,7 +14152,7 @@
      "line": 10.5,
      "name": "Jaylen Wells Points",
      "oddID": "points-JAYLEN_WELLS_1_NBA-game-ou-over",
-     "odds": -114,
+     "odds": -112,
      "opposing": "points-JAYLEN_WELLS_1_NBA-game-ou-under",
      "period": "game",
      "player": "JAYLEN_WELLS_1_NBA",
@@ -12798,12 +14166,24 @@
        -158
       ],
       [
+       9.5,
+       -154
+      ],
+      [
        10.5,
        -114
       ],
       [
+       10.5,
+       -112
+      ],
+      [
        14.5,
        280
+      ],
+      [
+       19.5,
+       870
       ],
       [
        19.5,
@@ -12824,11 +14204,15 @@
      "line": 10.5,
      "name": "Jaylen Wells Points",
      "oddID": "points-JAYLEN_WELLS_1_NBA-game-ou-under",
-     "odds": -114,
+     "odds": -118,
      "opposing": "points-JAYLEN_WELLS_1_NBA-game-ou-over",
      "period": "game",
      "player": "JAYLEN_WELLS_1_NBA",
      "seen": [
+      [
+       10.5,
+       -118
+      ],
       [
        10.5,
        -114
@@ -12843,11 +14227,11 @@
      "alts": [
       [
        4.5,
-       -320
+       -340
       ],
       [
        9.5,
-       200
+       190
       ],
       [
        14.5,
@@ -12862,18 +14246,30 @@
      "line": 7.5,
      "name": "Zach Edey Points",
      "oddID": "points-ZACH_EDEY_1_NBA-game-ou-over",
-     "odds": -102,
+     "odds": -104,
      "opposing": "points-ZACH_EDEY_1_NBA-game-ou-under",
      "period": "game",
      "player": "ZACH_EDEY_1_NBA",
      "seen": [
       [
        4.5,
+       -340
+      ],
+      [
+       4.5,
        -320
       ],
       [
        7.5,
+       -104
+      ],
+      [
+       7.5,
        -102
+      ],
+      [
+       9.5,
+       190
       ],
       [
        9.5,
@@ -12898,7 +14294,7 @@
      "line": 7.5,
      "name": "Zach Edey Points",
      "oddID": "points-ZACH_EDEY_1_NBA-game-ou-under",
-     "odds": -130,
+     "odds": -128,
      "opposing": "points-ZACH_EDEY_1_NBA-game-ou-over",
      "period": "game",
      "player": "ZACH_EDEY_1_NBA",
@@ -12906,6 +14302,10 @@
       [
        7.5,
        -130
+      ],
+      [
+       7.5,
+       -128
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -12987,7 +14387,7 @@
       ],
       [
        5.5,
-       -215
+       -225
       ],
       [
        7.5,
@@ -12999,7 +14399,7 @@
       ],
       [
        11.5,
-       830
+       800
       ],
       [
        13.5,
@@ -13014,7 +14414,7 @@
      "line": 6.5,
      "name": "Zach Edey Rebounds",
      "oddID": "rebounds-ZACH_EDEY_1_NBA-game-ou-over",
-     "odds": -125,
+     "odds": -128,
      "opposing": "rebounds-ZACH_EDEY_1_NBA-game-ou-under",
      "period": "game",
      "player": "ZACH_EDEY_1_NBA",
@@ -13025,7 +14425,15 @@
       ],
       [
        5.5,
+       -225
+      ],
+      [
+       5.5,
        -215
+      ],
+      [
+       6.5,
+       -128
       ],
       [
        6.5,
@@ -13038,6 +14446,10 @@
       [
        9.5,
        310
+      ],
+      [
+       11.5,
+       800
       ],
       [
        11.5,
@@ -13062,7 +14474,7 @@
      "line": 6.5,
      "name": "Zach Edey Rebounds",
      "oddID": "rebounds-ZACH_EDEY_1_NBA-game-ou-under",
-     "odds": -106,
+     "odds": -104,
      "opposing": "rebounds-ZACH_EDEY_1_NBA-game-ou-over",
      "period": "game",
      "player": "ZACH_EDEY_1_NBA",
@@ -13070,6 +14482,10 @@
       [
        6.5,
        -106
+      ],
+      [
+       6.5,
+       -104
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -13081,19 +14497,19 @@
      "alts": [
       [
        0.5,
-       -650
+       -620
       ],
       [
        2.5,
-       250
+       240
       ],
       [
        3.5,
-       680
+       600
       ],
       [
        4.5,
-       1700
+       1500
       ]
      ],
      "available": true,
@@ -13114,8 +14530,16 @@
        -650
       ],
       [
+       0.5,
+       -620
+      ],
+      [
        1.5,
        -130
+      ],
+      [
+       2.5,
+       240
       ],
       [
        2.5,
@@ -13123,7 +14547,15 @@
       ],
       [
        3.5,
+       600
+      ],
+      [
+       3.5,
        680
+      ],
+      [
+       4.5,
+       1500
       ],
       [
        4.5,
@@ -13163,11 +14595,11 @@
      "alts": [
       [
        19.5,
-       -800
+       -850
       ],
       [
        24.5,
-       -260
+       -265
       ],
       [
        29.5,
@@ -13194,14 +14626,22 @@
      "line": 28.5,
      "name": "Ty Jerome Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-TY_JEROME_1_NBA-game-ou-over",
-     "odds": -120,
+     "odds": -118,
      "opposing": "points+rebounds+assists-TY_JEROME_1_NBA-game-ou-under",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
      "seen": [
       [
        19.5,
+       -850
+      ],
+      [
+       19.5,
        -800
+      ],
+      [
+       24.5,
+       -265
       ],
       [
        24.5,
@@ -13210,6 +14650,10 @@
       [
        28.5,
        -120
+      ],
+      [
+       28.5,
+       -118
       ],
       [
        29.5,
@@ -13242,11 +14686,15 @@
      "line": 28.5,
      "name": "Ty Jerome Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-TY_JEROME_1_NBA-game-ou-under",
-     "odds": -110,
+     "odds": -112,
      "opposing": "points+rebounds+assists-TY_JEROME_1_NBA-game-ou-over",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
      "seen": [
+      [
+       28.5,
+       -112
+      ],
       [
        28.5,
        -110
@@ -13261,15 +14709,15 @@
      "alts": [
       [
        4.5,
-       -320
+       -310
       ],
       [
        9.5,
-       230
+       235
       ],
       [
        14.5,
-       1060
+       1000
       ]
      ],
      "available": true,
@@ -13280,7 +14728,7 @@
      "line": 6.5,
      "name": "Kris Murray Points",
      "oddID": "points-KRIS_MURRAY_1_NBA-game-ou-over",
-     "odds": -136,
+     "odds": -132,
      "opposing": "points-KRIS_MURRAY_1_NBA-game-ou-under",
      "period": "game",
      "player": "KRIS_MURRAY_1_NBA",
@@ -13290,12 +14738,28 @@
        -320
       ],
       [
+       4.5,
+       -310
+      ],
+      [
        6.5,
        -136
       ],
       [
+       6.5,
+       -132
+      ],
+      [
        9.5,
        230
+      ],
+      [
+       9.5,
+       235
+      ],
+      [
+       14.5,
+       1000
       ],
       [
        14.5,
@@ -13316,11 +14780,15 @@
      "line": 6.5,
      "name": "Kris Murray Points",
      "oddID": "points-KRIS_MURRAY_1_NBA-game-ou-under",
-     "odds": 102,
+     "odds": 100,
      "opposing": "points-KRIS_MURRAY_1_NBA-game-ou-over",
      "period": "game",
      "player": "KRIS_MURRAY_1_NBA",
      "seen": [
+      [
+       6.5,
+       100
+      ],
       [
        6.5,
        102
@@ -13335,7 +14803,7 @@
      "alts": [
       [
        3.5,
-       -200
+       -205
       ],
       [
        5.5,
@@ -13343,7 +14811,7 @@
       ],
       [
        7.5,
-       540
+       520
       ],
       [
        9.5,
@@ -13358,11 +14826,15 @@
      "line": 4.5,
      "name": "Kris Murray Rebounds",
      "oddID": "rebounds-KRIS_MURRAY_1_NBA-game-ou-over",
-     "odds": 100,
+     "odds": 102,
      "opposing": "rebounds-KRIS_MURRAY_1_NBA-game-ou-under",
      "period": "game",
      "player": "KRIS_MURRAY_1_NBA",
      "seen": [
+      [
+       3.5,
+       -205
+      ],
       [
        3.5,
        -200
@@ -13372,8 +14844,16 @@
        100
       ],
       [
+       4.5,
+       102
+      ],
+      [
        5.5,
        186
+      ],
+      [
+       7.5,
+       520
       ],
       [
        7.5,
@@ -13398,11 +14878,15 @@
      "line": 4.5,
      "name": "Kris Murray Rebounds",
      "oddID": "rebounds-KRIS_MURRAY_1_NBA-game-ou-under",
-     "odds": -132,
+     "odds": -136,
      "opposing": "rebounds-KRIS_MURRAY_1_NBA-game-ou-over",
      "period": "game",
      "player": "KRIS_MURRAY_1_NBA",
      "seen": [
+      [
+       4.5,
+       -136
+      ],
       [
        4.5,
        -132
@@ -13421,7 +14905,7 @@
       ],
       [
        2.5,
-       830
+       870
       ],
       [
        3.5,
@@ -13436,7 +14920,7 @@
      "line": 0.5,
      "name": "Kris Murray 3-pointers made",
      "oddID": "threePointersMade-KRIS_MURRAY_1_NBA-game-ou-over",
-     "odds": -200,
+     "odds": -194,
      "opposing": "threePointersMade-KRIS_MURRAY_1_NBA-game-ou-under",
      "period": "game",
      "player": "KRIS_MURRAY_1_NBA",
@@ -13446,12 +14930,20 @@
        -200
       ],
       [
+       0.5,
+       -194
+      ],
+      [
        1.5,
        250
       ],
       [
        2.5,
        830
+      ],
+      [
+       2.5,
+       870
       ],
       [
        3.5,
@@ -13472,11 +14964,15 @@
      "line": 0.5,
      "name": "Kris Murray 3-pointers made",
      "oddID": "threePointersMade-KRIS_MURRAY_1_NBA-game-ou-under",
-     "odds": 145,
+     "odds": 140,
      "opposing": "threePointersMade-KRIS_MURRAY_1_NBA-game-ou-over",
      "period": "game",
      "player": "KRIS_MURRAY_1_NBA",
      "seen": [
+      [
+       0.5,
+       140
+      ],
       [
        0.5,
        145
@@ -13491,11 +14987,11 @@
      "alts": [
       [
        14.5,
-       -600
+       -550
       ],
       [
        19.5,
-       -170
+       -165
       ],
       [
        24.5,
@@ -13503,7 +14999,7 @@
       ],
       [
        29.5,
-       600
+       550
       ],
       [
        34.5,
@@ -13518,7 +15014,7 @@
      "line": 20.5,
      "name": "Cedric Coward Pts + Ast",
      "oddID": "points+assists-CEDRIC_COWARD_1_NBA-game-ou-over",
-     "odds": -125,
+     "odds": -118,
      "opposing": "points+assists-CEDRIC_COWARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
@@ -13528,16 +15024,32 @@
        -600
       ],
       [
+       14.5,
+       -550
+      ],
+      [
        19.5,
        -170
+      ],
+      [
+       19.5,
+       -165
       ],
       [
        20.5,
        -125
       ],
       [
+       20.5,
+       -118
+      ],
+      [
        24.5,
        185
+      ],
+      [
+       29.5,
+       550
       ],
       [
        29.5,
@@ -13562,11 +15074,15 @@
      "line": 20.5,
      "name": "Cedric Coward Pts + Ast",
      "oddID": "points+assists-CEDRIC_COWARD_1_NBA-game-ou-under",
-     "odds": -106,
+     "odds": -112,
      "opposing": "points+assists-CEDRIC_COWARD_1_NBA-game-ou-over",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
      "seen": [
+      [
+       20.5,
+       -112
+      ],
       [
        20.5,
        -106
@@ -13612,7 +15128,7 @@
      "line": 25.5,
      "name": "Ty Jerome Pts + Ast",
      "oddID": "points+assists-TY_JEROME_1_NBA-game-ou-over",
-     "odds": -114,
+     "odds": -118,
      "opposing": "points+assists-TY_JEROME_1_NBA-game-ou-under",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
@@ -13628,6 +15144,10 @@
       [
        24.5,
        -155
+      ],
+      [
+       25.5,
+       -118
       ],
       [
        25.5,
@@ -13660,7 +15180,7 @@
      "line": 25.5,
      "name": "Ty Jerome Pts + Ast",
      "oddID": "points+assists-TY_JEROME_1_NBA-game-ou-under",
-     "odds": -114,
+     "odds": -112,
      "opposing": "points+assists-TY_JEROME_1_NBA-game-ou-over",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
@@ -13668,6 +15188,10 @@
       [
        25.5,
        -114
+      ],
+      [
+       25.5,
+       -112
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -13679,7 +15203,7 @@
      "alts": [
       [
        19.5,
-       -750
+       -720
       ],
       [
        24.5,
@@ -13687,15 +15211,15 @@
       ],
       [
        29.5,
-       118
+       120
       ],
       [
        34.5,
-       290
+       280
       ],
       [
        39.5,
-       680
+       630
       ],
       [
        44.5,
@@ -13707,10 +15231,10 @@
      "book": "fanduel",
      "entity": "CEDRIC_COWARD_1_NBA",
      "kind": "prop",
-     "line": 28.5,
+     "line": 27.5,
      "name": "Cedric Coward Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-CEDRIC_COWARD_1_NBA-game-ou-over",
-     "odds": -104,
+     "odds": -125,
      "opposing": "points+rebounds+assists-CEDRIC_COWARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
@@ -13720,8 +15244,16 @@
        -750
       ],
       [
+       19.5,
+       -720
+      ],
+      [
        24.5,
        -230
+      ],
+      [
+       27.5,
+       -125
       ],
       [
        28.5,
@@ -13732,8 +15264,20 @@
        118
       ],
       [
+       29.5,
+       120
+      ],
+      [
+       34.5,
+       280
+      ],
+      [
        34.5,
        290
+      ],
+      [
+       39.5,
+       630
       ],
       [
        39.5,
@@ -13755,14 +15299,18 @@
      "book": "fanduel",
      "entity": "CEDRIC_COWARD_1_NBA",
      "kind": "prop",
-     "line": 28.5,
+     "line": 27.5,
      "name": "Cedric Coward Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-CEDRIC_COWARD_1_NBA-game-ou-under",
-     "odds": -128,
+     "odds": -106,
      "opposing": "points+rebounds+assists-CEDRIC_COWARD_1_NBA-game-ou-over",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
      "seen": [
+      [
+       27.5,
+       -106
+      ],
       [
        28.5,
        -128
@@ -13777,7 +15325,7 @@
      "alts": [
       [
        14.5,
-       -1450
+       -1400
       ],
       [
        19.5,
@@ -13804,7 +15352,7 @@
      "line": 24.5,
      "name": "Cedric Coward Pts + Reb",
      "oddID": "points+rebounds-CEDRIC_COWARD_1_NBA-game-ou-over",
-     "odds": -108,
+     "odds": -104,
      "opposing": "points+rebounds-CEDRIC_COWARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
@@ -13814,12 +15362,20 @@
        -1450
       ],
       [
+       14.5,
+       -1400
+      ],
+      [
        19.5,
        -310
       ],
       [
        24.5,
        -108
+      ],
+      [
+       24.5,
+       -104
       ],
       [
        29.5,
@@ -13848,11 +15404,15 @@
      "line": 24.5,
      "name": "Cedric Coward Pts + Reb",
      "oddID": "points+rebounds-CEDRIC_COWARD_1_NBA-game-ou-under",
-     "odds": -122,
+     "odds": -128,
      "opposing": "points+rebounds-CEDRIC_COWARD_1_NBA-game-ou-over",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
      "seen": [
+      [
+       24.5,
+       -128
+      ],
       [
        24.5,
        -122
@@ -13871,15 +15431,15 @@
       ],
       [
        14.5,
-       108
+       110
       ],
       [
        19.5,
-       360
+       350
       ],
       [
        24.5,
-       1100
+       1000
       ]
      ],
      "available": true,
@@ -13890,7 +15450,7 @@
      "line": 13.5,
      "name": "Jaylen Wells Pts + Reb",
      "oddID": "points+rebounds-JAYLEN_WELLS_1_NBA-game-ou-over",
-     "odds": -128,
+     "odds": -125,
      "opposing": "points+rebounds-JAYLEN_WELLS_1_NBA-game-ou-under",
      "period": "game",
      "player": "JAYLEN_WELLS_1_NBA",
@@ -13904,12 +15464,28 @@
        -128
       ],
       [
+       13.5,
+       -125
+      ],
+      [
        14.5,
        108
       ],
       [
+       14.5,
+       110
+      ],
+      [
+       19.5,
+       350
+      ],
+      [
        19.5,
        360
+      ],
+      [
+       24.5,
+       1000
       ],
       [
        24.5,
@@ -13930,11 +15506,15 @@
      "line": 13.5,
      "name": "Jaylen Wells Pts + Reb",
      "oddID": "points+rebounds-JAYLEN_WELLS_1_NBA-game-ou-under",
-     "odds": -104,
+     "odds": -106,
      "opposing": "points+rebounds-JAYLEN_WELLS_1_NBA-game-ou-over",
      "period": "game",
      "player": "JAYLEN_WELLS_1_NBA",
      "seen": [
+      [
+       13.5,
+       -106
+      ],
       [
        13.5,
        -104
@@ -13949,11 +15529,15 @@
      "alts": [
       [
        14.5,
-       -1200
+       -1100
       ],
       [
        19.5,
        -295
+      ],
+      [
+       24.5,
+       100
       ],
       [
        29.5,
@@ -13973,10 +15557,10 @@
      "book": "fanduel",
      "entity": "TY_JEROME_1_NBA",
      "kind": "prop",
-     "line": 24.5,
+     "line": 23.5,
      "name": "Ty Jerome Pts + Reb",
      "oddID": "points+rebounds-TY_JEROME_1_NBA-game-ou-over",
-     "odds": -104,
+     "odds": -130,
      "opposing": "points+rebounds-TY_JEROME_1_NBA-game-ou-under",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
@@ -13986,12 +15570,24 @@
        -1200
       ],
       [
+       14.5,
+       -1100
+      ],
+      [
        19.5,
        -295
       ],
       [
+       23.5,
+       -130
+      ],
+      [
        24.5,
        -104
+      ],
+      [
+       24.5,
+       100
       ],
       [
        29.5,
@@ -14017,14 +15613,18 @@
      "book": "fanduel",
      "entity": "TY_JEROME_1_NBA",
      "kind": "prop",
-     "line": 24.5,
+     "line": 23.5,
      "name": "Ty Jerome Pts + Reb",
      "oddID": "points+rebounds-TY_JEROME_1_NBA-game-ou-under",
-     "odds": -128,
+     "odds": -102,
      "opposing": "points+rebounds-TY_JEROME_1_NBA-game-ou-over",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
      "seen": [
+      [
+       23.5,
+       -102
+      ],
       [
        24.5,
        -128
@@ -14039,11 +15639,11 @@
      "alts": [
       [
        9.5,
-       -192
+       -205
       ],
       [
        14.5,
-       360
+       350
       ],
       [
        19.5,
@@ -14058,18 +15658,30 @@
      "line": 10.5,
      "name": "Cedric Coward Reb + Ast",
      "oddID": "rebounds+assists-CEDRIC_COWARD_1_NBA-game-ou-over",
-     "odds": -128,
+     "odds": -132,
      "opposing": "rebounds+assists-CEDRIC_COWARD_1_NBA-game-ou-under",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
      "seen": [
       [
        9.5,
+       -205
+      ],
+      [
+       9.5,
        -192
       ],
       [
        10.5,
+       -132
+      ],
+      [
+       10.5,
        -128
+      ],
+      [
+       14.5,
+       350
       ],
       [
        14.5,
@@ -14094,7 +15706,7 @@
      "line": 10.5,
      "name": "Cedric Coward Reb + Ast",
      "oddID": "rebounds+assists-CEDRIC_COWARD_1_NBA-game-ou-under",
-     "odds": -104,
+     "odds": 100,
      "opposing": "rebounds+assists-CEDRIC_COWARD_1_NBA-game-ou-over",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
@@ -14102,6 +15714,10 @@
       [
        10.5,
        -104
+      ],
+      [
+       10.5,
+       100
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -14113,7 +15729,7 @@
      "alts": [
       [
        4.5,
-       -900
+       -850
       ],
       [
        9.5,
@@ -14132,7 +15748,7 @@
      "line": 7.5,
      "name": "Ty Jerome Reb + Ast",
      "oddID": "rebounds+assists-TY_JEROME_1_NBA-game-ou-over",
-     "odds": -120,
+     "odds": -122,
      "opposing": "rebounds+assists-TY_JEROME_1_NBA-game-ou-under",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
@@ -14140,6 +15756,14 @@
       [
        4.5,
        -900
+      ],
+      [
+       4.5,
+       -850
+      ],
+      [
+       7.5,
+       -122
       ],
       [
        7.5,
@@ -14168,7 +15792,7 @@
      "line": 7.5,
      "name": "Ty Jerome Reb + Ast",
      "oddID": "rebounds+assists-TY_JEROME_1_NBA-game-ou-under",
-     "odds": -110,
+     "odds": -108,
      "opposing": "rebounds+assists-TY_JEROME_1_NBA-game-ou-over",
      "period": "game",
      "player": "TY_JEROME_1_NBA",
@@ -14176,6 +15800,10 @@
       [
        7.5,
        -110
+      ],
+      [
+       7.5,
+       -108
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -14187,7 +15815,7 @@
      "alts": [
       [
        9.5,
-       -430
+       -480
       ],
       [
        19.5,
@@ -14195,7 +15823,7 @@
       ],
       [
        24.5,
-       1000
+       900
       ]
      ],
      "available": true,
@@ -14206,14 +15834,22 @@
      "line": 14.5,
      "name": "Zach Edey Pts + Reb",
      "oddID": "points+rebounds-ZACH_EDEY_1_NBA-game-ou-over",
-     "odds": -106,
+     "odds": -108,
      "opposing": "points+rebounds-ZACH_EDEY_1_NBA-game-ou-under",
      "period": "game",
      "player": "ZACH_EDEY_1_NBA",
      "seen": [
       [
        9.5,
+       -480
+      ],
+      [
+       9.5,
        -430
+      ],
+      [
+       14.5,
+       -108
       ],
       [
        14.5,
@@ -14222,6 +15858,10 @@
       [
        19.5,
        320
+      ],
+      [
+       24.5,
+       900
       ],
       [
        24.5,
@@ -14242,7 +15882,7 @@
      "line": 14.5,
      "name": "Zach Edey Pts + Reb",
      "oddID": "points+rebounds-ZACH_EDEY_1_NBA-game-ou-under",
-     "odds": -125,
+     "odds": -122,
      "opposing": "points+rebounds-ZACH_EDEY_1_NBA-game-ou-over",
      "period": "game",
      "player": "ZACH_EDEY_1_NBA",
@@ -14250,6 +15890,10 @@
       [
        14.5,
        -125
+      ],
+      [
+       14.5,
+       -122
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -14261,7 +15905,7 @@
      "alts": [
       [
        3.5,
-       -340
+       -330
       ],
       [
        5.5,
@@ -14269,11 +15913,11 @@
       ],
       [
        7.5,
-       400
+       420
       ],
       [
        9.5,
-       1000
+       1060
       ]
      ],
      "available": true,
@@ -14294,6 +15938,10 @@
        -340
       ],
       [
+       3.5,
+       -330
+      ],
+      [
        4.5,
        -162
       ],
@@ -14306,8 +15954,16 @@
        400
       ],
       [
+       7.5,
+       420
+      ],
+      [
        9.5,
        1000
+      ],
+      [
+       9.5,
+       1060
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -14343,7 +15999,7 @@
      "alts": [
       [
        9.5,
-       -280
+       -265
       ],
       [
        14.5,
@@ -14351,7 +16007,7 @@
       ],
       [
        19.5,
-       480
+       500
       ],
       [
        24.5,
@@ -14376,6 +16032,10 @@
        -280
       ],
       [
+       9.5,
+       -265
+      ],
+      [
        12.5,
        -114
       ],
@@ -14386,6 +16046,10 @@
       [
        19.5,
        480
+      ],
+      [
+       19.5,
+       500
       ],
       [
        24.5,
@@ -14425,7 +16089,7 @@
      "alts": [
       [
        5.5,
-       560
+       600
       ],
       [
        7.5,
@@ -14440,7 +16104,7 @@
      "line": 3.5,
      "name": "Cam Spencer Rebounds",
      "oddID": "rebounds-CAM_SPENCER_1_NBA-game-ou-over",
-     "odds": 134,
+     "odds": 136,
      "opposing": "rebounds-CAM_SPENCER_1_NBA-game-ou-under",
      "period": "game",
      "player": "CAM_SPENCER_1_NBA",
@@ -14450,8 +16114,16 @@
        134
       ],
       [
+       3.5,
+       136
+      ],
+      [
        5.5,
        560
+      ],
+      [
+       5.5,
+       600
       ],
       [
        7.5,
@@ -14472,11 +16144,15 @@
      "line": 3.5,
      "name": "Cam Spencer Rebounds",
      "oddID": "rebounds-CAM_SPENCER_1_NBA-game-ou-under",
-     "odds": -180,
+     "odds": -182,
      "opposing": "rebounds-CAM_SPENCER_1_NBA-game-ou-over",
      "period": "game",
      "player": "CAM_SPENCER_1_NBA",
      "seen": [
+      [
+       3.5,
+       -182
+      ],
       [
        3.5,
        -180
@@ -14491,19 +16167,19 @@
      "alts": [
       [
        0.5,
-       -590
+       -620
       ],
       [
        2.5,
-       250
+       255
       ],
       [
        3.5,
-       630
+       680
       ],
       [
        4.5,
-       1600
+       1700
       ]
      ],
      "available": true,
@@ -14514,14 +16190,22 @@
      "line": 1.5,
      "name": "Cam Spencer 3-pointers made",
      "oddID": "threePointersMade-CAM_SPENCER_1_NBA-game-ou-over",
-     "odds": -128,
+     "odds": -130,
      "opposing": "threePointersMade-CAM_SPENCER_1_NBA-game-ou-under",
      "period": "game",
      "player": "CAM_SPENCER_1_NBA",
      "seen": [
       [
        0.5,
+       -620
+      ],
+      [
+       0.5,
        -590
+      ],
+      [
+       1.5,
+       -130
       ],
       [
        1.5,
@@ -14532,12 +16216,24 @@
        250
       ],
       [
+       2.5,
+       255
+      ],
+      [
        3.5,
        630
       ],
       [
+       3.5,
+       680
+      ],
+      [
        4.5,
        1600
+      ],
+      [
+       4.5,
+       1700
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -14554,7 +16250,7 @@
      "line": 1.5,
      "name": "Cam Spencer 3-pointers made",
      "oddID": "threePointersMade-CAM_SPENCER_1_NBA-game-ou-under",
-     "odds": -104,
+     "odds": -102,
      "opposing": "threePointersMade-CAM_SPENCER_1_NBA-game-ou-over",
      "period": "game",
      "player": "CAM_SPENCER_1_NBA",
@@ -14562,6 +16258,10 @@
       [
        1.5,
        -104
+      ],
+      [
+       1.5,
+       -102
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -14573,11 +16273,11 @@
      "alts": [
       [
        14.5,
-       -620
+       -590
       ],
       [
        19.5,
-       -166
+       -162
       ],
       [
        24.5,
@@ -14585,11 +16285,11 @@
       ],
       [
        29.5,
-       480
+       500
       ],
       [
        34.5,
-       1200
+       1300
       ]
      ],
      "available": true,
@@ -14600,7 +16300,7 @@
      "line": 21.5,
      "name": "Cam Spencer Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-CAM_SPENCER_1_NBA-game-ou-over",
-     "odds": -104,
+     "odds": -102,
      "opposing": "points+rebounds+assists-CAM_SPENCER_1_NBA-game-ou-under",
      "period": "game",
      "player": "CAM_SPENCER_1_NBA",
@@ -14610,12 +16310,24 @@
        -620
       ],
       [
+       14.5,
+       -590
+      ],
+      [
        19.5,
        -166
       ],
       [
+       19.5,
+       -162
+      ],
+      [
        21.5,
        -104
+      ],
+      [
+       21.5,
+       -102
       ],
       [
        24.5,
@@ -14626,8 +16338,16 @@
        480
       ],
       [
+       29.5,
+       500
+      ],
+      [
        34.5,
        1200
+      ],
+      [
+       34.5,
+       1300
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -14644,11 +16364,15 @@
      "line": 21.5,
      "name": "Cam Spencer Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-CAM_SPENCER_1_NBA-game-ou-under",
-     "odds": -128,
+     "odds": -130,
      "opposing": "points+rebounds+assists-CAM_SPENCER_1_NBA-game-ou-over",
      "period": "game",
      "player": "CAM_SPENCER_1_NBA",
      "seen": [
+      [
+       21.5,
+       -130
+      ],
       [
        21.5,
        -128
@@ -14663,19 +16387,19 @@
      "alts": [
       [
        9.5,
-       -700
+       -670
       ],
       [
        14.5,
-       -156
+       -158
       ],
       [
        19.5,
-       215
+       220
       ],
       [
        24.5,
-       600
+       630
       ],
       [
        29.5,
@@ -14690,7 +16414,7 @@
      "line": 15.5,
      "name": "Cam Spencer Pts + Reb",
      "oddID": "points+rebounds-CAM_SPENCER_1_NBA-game-ou-over",
-     "odds": -122,
+     "odds": -125,
      "opposing": "points+rebounds-CAM_SPENCER_1_NBA-game-ou-under",
      "period": "game",
      "player": "CAM_SPENCER_1_NBA",
@@ -14700,8 +16424,20 @@
        -700
       ],
       [
+       9.5,
+       -670
+      ],
+      [
+       14.5,
+       -158
+      ],
+      [
        14.5,
        -156
+      ],
+      [
+       15.5,
+       -125
       ],
       [
        15.5,
@@ -14712,8 +16448,16 @@
        215
       ],
       [
+       19.5,
+       220
+      ],
+      [
        24.5,
        600
+      ],
+      [
+       24.5,
+       630
       ],
       [
        29.5,
@@ -14734,7 +16478,7 @@
      "line": 15.5,
      "name": "Cam Spencer Pts + Reb",
      "oddID": "points+rebounds-CAM_SPENCER_1_NBA-game-ou-under",
-     "odds": -108,
+     "odds": -106,
      "opposing": "points+rebounds-CAM_SPENCER_1_NBA-game-ou-over",
      "period": "game",
      "player": "CAM_SPENCER_1_NBA",
@@ -14742,6 +16486,10 @@
       [
        15.5,
        -108
+      ],
+      [
+       15.5,
+       -106
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -14753,7 +16501,7 @@
      "alts": [
       [
        9.5,
-       -225
+       -215
       ],
       [
        14.5,
@@ -14761,7 +16509,7 @@
       ],
       [
        19.5,
-       800
+       750
       ],
       [
        24.5,
@@ -14786,12 +16534,20 @@
        -225
       ],
       [
+       9.5,
+       -215
+      ],
+      [
        11.5,
        -114
       ],
       [
        14.5,
        220
+      ],
+      [
+       19.5,
+       750
       ],
       [
        19.5,
@@ -14835,15 +16591,15 @@
      "alts": [
       [
        4.5,
-       -1200
+       -1100
       ],
       [
        9.5,
-       168
+       164
       ],
       [
        14.5,
-       1200
+       1300
       ]
      ],
      "available": true,
@@ -14864,8 +16620,16 @@
        -1200
       ],
       [
+       4.5,
+       -1100
+      ],
+      [
        8.5,
        102
+      ],
+      [
+       9.5,
+       164
       ],
       [
        9.5,
@@ -14874,6 +16638,10 @@
       [
        14.5,
        1200
+      ],
+      [
+       14.5,
+       1300
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -14914,7 +16682,7 @@
      "line": null,
      "name": "Cam Spencer Double-double",
      "oddID": "doubleDouble-CAM_SPENCER_1_NBA-game-yn-yes",
-     "odds": 1000,
+     "odds": 1200,
      "opposing": "doubleDouble-CAM_SPENCER_1_NBA-game-yn-no",
      "period": "game",
      "player": "CAM_SPENCER_1_NBA",
@@ -14922,6 +16690,10 @@
       [
        null,
        1000
+      ],
+      [
+       null,
+       1200
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -14970,30 +16742,6 @@
       [
        null,
        280
-      ]
-     ],
-     "seenSince": "2026-12-04T13:31:47Z",
-     "side": "yes",
-     "stat": "doubleDouble",
-     "team": "MEM"
-    },
-    {
-     "available": true,
-     "betType": "yn",
-     "book": "fanduel",
-     "entity": "KRIS_MURRAY_1_NBA",
-     "kind": "prop",
-     "line": null,
-     "name": "Kris Murray Double-double",
-     "oddID": "doubleDouble-KRIS_MURRAY_1_NBA-game-yn-yes",
-     "odds": 2000,
-     "opposing": "doubleDouble-KRIS_MURRAY_1_NBA-game-yn-no",
-     "period": "game",
-     "player": "KRIS_MURRAY_1_NBA",
-     "seen": [
-      [
-       null,
-       2000
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -15081,7 +16829,7 @@
       ],
       [
        14.5,
-       -290
+       -280
       ],
       [
        19.5,
@@ -15089,7 +16837,7 @@
       ],
       [
        24.5,
-       390
+       400
       ],
       [
        29.5,
@@ -15104,7 +16852,7 @@
      "line": 17.5,
      "name": "Cam Spencer Pts + Ast",
      "oddID": "points+assists-CAM_SPENCER_1_NBA-game-ou-over",
-     "odds": -128,
+     "odds": -125,
      "opposing": "points+assists-CAM_SPENCER_1_NBA-game-ou-under",
      "period": "game",
      "player": "CAM_SPENCER_1_NBA",
@@ -15118,8 +16866,16 @@
        -290
       ],
       [
+       14.5,
+       -280
+      ],
+      [
        17.5,
        -128
+      ],
+      [
+       17.5,
+       -125
       ],
       [
        19.5,
@@ -15128,6 +16884,10 @@
       [
        24.5,
        390
+      ],
+      [
+       24.5,
+       400
       ],
       [
        29.5,
@@ -15148,11 +16908,15 @@
      "line": 17.5,
      "name": "Cam Spencer Pts + Ast",
      "oddID": "points+assists-CAM_SPENCER_1_NBA-game-ou-under",
-     "odds": -104,
+     "odds": -106,
      "opposing": "points+assists-CAM_SPENCER_1_NBA-game-ou-over",
      "period": "game",
      "player": "CAM_SPENCER_1_NBA",
      "seen": [
+      [
+       17.5,
+       -106
+      ],
       [
        17.5,
        -104
@@ -15172,11 +16936,15 @@
      "line": null,
      "name": "Kris Murray 3-pointers made",
      "oddID": "threePointersMade-KRIS_MURRAY_1_NBA-game-yn-no",
-     "odds": 145,
+     "odds": 140,
      "opposing": "threePointersMade-KRIS_MURRAY_1_NBA-game-yn-yes",
      "period": "game",
      "player": "KRIS_MURRAY_1_NBA",
      "seen": [
+      [
+       null,
+       140
+      ],
       [
        null,
        145
@@ -15196,7 +16964,7 @@
      "line": null,
      "name": "Kris Murray 3-pointers made",
      "oddID": "threePointersMade-KRIS_MURRAY_1_NBA-game-yn-yes",
-     "odds": -200,
+     "odds": -194,
      "opposing": "threePointersMade-KRIS_MURRAY_1_NBA-game-yn-no",
      "period": "game",
      "player": "KRIS_MURRAY_1_NBA",
@@ -15204,6 +16972,10 @@
       [
        null,
        -200
+      ],
+      [
+       null,
+       -194
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -15220,11 +16992,15 @@
      "line": null,
      "name": "Cam Spencer 3-pointers made",
      "oddID": "threePointersMade-CAM_SPENCER_1_NBA-game-yn-yes",
-     "odds": -590,
+     "odds": -620,
      "opposing": "threePointersMade-CAM_SPENCER_1_NBA-game-yn-no",
      "period": "game",
      "player": "CAM_SPENCER_1_NBA",
      "seen": [
+      [
+       null,
+       -620
+      ],
       [
        null,
        -590
@@ -15244,7 +17020,7 @@
      "line": null,
      "name": "Cedric Coward 3-pointers made",
      "oddID": "threePointersMade-CEDRIC_COWARD_1_NBA-game-yn-yes",
-     "odds": -1200,
+     "odds": -1100,
      "opposing": "threePointersMade-CEDRIC_COWARD_1_NBA-game-yn-no",
      "period": "game",
      "player": "CEDRIC_COWARD_1_NBA",
@@ -15252,6 +17028,10 @@
       [
        null,
        -1200
+      ],
+      [
+       null,
+       -1100
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -15268,7 +17048,7 @@
      "line": null,
      "name": "Jaylen Wells 3-pointers made",
      "oddID": "threePointersMade-JAYLEN_WELLS_1_NBA-game-yn-yes",
-     "odds": -650,
+     "odds": -620,
      "opposing": "threePointersMade-JAYLEN_WELLS_1_NBA-game-yn-no",
      "period": "game",
      "player": "JAYLEN_WELLS_1_NBA",
@@ -15276,6 +17056,10 @@
       [
        null,
        -650
+      ],
+      [
+       null,
+       -620
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -15311,15 +17095,15 @@
      "alts": [
       [
        4.5,
-       -550
+       -560
       ],
       [
        9.5,
-       118
+       120
       ],
       [
        14.5,
-       480
+       500
       ],
       [
        19.5,
@@ -15334,11 +17118,15 @@
      "line": 8.5,
      "name": "Isaiah Stewart Points",
      "oddID": "points-ISAIAH_STEWART_1_NBA-game-ou-over",
-     "odds": -122,
+     "odds": -120,
      "opposing": "points-ISAIAH_STEWART_1_NBA-game-ou-under",
      "period": "game",
      "player": "ISAIAH_STEWART_1_NBA",
      "seen": [
+      [
+       4.5,
+       -560
+      ],
       [
        4.5,
        -550
@@ -15348,12 +17136,24 @@
        -122
       ],
       [
+       8.5,
+       -120
+      ],
+      [
        9.5,
        118
       ],
       [
+       9.5,
+       120
+      ],
+      [
        14.5,
        480
+      ],
+      [
+       14.5,
+       500
       ],
       [
        19.5,
@@ -15374,11 +17174,15 @@
      "line": 8.5,
      "name": "Isaiah Stewart Points",
      "oddID": "points-ISAIAH_STEWART_1_NBA-game-ou-under",
-     "odds": -108,
+     "odds": -110,
      "opposing": "points-ISAIAH_STEWART_1_NBA-game-ou-over",
      "period": "game",
      "player": "ISAIAH_STEWART_1_NBA",
      "seen": [
+      [
+       8.5,
+       -110
+      ],
       [
        8.5,
        -108
@@ -15397,7 +17201,7 @@
       ],
       [
        5.5,
-       164
+       172
       ],
       [
        7.5,
@@ -15416,7 +17220,7 @@
      "line": 4.5,
      "name": "Isaiah Stewart Rebounds",
      "oddID": "rebounds-ISAIAH_STEWART_1_NBA-game-ou-over",
-     "odds": -118,
+     "odds": -114,
      "opposing": "rebounds-ISAIAH_STEWART_1_NBA-game-ou-under",
      "period": "game",
      "player": "ISAIAH_STEWART_1_NBA",
@@ -15430,8 +17234,16 @@
        -118
       ],
       [
+       4.5,
+       -114
+      ],
+      [
        5.5,
        164
+      ],
+      [
+       5.5,
+       172
       ],
       [
        7.5,
@@ -15456,11 +17268,15 @@
      "line": 4.5,
      "name": "Isaiah Stewart Rebounds",
      "oddID": "rebounds-ISAIAH_STEWART_1_NBA-game-ou-under",
-     "odds": -112,
+     "odds": -114,
      "opposing": "rebounds-ISAIAH_STEWART_1_NBA-game-ou-over",
      "period": "game",
      "player": "ISAIAH_STEWART_1_NBA",
      "seen": [
+      [
+       4.5,
+       -114
+      ],
       [
        4.5,
        -112
@@ -15475,15 +17291,11 @@
      "alts": [
       [
        1.5,
-       255
+       280
       ],
       [
        2.5,
-       870
-      ],
-      [
-       3.5,
-       2000
+       900
       ]
      ],
      "available": true,
@@ -15508,8 +17320,16 @@
        255
       ],
       [
+       1.5,
+       280
+      ],
+      [
        2.5,
        870
+      ],
+      [
+       2.5,
+       900
       ],
       [
        3.5,
@@ -15568,7 +17388,7 @@
      "line": 1.5,
      "name": "Zach Edey Blocks",
      "oddID": "blocks-ZACH_EDEY_1_NBA-game-ou-over",
-     "odds": 168,
+     "odds": 162,
      "opposing": "blocks-ZACH_EDEY_1_NBA-game-ou-under",
      "period": "game",
      "player": "ZACH_EDEY_1_NBA",
@@ -15576,6 +17396,10 @@
       [
        0.5,
        -290
+      ],
+      [
+       1.5,
+       162
       ],
       [
        1.5,
@@ -15604,7 +17428,7 @@
      "line": 1.5,
      "name": "Zach Edey Blocks",
      "oddID": "blocks-ZACH_EDEY_1_NBA-game-ou-under",
-     "odds": -230,
+     "odds": -220,
      "opposing": "blocks-ZACH_EDEY_1_NBA-game-ou-over",
      "period": "game",
      "player": "ZACH_EDEY_1_NBA",
@@ -15612,6 +17436,10 @@
       [
        1.5,
        -230
+      ],
+      [
+       1.5,
+       -220
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -15675,7 +17503,7 @@
       ],
       [
        14.5,
-       120
+       122
       ],
       [
        19.5,
@@ -15694,7 +17522,7 @@
      "line": 13.5,
      "name": "Isaiah Stewart Pts + Reb",
      "oddID": "points+rebounds-ISAIAH_STEWART_1_NBA-game-ou-over",
-     "odds": -112,
+     "odds": -110,
      "opposing": "points+rebounds-ISAIAH_STEWART_1_NBA-game-ou-under",
      "period": "game",
      "player": "ISAIAH_STEWART_1_NBA",
@@ -15708,8 +17536,16 @@
        -112
       ],
       [
+       13.5,
+       -110
+      ],
+      [
        14.5,
        120
+      ],
+      [
+       14.5,
+       122
       ],
       [
        19.5,
@@ -15734,11 +17570,15 @@
      "line": 13.5,
      "name": "Isaiah Stewart Pts + Reb",
      "oddID": "points+rebounds-ISAIAH_STEWART_1_NBA-game-ou-under",
-     "odds": -118,
+     "odds": -122,
      "opposing": "points+rebounds-ISAIAH_STEWART_1_NBA-game-ou-over",
      "period": "game",
      "player": "ISAIAH_STEWART_1_NBA",
      "seen": [
+      [
+       13.5,
+       -122
+      ],
       [
        13.5,
        -118
@@ -15801,11 +17641,11 @@
      "alts": [
       [
        3.5,
-       -500
+       -480
       ],
       [
        7.5,
-       340
+       350
       ],
       [
        9.5,
@@ -15830,12 +17670,20 @@
        -500
       ],
       [
+       3.5,
+       -480
+      ],
+      [
        5.5,
        -102
       ],
       [
        7.5,
        340
+      ],
+      [
+       7.5,
+       350
       ],
       [
        9.5,
@@ -15875,15 +17723,15 @@
      "alts": [
       [
        3.5,
-       -1000
+       -950
       ],
       [
        5.5,
-       -186
+       -178
       ],
       [
        7.5,
-       190
+       200
       ],
       [
        9.5,
@@ -15891,7 +17739,7 @@
       ],
       [
        11.5,
-       1200
+       1300
       ]
      ],
      "available": true,
@@ -15902,7 +17750,7 @@
      "line": 6.5,
      "name": "Ja Morant Assists",
      "oddID": "assists-JA_MORANT_1_NBA-game-ou-over",
-     "odds": 102,
+     "odds": 108,
      "opposing": "assists-JA_MORANT_1_NBA-game-ou-under",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
@@ -15912,16 +17760,32 @@
        -1000
       ],
       [
+       3.5,
+       -950
+      ],
+      [
        5.5,
        -186
+      ],
+      [
+       5.5,
+       -178
       ],
       [
        6.5,
        102
       ],
       [
+       6.5,
+       108
+      ],
+      [
        7.5,
        190
+      ],
+      [
+       7.5,
+       200
       ],
       [
        9.5,
@@ -15930,6 +17794,10 @@
       [
        11.5,
        1200
+      ],
+      [
+       11.5,
+       1300
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -15946,11 +17814,15 @@
      "line": 6.5,
      "name": "Ja Morant Assists",
      "oddID": "assists-JA_MORANT_1_NBA-game-ou-under",
-     "odds": -136,
+     "odds": -144,
      "opposing": "assists-JA_MORANT_1_NBA-game-ou-over",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
      "seen": [
+      [
+       6.5,
+       -144
+      ],
       [
        6.5,
        -136
@@ -15965,11 +17837,11 @@
      "alts": [
       [
        19.5,
-       -440
+       -460
       ],
       [
        24.5,
-       -138
+       -142
       ],
       [
        29.5,
@@ -15977,11 +17849,11 @@
       ],
       [
        34.5,
-       540
+       520
       ],
       [
        39.5,
-       1300
+       1200
       ]
      ],
      "available": true,
@@ -15999,7 +17871,15 @@
      "seen": [
       [
        19.5,
+       -460
+      ],
+      [
+       19.5,
        -440
+      ],
+      [
+       24.5,
+       -142
       ],
       [
        24.5,
@@ -16015,7 +17895,15 @@
       ],
       [
        34.5,
+       520
+      ],
+      [
+       34.5,
        540
+      ],
+      [
+       39.5,
+       1200
       ],
       [
        39.5,
@@ -16055,7 +17943,7 @@
      "alts": [
       [
        9.5,
-       -1600
+       -2000
       ],
       [
        14.5,
@@ -16063,7 +17951,7 @@
       ],
       [
        19.5,
-       128
+       126
       ],
       [
        24.5,
@@ -16071,11 +17959,11 @@
       ],
       [
        29.5,
-       900
+       870
       ],
       [
        34.5,
-       2000
+       1700
       ]
      ],
      "available": true,
@@ -16086,11 +17974,15 @@
      "line": 17.5,
      "name": "Ja Morant Points",
      "oddID": "points-JA_MORANT_1_NBA-game-ou-over",
-     "odds": -125,
+     "odds": -128,
      "opposing": "points-JA_MORANT_1_NBA-game-ou-under",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
      "seen": [
+      [
+       9.5,
+       -2000
+      ],
       [
        9.5,
        -1600
@@ -16101,7 +17993,15 @@
       ],
       [
        17.5,
+       -128
+      ],
+      [
+       17.5,
        -125
+      ],
+      [
+       19.5,
+       126
       ],
       [
        19.5,
@@ -16113,7 +18013,15 @@
       ],
       [
        29.5,
+       870
+      ],
+      [
+       29.5,
        900
+      ],
+      [
+       34.5,
+       1700
       ],
       [
        34.5,
@@ -16134,7 +18042,7 @@
      "line": 17.5,
      "name": "Ja Morant Points",
      "oddID": "points-JA_MORANT_1_NBA-game-ou-under",
-     "odds": -106,
+     "odds": -104,
      "opposing": "points-JA_MORANT_1_NBA-game-ou-over",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
@@ -16142,6 +18050,10 @@
       [
        17.5,
        -106
+      ],
+      [
+       17.5,
+       -104
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -16157,15 +18069,15 @@
       ],
       [
        9.5,
-       285
+       280
       ],
       [
        11.5,
-       830
+       800
       ],
       [
        13.5,
-       1800
+       1700
       ]
      ],
      "available": true,
@@ -16191,11 +18103,23 @@
       ],
       [
        9.5,
+       280
+      ],
+      [
+       9.5,
        285
       ],
       [
        11.5,
+       800
+      ],
+      [
+       11.5,
        830
+      ],
+      [
+       13.5,
+       1700
       ],
       [
        13.5,
@@ -16235,7 +18159,7 @@
      "alts": [
       [
        5.5,
-       520
+       500
       ],
       [
        7.5,
@@ -16258,6 +18182,10 @@
       [
        3.5,
        116
+      ],
+      [
+       5.5,
+       500
       ],
       [
        5.5,
@@ -16313,7 +18241,7 @@
       ],
       [
        4.5,
-       1600
+       1400
       ]
      ],
      "available": true,
@@ -16324,7 +18252,7 @@
      "line": 1.5,
      "name": "Deni Avdija 3-pointers made",
      "oddID": "threePointersMade-DENI_AVDIJA_1_NBA-game-ou-over",
-     "odds": -148,
+     "odds": -152,
      "opposing": "threePointersMade-DENI_AVDIJA_1_NBA-game-ou-under",
      "period": "game",
      "player": "DENI_AVDIJA_1_NBA",
@@ -16332,6 +18260,10 @@
       [
        0.5,
        -770
+      ],
+      [
+       1.5,
+       -152
       ],
       [
        1.5,
@@ -16344,6 +18276,10 @@
       [
        3.5,
        600
+      ],
+      [
+       4.5,
+       1400
       ],
       [
        4.5,
@@ -16364,7 +18300,7 @@
      "line": 1.5,
      "name": "Deni Avdija 3-pointers made",
      "oddID": "threePointersMade-DENI_AVDIJA_1_NBA-game-ou-under",
-     "odds": 112,
+     "odds": 114,
      "opposing": "threePointersMade-DENI_AVDIJA_1_NBA-game-ou-over",
      "period": "game",
      "player": "DENI_AVDIJA_1_NBA",
@@ -16372,6 +18308,10 @@
       [
        1.5,
        112
+      ],
+      [
+       1.5,
+       114
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -16383,11 +18323,11 @@
      "alts": [
       [
        0.5,
-       -370
+       -360
       ],
       [
        2.5,
-       400
+       420
       ],
       [
        3.5,
@@ -16412,12 +18352,20 @@
        -370
       ],
       [
+       0.5,
+       -360
+      ],
+      [
        1.5,
        130
       ],
       [
        2.5,
        400
+      ],
+      [
+       2.5,
+       420
       ],
       [
        3.5,
@@ -16585,11 +18533,11 @@
       ],
       [
        34.5,
-       165
+       155
       ],
       [
        39.5,
-       440
+       430
       ],
       [
        44.5,
@@ -16623,7 +18571,15 @@
       ],
       [
        34.5,
+       155
+      ],
+      [
+       34.5,
        165
+      ],
+      [
+       39.5,
+       430
       ],
       [
        39.5,
@@ -16671,7 +18627,7 @@
       ],
       [
        19.5,
-       -370
+       -390
       ],
       [
        29.5,
@@ -16683,7 +18639,7 @@
       ],
       [
        39.5,
-       1800
+       1700
       ]
      ],
      "available": true,
@@ -16694,7 +18650,7 @@
      "line": 24.5,
      "name": "Ja Morant Pts + Ast",
      "oddID": "points+assists-JA_MORANT_1_NBA-game-ou-over",
-     "odds": -118,
+     "odds": -114,
      "opposing": "points+assists-JA_MORANT_1_NBA-game-ou-under",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
@@ -16705,11 +18661,19 @@
       ],
       [
        19.5,
+       -390
+      ],
+      [
+       19.5,
        -370
       ],
       [
        24.5,
        -118
+      ],
+      [
+       24.5,
+       -114
       ],
       [
        29.5,
@@ -16718,6 +18682,10 @@
       [
        34.5,
        600
+      ],
+      [
+       39.5,
+       1700
       ],
       [
        39.5,
@@ -16738,11 +18706,15 @@
      "line": 24.5,
      "name": "Ja Morant Pts + Ast",
      "oddID": "points+assists-JA_MORANT_1_NBA-game-ou-under",
-     "odds": -112,
+     "odds": -114,
      "opposing": "points+assists-JA_MORANT_1_NBA-game-ou-over",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
      "seen": [
+      [
+       24.5,
+       -114
+      ],
       [
        24.5,
        -112
@@ -16761,11 +18733,69 @@
       ],
       [
        34.5,
+       -250
+      ],
+      [
+       39.5,
+       104
+      ],
+      [
+       44.5,
+       240
+      ],
+      [
+       49.5,
+       560
+      ],
+      [
+       54.5,
+       1100
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "DENI_AVDIJA_1_NBA",
+     "kind": "prop",
+     "line": 38.5,
+     "name": "Deni Avdija Pts + Reb + Ast",
+     "oddID": "points+rebounds+assists-DENI_AVDIJA_1_NBA-game-ou-over",
+     "odds": -118,
+     "opposing": "points+rebounds+assists-DENI_AVDIJA_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "DENI_AVDIJA_1_NBA",
+     "seen": [
+      [
+       29.5,
+       -700
+      ],
+      [
+       34.5,
+       -250
+      ],
+      [
+       34.5,
        -240
+      ],
+      [
+       38.5,
+       -118
+      ],
+      [
+       38.5,
+       -114
+      ],
+      [
+       39.5,
+       104
       ],
       [
        39.5,
        108
+      ],
+      [
+       44.5,
+       240
       ],
       [
        44.5,
@@ -16777,45 +18807,7 @@
       ],
       [
        54.5,
-       1200
-      ]
-     ],
-     "available": true,
-     "betType": "ou",
-     "book": "fanduel",
-     "entity": "DENI_AVDIJA_1_NBA",
-     "kind": "prop",
-     "line": 38.5,
-     "name": "Deni Avdija Pts + Reb + Ast",
-     "oddID": "points+rebounds+assists-DENI_AVDIJA_1_NBA-game-ou-over",
-     "odds": -114,
-     "opposing": "points+rebounds+assists-DENI_AVDIJA_1_NBA-game-ou-under",
-     "period": "game",
-     "player": "DENI_AVDIJA_1_NBA",
-     "seen": [
-      [
-       29.5,
-       -700
-      ],
-      [
-       34.5,
-       -240
-      ],
-      [
-       38.5,
-       -114
-      ],
-      [
-       39.5,
-       108
-      ],
-      [
-       44.5,
-       255
-      ],
-      [
-       49.5,
-       560
+       1100
       ],
       [
        54.5,
@@ -16836,7 +18828,7 @@
      "line": 38.5,
      "name": "Deni Avdija Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-DENI_AVDIJA_1_NBA-game-ou-under",
-     "odds": -114,
+     "odds": -112,
      "opposing": "points+rebounds+assists-DENI_AVDIJA_1_NBA-game-ou-over",
      "period": "game",
      "player": "DENI_AVDIJA_1_NBA",
@@ -16844,6 +18836,10 @@
       [
        38.5,
        -114
+      ],
+      [
+       38.5,
+       -112
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -16855,19 +18851,19 @@
      "alts": [
       [
        19.5,
-       -850
+       -900
       ],
       [
        24.5,
-       -235
+       -230
       ],
       [
        29.5,
-       120
+       122
       ],
       [
        34.5,
-       290
+       300
       ],
       [
        39.5,
@@ -16875,7 +18871,7 @@
       ],
       [
        44.5,
-       1500
+       1400
       ]
      ],
      "available": true,
@@ -16883,14 +18879,18 @@
      "book": "fanduel",
      "entity": "JA_MORANT_1_NBA",
      "kind": "prop",
-     "line": 28.5,
+     "line": 27.5,
      "name": "Ja Morant Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-JA_MORANT_1_NBA-game-ou-over",
-     "odds": -104,
+     "odds": -125,
      "opposing": "points+rebounds+assists-JA_MORANT_1_NBA-game-ou-under",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
      "seen": [
+      [
+       19.5,
+       -900
+      ],
       [
        19.5,
        -850
@@ -16898,6 +18898,14 @@
       [
        24.5,
        -235
+      ],
+      [
+       24.5,
+       -230
+      ],
+      [
+       27.5,
+       -125
       ],
       [
        28.5,
@@ -16908,12 +18916,24 @@
        120
       ],
       [
+       29.5,
+       122
+      ],
+      [
        34.5,
        290
       ],
       [
+       34.5,
+       300
+      ],
+      [
        39.5,
        700
+      ],
+      [
+       44.5,
+       1400
       ],
       [
        44.5,
@@ -16931,14 +18951,18 @@
      "book": "fanduel",
      "entity": "JA_MORANT_1_NBA",
      "kind": "prop",
-     "line": 28.5,
+     "line": 27.5,
      "name": "Ja Morant Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-JA_MORANT_1_NBA-game-ou-under",
-     "odds": -128,
+     "odds": -106,
      "opposing": "points+rebounds+assists-JA_MORANT_1_NBA-game-ou-over",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
      "seen": [
+      [
+       27.5,
+       -106
+      ],
       [
        28.5,
        -128
@@ -16953,15 +18977,77 @@
      "alts": [
       [
        24.5,
+       -670
+      ],
+      [
+       29.5,
+       -220
+      ],
+      [
+       34.5,
+       116
+      ],
+      [
+       39.5,
+       285
+      ],
+      [
+       44.5,
+       680
+      ],
+      [
+       49.5,
+       1300
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "DENI_AVDIJA_1_NBA",
+     "kind": "prop",
+     "line": 32.5,
+     "name": "Deni Avdija Pts + Reb",
+     "oddID": "points+rebounds-DENI_AVDIJA_1_NBA-game-ou-over",
+     "odds": -128,
+     "opposing": "points+rebounds-DENI_AVDIJA_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "DENI_AVDIJA_1_NBA",
+     "seen": [
+      [
+       24.5,
+       -670
+      ],
+      [
+       24.5,
        -650
+      ],
+      [
+       29.5,
+       -220
       ],
       [
        29.5,
        -215
       ],
       [
+       32.5,
+       -128
+      ],
+      [
+       32.5,
+       -125
+      ],
+      [
+       34.5,
+       116
+      ],
+      [
        34.5,
        124
+      ],
+      [
+       39.5,
+       285
       ],
       [
        39.5,
@@ -16973,45 +19059,7 @@
       ],
       [
        49.5,
-       1500
-      ]
-     ],
-     "available": true,
-     "betType": "ou",
-     "book": "fanduel",
-     "entity": "DENI_AVDIJA_1_NBA",
-     "kind": "prop",
-     "line": 32.5,
-     "name": "Deni Avdija Pts + Reb",
-     "oddID": "points+rebounds-DENI_AVDIJA_1_NBA-game-ou-over",
-     "odds": -125,
-     "opposing": "points+rebounds-DENI_AVDIJA_1_NBA-game-ou-under",
-     "period": "game",
-     "player": "DENI_AVDIJA_1_NBA",
-     "seen": [
-      [
-       24.5,
-       -650
-      ],
-      [
-       29.5,
-       -215
-      ],
-      [
-       32.5,
-       -125
-      ],
-      [
-       34.5,
-       124
-      ],
-      [
-       39.5,
-       300
-      ],
-      [
-       44.5,
-       680
+       1300
       ],
       [
        49.5,
@@ -17032,7 +19080,7 @@
      "line": 32.5,
      "name": "Deni Avdija Pts + Reb",
      "oddID": "points+rebounds-DENI_AVDIJA_1_NBA-game-ou-under",
-     "odds": -106,
+     "odds": -104,
      "opposing": "points+rebounds-DENI_AVDIJA_1_NBA-game-ou-over",
      "period": "game",
      "player": "DENI_AVDIJA_1_NBA",
@@ -17040,6 +19088,10 @@
       [
        32.5,
        -106
+      ],
+      [
+       32.5,
+       -104
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -17051,15 +19103,15 @@
      "alts": [
       [
        14.5,
-       -650
+       -670
       ],
       [
        19.5,
-       -170
+       -172
       ],
       [
        24.5,
-       172
+       168
       ],
       [
        29.5,
@@ -17067,7 +19119,11 @@
       ],
       [
        34.5,
-       1060
+       1000
+      ],
+      [
+       39.5,
+       1700
       ]
      ],
      "available": true,
@@ -17078,14 +19134,22 @@
      "line": 21.5,
      "name": "Ja Morant Pts + Reb",
      "oddID": "points+rebounds-JA_MORANT_1_NBA-game-ou-over",
-     "odds": -110,
+     "odds": -112,
      "opposing": "points+rebounds-JA_MORANT_1_NBA-game-ou-under",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
      "seen": [
       [
        14.5,
+       -670
+      ],
+      [
+       14.5,
        -650
+      ],
+      [
+       19.5,
+       -172
       ],
       [
        19.5,
@@ -17093,7 +19157,15 @@
       ],
       [
        21.5,
+       -112
+      ],
+      [
+       21.5,
        -110
+      ],
+      [
+       24.5,
+       168
       ],
       [
        24.5,
@@ -17105,7 +19177,15 @@
       ],
       [
        34.5,
+       1000
+      ],
+      [
+       34.5,
        1060
+      ],
+      [
+       39.5,
+       1700
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -17122,7 +19202,7 @@
      "line": 21.5,
      "name": "Ja Morant Pts + Reb",
      "oddID": "points+rebounds-JA_MORANT_1_NBA-game-ou-under",
-     "odds": -120,
+     "odds": -118,
      "opposing": "points+rebounds-JA_MORANT_1_NBA-game-ou-over",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
@@ -17130,6 +19210,10 @@
       [
        21.5,
        -120
+      ],
+      [
+       21.5,
+       -118
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -17145,7 +19229,7 @@
       ],
       [
        14.5,
-       190
+       186
       ],
       [
        19.5,
@@ -17160,7 +19244,7 @@
      "line": 12.5,
      "name": "Deni Avdija Reb + Ast",
      "oddID": "rebounds+assists-DENI_AVDIJA_1_NBA-game-ou-over",
-     "odds": -122,
+     "odds": -125,
      "opposing": "rebounds+assists-DENI_AVDIJA_1_NBA-game-ou-under",
      "period": "game",
      "player": "DENI_AVDIJA_1_NBA",
@@ -17171,7 +19255,15 @@
       ],
       [
        12.5,
+       -125
+      ],
+      [
+       12.5,
        -122
+      ],
+      [
+       14.5,
+       186
       ],
       [
        14.5,
@@ -17196,7 +19288,7 @@
      "line": 12.5,
      "name": "Deni Avdija Reb + Ast",
      "oddID": "rebounds+assists-DENI_AVDIJA_1_NBA-game-ou-under",
-     "odds": -108,
+     "odds": -106,
      "opposing": "rebounds+assists-DENI_AVDIJA_1_NBA-game-ou-over",
      "period": "game",
      "player": "DENI_AVDIJA_1_NBA",
@@ -17204,6 +19296,10 @@
       [
        12.5,
        -108
+      ],
+      [
+       12.5,
+       -106
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -17215,7 +19311,7 @@
      "alts": [
       [
        14.5,
-       630
+       700
       ]
      ],
      "available": true,
@@ -17226,7 +19322,7 @@
      "line": 9.5,
      "name": "Ja Morant Reb + Ast",
      "oddID": "rebounds+assists-JA_MORANT_1_NBA-game-ou-over",
-     "odds": -122,
+     "odds": -120,
      "opposing": "rebounds+assists-JA_MORANT_1_NBA-game-ou-under",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
@@ -17236,8 +19332,16 @@
        -122
       ],
       [
+       9.5,
+       -120
+      ],
+      [
        14.5,
        630
+      ],
+      [
+       14.5,
+       700
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -17254,11 +19358,15 @@
      "line": 9.5,
      "name": "Ja Morant Reb + Ast",
      "oddID": "rebounds+assists-JA_MORANT_1_NBA-game-ou-under",
-     "odds": -108,
+     "odds": -110,
      "opposing": "rebounds+assists-JA_MORANT_1_NBA-game-ou-over",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
      "seen": [
+      [
+       9.5,
+       -110
+      ],
       [
        9.5,
        -108
@@ -17363,11 +19471,11 @@
      "alts": [
       [
        9.5,
-       -460
+       -500
       ],
       [
        19.5,
-       340
+       320
       ],
       [
        24.5,
@@ -17389,11 +19497,19 @@
      "seen": [
       [
        9.5,
+       -500
+      ],
+      [
+       9.5,
        -460
       ],
       [
        14.5,
        -102
+      ],
+      [
+       19.5,
+       320
       ],
       [
        19.5,
@@ -17452,7 +19568,7 @@
      "line": 3.5,
      "name": "Jrue Holiday Rebounds",
      "oddID": "rebounds-JRUE_HOLIDAY_1_NBA-game-ou-over",
-     "odds": -148,
+     "odds": -144,
      "opposing": "rebounds-JRUE_HOLIDAY_1_NBA-game-ou-under",
      "period": "game",
      "player": "JRUE_HOLIDAY_1_NBA",
@@ -17460,6 +19576,10 @@
       [
        3.5,
        -148
+      ],
+      [
+       3.5,
+       -144
       ],
       [
        5.5,
@@ -17484,11 +19604,15 @@
      "line": 3.5,
      "name": "Jrue Holiday Rebounds",
      "oddID": "rebounds-JRUE_HOLIDAY_1_NBA-game-ou-under",
-     "odds": 112,
+     "odds": 108,
      "opposing": "rebounds-JRUE_HOLIDAY_1_NBA-game-ou-over",
      "period": "game",
      "player": "JRUE_HOLIDAY_1_NBA",
      "seen": [
+      [
+       3.5,
+       108
+      ],
       [
        3.5,
        112
@@ -17503,19 +19627,19 @@
      "alts": [
       [
        0.5,
-       -1400
+       -1200
       ],
       [
        1.5,
-       -230
+       -215
       ],
       [
        3.5,
-       360
+       390
       ],
       [
        4.5,
-       850
+       900
       ],
       [
        5.5,
@@ -17530,7 +19654,7 @@
      "line": 2.5,
      "name": "Jrue Holiday 3-pointers made",
      "oddID": "threePointersMade-JRUE_HOLIDAY_1_NBA-game-ou-over",
-     "odds": 142,
+     "odds": 144,
      "opposing": "threePointersMade-JRUE_HOLIDAY_1_NBA-game-ou-under",
      "period": "game",
      "player": "JRUE_HOLIDAY_1_NBA",
@@ -17540,20 +19664,40 @@
        -1400
       ],
       [
+       0.5,
+       -1200
+      ],
+      [
        1.5,
        -230
+      ],
+      [
+       1.5,
+       -215
       ],
       [
        2.5,
        142
       ],
       [
+       2.5,
+       144
+      ],
+      [
        3.5,
        360
       ],
       [
+       3.5,
+       390
+      ],
+      [
        4.5,
        850
+      ],
+      [
+       4.5,
+       900
       ],
       [
        5.5,
@@ -17574,11 +19718,15 @@
      "line": 2.5,
      "name": "Jrue Holiday 3-pointers made",
      "oddID": "threePointersMade-JRUE_HOLIDAY_1_NBA-game-ou-under",
-     "odds": -192,
+     "odds": -194,
      "opposing": "threePointersMade-JRUE_HOLIDAY_1_NBA-game-ou-over",
      "period": "game",
      "player": "JRUE_HOLIDAY_1_NBA",
      "seen": [
+      [
+       2.5,
+       -194
+      ],
       [
        2.5,
        -192
@@ -17597,15 +19745,11 @@
       ],
       [
        3.5,
-       325
+       330
       ],
       [
        4.5,
-       700
-      ],
-      [
-       5.5,
-       1400
+       750
       ]
      ],
      "available": true,
@@ -17634,8 +19778,16 @@
        325
       ],
       [
+       3.5,
+       330
+      ],
+      [
        4.5,
        700
+      ],
+      [
+       4.5,
+       750
       ],
       [
        5.5,
@@ -17675,7 +19827,7 @@
      "alts": [
       [
        3.5,
-       750
+       800
       ]
      ],
      "available": true,
@@ -17686,7 +19838,7 @@
      "line": 1.5,
      "name": "Toumani Camara Assists",
      "oddID": "assists-TOUMANI_CAMARA_1_NBA-game-ou-over",
-     "odds": -106,
+     "odds": -102,
      "opposing": "assists-TOUMANI_CAMARA_1_NBA-game-ou-under",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
@@ -17696,8 +19848,16 @@
        -106
       ],
       [
+       1.5,
+       -102
+      ],
+      [
        3.5,
        750
+      ],
+      [
+       3.5,
+       800
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -17714,11 +19874,15 @@
      "line": 1.5,
      "name": "Toumani Camara Assists",
      "oddID": "assists-TOUMANI_CAMARA_1_NBA-game-ou-under",
-     "odds": -120,
+     "odds": -125,
      "opposing": "assists-TOUMANI_CAMARA_1_NBA-game-ou-over",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
      "seen": [
+      [
+       1.5,
+       -125
+      ],
       [
        1.5,
        -120
@@ -17732,12 +19896,16 @@
     {
      "alts": [
       [
+       4.5,
+       -2000
+      ],
+      [
        9.5,
-       -196
+       -184
       ],
       [
        14.5,
-       235
+       250
       ],
       [
        19.5,
@@ -17752,22 +19920,38 @@
      "line": 11.5,
      "name": "Donovan Clingan Points",
      "oddID": "points-DONOVAN_CLINGAN_1_NBA-game-ou-over",
-     "odds": 100,
+     "odds": 104,
      "opposing": "points-DONOVAN_CLINGAN_1_NBA-game-ou-under",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
      "seen": [
       [
+       4.5,
+       -2000
+      ],
+      [
        9.5,
        -196
+      ],
+      [
+       9.5,
+       -184
       ],
       [
        11.5,
        100
       ],
       [
+       11.5,
+       104
+      ],
+      [
        14.5,
        235
+      ],
+      [
+       14.5,
+       250
       ],
       [
        19.5,
@@ -17788,11 +19972,15 @@
      "line": 11.5,
      "name": "Donovan Clingan Points",
      "oddID": "points-DONOVAN_CLINGAN_1_NBA-game-ou-under",
-     "odds": -132,
+     "odds": -138,
      "opposing": "points-DONOVAN_CLINGAN_1_NBA-game-ou-over",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
      "seen": [
+      [
+       11.5,
+       -138
+      ],
       [
        11.5,
        -132
@@ -17807,15 +19995,15 @@
      "alts": [
       [
        9.5,
-       -250
+       -240
       ],
       [
        14.5,
-       172
+       186
       ],
       [
        19.5,
-       600
+       630
       ],
       [
        24.5,
@@ -17830,7 +20018,7 @@
      "line": 12.5,
      "name": "Toumani Camara Points",
      "oddID": "points-TOUMANI_CAMARA_1_NBA-game-ou-over",
-     "odds": -102,
+     "odds": 104,
      "opposing": "points-TOUMANI_CAMARA_1_NBA-game-ou-under",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
@@ -17840,16 +20028,32 @@
        -250
       ],
       [
+       9.5,
+       -240
+      ],
+      [
        12.5,
        -102
+      ],
+      [
+       12.5,
+       104
       ],
       [
        14.5,
        172
       ],
       [
+       14.5,
+       186
+      ],
+      [
        19.5,
        600
+      ],
+      [
+       19.5,
+       630
       ],
       [
        24.5,
@@ -17862,6 +20066,13 @@
      "team": "POR"
     },
     {
+     "altBook": "caesars",
+     "alts": [
+      [
+       12.5,
+       -130
+      ]
+     ],
      "available": true,
      "betType": "ou",
      "book": "fanduel",
@@ -17870,11 +20081,15 @@
      "line": 12.5,
      "name": "Toumani Camara Points",
      "oddID": "points-TOUMANI_CAMARA_1_NBA-game-ou-under",
-     "odds": -130,
+     "odds": -138,
      "opposing": "points-TOUMANI_CAMARA_1_NBA-game-ou-over",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
      "seen": [
+      [
+       12.5,
+       -138
+      ],
       [
        12.5,
        -130
@@ -17889,11 +20104,11 @@
      "alts": [
       [
        7.5,
-       -650
+       -670
       ],
       [
        9.5,
-       -265
+       -280
       ],
       [
        13.5,
@@ -17901,7 +20116,7 @@
       ],
       [
        15.5,
-       460
+       450
       ]
      ],
      "available": true,
@@ -17912,18 +20127,30 @@
      "line": 11.5,
      "name": "Donovan Clingan Rebounds",
      "oddID": "rebounds-DONOVAN_CLINGAN_1_NBA-game-ou-over",
-     "odds": -106,
+     "odds": -110,
      "opposing": "rebounds-DONOVAN_CLINGAN_1_NBA-game-ou-under",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
      "seen": [
       [
        7.5,
+       -670
+      ],
+      [
+       7.5,
        -650
       ],
       [
        9.5,
+       -280
+      ],
+      [
+       9.5,
        -265
+      ],
+      [
+       11.5,
+       -110
       ],
       [
        11.5,
@@ -17932,6 +20159,10 @@
       [
        13.5,
        220
+      ],
+      [
+       15.5,
+       450
       ],
       [
        15.5,
@@ -17952,7 +20183,7 @@
      "line": 11.5,
      "name": "Donovan Clingan Rebounds",
      "oddID": "rebounds-DONOVAN_CLINGAN_1_NBA-game-ou-under",
-     "odds": -125,
+     "odds": -122,
      "opposing": "rebounds-DONOVAN_CLINGAN_1_NBA-game-ou-over",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
@@ -17960,6 +20191,10 @@
       [
        11.5,
        -125
+      ],
+      [
+       11.5,
+       -122
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -17975,11 +20210,11 @@
       ],
       [
        5.5,
-       176
+       186
       ],
       [
        7.5,
-       600
+       630
       ],
       [
        9.5,
@@ -17994,7 +20229,7 @@
      "line": 4.5,
      "name": "Toumani Camara Rebounds",
      "oddID": "rebounds-TOUMANI_CAMARA_1_NBA-game-ou-over",
-     "odds": -114,
+     "odds": -112,
      "opposing": "rebounds-TOUMANI_CAMARA_1_NBA-game-ou-under",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
@@ -18008,12 +20243,24 @@
        -114
       ],
       [
+       4.5,
+       -112
+      ],
+      [
        5.5,
        176
       ],
       [
+       5.5,
+       186
+      ],
+      [
        7.5,
        600
+      ],
+      [
+       7.5,
+       630
       ],
       [
        9.5,
@@ -18034,11 +20281,15 @@
      "line": 4.5,
      "name": "Toumani Camara Rebounds",
      "oddID": "rebounds-TOUMANI_CAMARA_1_NBA-game-ou-under",
-     "odds": -114,
+     "odds": -118,
      "opposing": "rebounds-TOUMANI_CAMARA_1_NBA-game-ou-over",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
      "seen": [
+      [
+       4.5,
+       -118
+      ],
       [
        4.5,
        -114
@@ -18053,23 +20304,23 @@
      "alts": [
       [
        0.5,
-       -1800
+       -2000
       ],
       [
        1.5,
-       -260
+       -265
       ],
       [
        3.5,
-       320
+       300
       ],
       [
        4.5,
-       700
+       750
       ],
       [
        5.5,
-       1500
+       1400
       ]
      ],
      "available": true,
@@ -18087,7 +20338,15 @@
      "seen": [
       [
        0.5,
+       -2000
+      ],
+      [
+       0.5,
        -1800
+      ],
+      [
+       1.5,
+       -265
       ],
       [
        1.5,
@@ -18099,11 +20358,23 @@
       ],
       [
        3.5,
+       300
+      ],
+      [
+       3.5,
        320
       ],
       [
        4.5,
        700
+      ],
+      [
+       4.5,
+       750
+      ],
+      [
+       5.5,
+       1400
       ],
       [
        5.5,
@@ -18147,11 +20418,11 @@
       ],
       [
        9.5,
-       215
+       210
       ],
       [
        14.5,
-       900
+       870
       ]
      ],
      "available": true,
@@ -18177,7 +20448,15 @@
       ],
       [
        9.5,
+       210
+      ],
+      [
+       9.5,
        215
+      ],
+      [
+       14.5,
+       870
       ],
       [
        14.5,
@@ -18217,15 +20496,15 @@
      "alts": [
       [
        0.5,
-       -340
+       -330
       ],
       [
        2.5,
-       470
+       450
       ],
       [
        3.5,
-       1300
+       1200
       ]
      ],
      "available": true,
@@ -18246,12 +20525,24 @@
        -340
       ],
       [
+       0.5,
+       -330
+      ],
+      [
        1.5,
        142
       ],
       [
        2.5,
+       450
+      ],
+      [
+       2.5,
        470
+      ],
+      [
+       3.5,
+       1200
       ],
       [
        3.5,
@@ -18291,19 +20582,19 @@
      "alts": [
       [
        9.5,
-       -450
+       -400
       ],
       [
        14.5,
-       110
+       115
       ],
       [
        19.5,
-       450
+       500
       ],
       [
        24.5,
-       1800
+       1900
       ]
      ],
      "available": true,
@@ -18314,7 +20605,7 @@
      "line": 13.5,
      "name": "Donovan Clingan Pts + Ast",
      "oddID": "points+assists-DONOVAN_CLINGAN_1_NBA-game-ou-over",
-     "odds": -114,
+     "odds": -108,
      "opposing": "points+assists-DONOVAN_CLINGAN_1_NBA-game-ou-under",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
@@ -18324,20 +20615,40 @@
        -450
       ],
       [
+       9.5,
+       -400
+      ],
+      [
        13.5,
        -114
+      ],
+      [
+       13.5,
+       -108
       ],
       [
        14.5,
        110
       ],
       [
+       14.5,
+       115
+      ],
+      [
        19.5,
        450
       ],
       [
+       19.5,
+       500
+      ],
+      [
        24.5,
        1800
+      ],
+      [
+       24.5,
+       1900
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -18354,11 +20665,15 @@
      "line": 13.5,
      "name": "Donovan Clingan Pts + Ast",
      "oddID": "points+assists-DONOVAN_CLINGAN_1_NBA-game-ou-under",
-     "odds": -114,
+     "odds": -122,
      "opposing": "points+assists-DONOVAN_CLINGAN_1_NBA-game-ou-over",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
      "seen": [
+      [
+       13.5,
+       -122
+      ],
       [
        13.5,
        -114
@@ -18372,12 +20687,8 @@
     {
      "alts": [
       [
-       9.5,
-       -2000
-      ],
-      [
        14.5,
-       -330
+       -360
       ],
       [
        19.5,
@@ -18385,11 +20696,11 @@
       ],
       [
        24.5,
-       350
+       330
       ],
       [
        29.5,
-       1200
+       1100
       ]
      ],
      "available": true,
@@ -18411,6 +20722,10 @@
       ],
       [
        14.5,
+       -360
+      ],
+      [
+       14.5,
        -330
       ],
       [
@@ -18423,7 +20738,15 @@
       ],
       [
        24.5,
+       330
+      ],
+      [
+       24.5,
        350
+      ],
+      [
+       29.5,
+       1100
       ],
       [
        29.5,
@@ -18463,19 +20786,19 @@
      "alts": [
       [
        9.5,
-       -475
+       -425
       ],
       [
        14.5,
-       -105
+       105
       ],
       [
        19.5,
-       380
+       400
       ],
       [
        24.5,
-       1300
+       1400
       ]
      ],
      "available": true,
@@ -18486,7 +20809,7 @@
      "line": 13.5,
      "name": "Toumani Camara Pts + Ast",
      "oddID": "points+assists-TOUMANI_CAMARA_1_NBA-game-ou-over",
-     "odds": -125,
+     "odds": -118,
      "opposing": "points+assists-TOUMANI_CAMARA_1_NBA-game-ou-under",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
@@ -18496,20 +20819,40 @@
        -475
       ],
       [
+       9.5,
+       -425
+      ],
+      [
        13.5,
        -125
+      ],
+      [
+       13.5,
+       -118
       ],
       [
        14.5,
        -105
       ],
       [
+       14.5,
+       105
+      ],
+      [
        19.5,
        380
       ],
       [
+       19.5,
+       400
+      ],
+      [
        24.5,
        1300
+      ],
+      [
+       24.5,
+       1400
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -18526,11 +20869,15 @@
      "line": 13.5,
      "name": "Toumani Camara Pts + Ast",
      "oddID": "points+assists-TOUMANI_CAMARA_1_NBA-game-ou-under",
-     "odds": -106,
+     "odds": -112,
      "opposing": "points+assists-TOUMANI_CAMARA_1_NBA-game-ou-over",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
      "seen": [
+      [
+       13.5,
+       -112
+      ],
       [
        13.5,
        -106
@@ -18545,19 +20892,19 @@
      "alts": [
       [
        19.5,
-       -430
+       -400
       ],
       [
        29.5,
-       230
+       235
       ],
       [
        34.5,
-       560
+       600
       ],
       [
        39.5,
-       1300
+       1400
       ]
      ],
      "available": true,
@@ -18568,7 +20915,7 @@
      "line": 24.5,
      "name": "Donovan Clingan Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-DONOVAN_CLINGAN_1_NBA-game-ou-over",
-     "odds": -128,
+     "odds": -122,
      "opposing": "points+rebounds+assists-DONOVAN_CLINGAN_1_NBA-game-ou-under",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
@@ -18578,20 +20925,40 @@
        -430
       ],
       [
+       19.5,
+       -400
+      ],
+      [
        24.5,
        -128
+      ],
+      [
+       24.5,
+       -122
       ],
       [
        29.5,
        230
       ],
       [
+       29.5,
+       235
+      ],
+      [
        34.5,
        560
       ],
       [
+       34.5,
+       600
+      ],
+      [
        39.5,
        1300
+      ],
+      [
+       39.5,
+       1400
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -18608,11 +20975,15 @@
      "line": 24.5,
      "name": "Donovan Clingan Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-DONOVAN_CLINGAN_1_NBA-game-ou-under",
-     "odds": -104,
+     "odds": -108,
      "opposing": "points+rebounds+assists-DONOVAN_CLINGAN_1_NBA-game-ou-over",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
      "seen": [
+      [
+       24.5,
+       -108
+      ],
       [
        24.5,
        -104
@@ -18627,11 +20998,11 @@
      "alts": [
       [
        14.5,
-       -1000
+       -1100
       ],
       [
        19.5,
-       -225
+       -240
       ],
       [
        24.5,
@@ -18639,7 +21010,7 @@
       ],
       [
        29.5,
-       400
+       390
       ],
       [
        34.5,
@@ -18661,7 +21032,15 @@
      "seen": [
       [
        14.5,
+       -1100
+      ],
+      [
+       14.5,
        -1000
+      ],
+      [
+       19.5,
+       -240
       ],
       [
        19.5,
@@ -18674,6 +21053,10 @@
       [
        24.5,
        140
+      ],
+      [
+       29.5,
+       390
       ],
       [
        29.5,
@@ -18717,19 +21100,19 @@
      "alts": [
       [
        14.5,
-       -340
+       -320
       ],
       [
        19.5,
-       114
+       122
       ],
       [
        24.5,
-       350
+       360
       ],
       [
        29.5,
-       1000
+       1060
       ]
      ],
      "available": true,
@@ -18740,7 +21123,7 @@
      "line": 18.5,
      "name": "Toumani Camara Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-TOUMANI_CAMARA_1_NBA-game-ou-over",
-     "odds": -118,
+     "odds": -106,
      "opposing": "points+rebounds+assists-TOUMANI_CAMARA_1_NBA-game-ou-under",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
@@ -18750,20 +21133,40 @@
        -340
       ],
       [
+       14.5,
+       -320
+      ],
+      [
        18.5,
        -118
+      ],
+      [
+       18.5,
+       -106
       ],
       [
        19.5,
        114
       ],
       [
+       19.5,
+       122
+      ],
+      [
        24.5,
        350
       ],
       [
+       24.5,
+       360
+      ],
+      [
        29.5,
        1000
+      ],
+      [
+       29.5,
+       1060
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -18780,11 +21183,15 @@
      "line": 18.5,
      "name": "Toumani Camara Pts + Reb + Ast",
      "oddID": "points+rebounds+assists-TOUMANI_CAMARA_1_NBA-game-ou-under",
-     "odds": -112,
+     "odds": -125,
      "opposing": "points+rebounds+assists-TOUMANI_CAMARA_1_NBA-game-ou-over",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
      "seen": [
+      [
+       18.5,
+       -125
+      ],
       [
        18.5,
        -112
@@ -18799,23 +21206,27 @@
      "alts": [
       [
        14.5,
-       -1100
+       -1000
       ],
       [
        19.5,
-       -245
+       -230
       ],
       [
        24.5,
-       134
+       140
       ],
       [
        29.5,
-       360
+       370
       ],
       [
        34.5,
        1000
+      ],
+      [
+       39.5,
+       2000
       ]
      ],
      "available": true,
@@ -18826,7 +21237,7 @@
      "line": 22.5,
      "name": "Donovan Clingan Pts + Reb",
      "oddID": "points+rebounds-DONOVAN_CLINGAN_1_NBA-game-ou-over",
-     "odds": -118,
+     "odds": -114,
      "opposing": "points+rebounds-DONOVAN_CLINGAN_1_NBA-game-ou-under",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
@@ -18836,24 +21247,48 @@
        -1100
       ],
       [
+       14.5,
+       -1000
+      ],
+      [
        19.5,
        -245
+      ],
+      [
+       19.5,
+       -230
       ],
       [
        22.5,
        -118
       ],
       [
+       22.5,
+       -114
+      ],
+      [
        24.5,
        134
+      ],
+      [
+       24.5,
+       140
       ],
       [
        29.5,
        360
       ],
       [
+       29.5,
+       370
+      ],
+      [
        34.5,
        1000
+      ],
+      [
+       39.5,
+       2000
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -18870,11 +21305,15 @@
      "line": 22.5,
      "name": "Donovan Clingan Pts + Reb",
      "oddID": "points+rebounds-DONOVAN_CLINGAN_1_NBA-game-ou-under",
-     "odds": -112,
+     "odds": -114,
      "opposing": "points+rebounds-DONOVAN_CLINGAN_1_NBA-game-ou-over",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
      "seen": [
+      [
+       22.5,
+       -114
+      ],
       [
        22.5,
        -112
@@ -18888,12 +21327,8 @@
     {
      "alts": [
       [
-       9.5,
-       -2000
-      ],
-      [
        14.5,
-       -295
+       -310
       ],
       [
        19.5,
@@ -18901,7 +21336,7 @@
       ],
       [
        24.5,
-       370
+       360
       ],
       [
        29.5,
@@ -18916,7 +21351,7 @@
      "line": 18.5,
      "name": "Jrue Holiday Pts + Reb",
      "oddID": "points+rebounds-JRUE_HOLIDAY_1_NBA-game-ou-over",
-     "odds": -102,
+     "odds": -104,
      "opposing": "points+rebounds-JRUE_HOLIDAY_1_NBA-game-ou-under",
      "period": "game",
      "player": "JRUE_HOLIDAY_1_NBA",
@@ -18927,7 +21362,15 @@
       ],
       [
        14.5,
+       -310
+      ],
+      [
+       14.5,
        -295
+      ],
+      [
+       18.5,
+       -104
       ],
       [
        18.5,
@@ -18936,6 +21379,10 @@
       [
        19.5,
        124
+      ],
+      [
+       24.5,
+       360
       ],
       [
        24.5,
@@ -18960,7 +21407,7 @@
      "line": 18.5,
      "name": "Jrue Holiday Pts + Reb",
      "oddID": "points+rebounds-JRUE_HOLIDAY_1_NBA-game-ou-under",
-     "odds": -130,
+     "odds": -128,
      "opposing": "points+rebounds-JRUE_HOLIDAY_1_NBA-game-ou-over",
      "period": "game",
      "player": "JRUE_HOLIDAY_1_NBA",
@@ -18968,6 +21415,10 @@
       [
        18.5,
        -130
+      ],
+      [
+       18.5,
+       -128
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -18983,15 +21434,15 @@
       ],
       [
        14.5,
-       -215
+       -200
       ],
       [
        19.5,
-       172
+       186
       ],
       [
        24.5,
-       520
+       540
       ],
       [
        29.5,
@@ -19006,7 +21457,7 @@
      "line": 16.5,
      "name": "Toumani Camara Pts + Reb",
      "oddID": "points+rebounds-TOUMANI_CAMARA_1_NBA-game-ou-over",
-     "odds": -130,
+     "odds": -118,
      "opposing": "points+rebounds-TOUMANI_CAMARA_1_NBA-game-ou-under",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
@@ -19020,16 +21471,32 @@
        -215
       ],
       [
+       14.5,
+       -200
+      ],
+      [
        16.5,
        -130
+      ],
+      [
+       16.5,
+       -118
       ],
       [
        19.5,
        172
       ],
       [
+       19.5,
+       186
+      ],
+      [
        24.5,
        520
+      ],
+      [
+       24.5,
+       540
       ],
       [
        29.5,
@@ -19050,11 +21517,15 @@
      "line": 16.5,
      "name": "Toumani Camara Pts + Reb",
      "oddID": "points+rebounds-TOUMANI_CAMARA_1_NBA-game-ou-under",
-     "odds": -102,
+     "odds": -112,
      "opposing": "points+rebounds-TOUMANI_CAMARA_1_NBA-game-ou-over",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
      "seen": [
+      [
+       16.5,
+       -112
+      ],
       [
        16.5,
        -102
@@ -19069,11 +21540,11 @@
      "alts": [
       [
        9.5,
-       -620
+       -650
       ],
       [
        14.5,
-       126
+       124
       ],
       [
        19.5,
@@ -19088,18 +21559,30 @@
      "line": 13.5,
      "name": "Donovan Clingan Reb + Ast",
      "oddID": "rebounds+assists-DONOVAN_CLINGAN_1_NBA-game-ou-over",
-     "odds": -118,
+     "odds": -122,
      "opposing": "rebounds+assists-DONOVAN_CLINGAN_1_NBA-game-ou-under",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
      "seen": [
       [
        9.5,
+       -650
+      ],
+      [
+       9.5,
        -620
       ],
       [
        13.5,
+       -122
+      ],
+      [
+       13.5,
        -118
+      ],
+      [
+       14.5,
+       124
       ],
       [
        14.5,
@@ -19124,7 +21607,7 @@
      "line": 13.5,
      "name": "Donovan Clingan Reb + Ast",
      "oddID": "rebounds+assists-DONOVAN_CLINGAN_1_NBA-game-ou-under",
-     "odds": -112,
+     "odds": -106,
      "opposing": "rebounds+assists-DONOVAN_CLINGAN_1_NBA-game-ou-over",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
@@ -19132,6 +21615,10 @@
       [
        13.5,
        -112
+      ],
+      [
+       13.5,
+       -106
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -19172,7 +21659,7 @@
      "line": null,
      "name": "Donovan Clingan Double-double",
      "oddID": "doubleDouble-DONOVAN_CLINGAN_1_NBA-game-yn-yes",
-     "odds": 100,
+     "odds": 102,
      "opposing": "doubleDouble-DONOVAN_CLINGAN_1_NBA-game-yn-no",
      "period": "game",
      "player": "DONOVAN_CLINGAN_1_NBA",
@@ -19180,6 +21667,10 @@
       [
        null,
        100
+      ],
+      [
+       null,
+       102
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -19243,7 +21734,7 @@
       ],
       [
        9.5,
-       180
+       186
       ],
       [
        14.5,
@@ -19258,7 +21749,7 @@
      "line": 8.5,
      "name": "Jrue Holiday Reb + Ast",
      "oddID": "rebounds+assists-JRUE_HOLIDAY_1_NBA-game-ou-over",
-     "odds": 108,
+     "odds": 114,
      "opposing": "rebounds+assists-JRUE_HOLIDAY_1_NBA-game-ou-under",
      "period": "game",
      "player": "JRUE_HOLIDAY_1_NBA",
@@ -19272,8 +21763,16 @@
        108
       ],
       [
+       8.5,
+       114
+      ],
+      [
        9.5,
        180
+      ],
+      [
+       9.5,
+       186
       ],
       [
        14.5,
@@ -19294,11 +21793,15 @@
      "line": 8.5,
      "name": "Jrue Holiday Reb + Ast",
      "oddID": "rebounds+assists-JRUE_HOLIDAY_1_NBA-game-ou-under",
-     "odds": -144,
+     "odds": -152,
      "opposing": "rebounds+assists-JRUE_HOLIDAY_1_NBA-game-ou-over",
      "period": "game",
      "player": "JRUE_HOLIDAY_1_NBA",
      "seen": [
+      [
+       8.5,
+       -152
+      ],
       [
        8.5,
        -144
@@ -19328,7 +21831,7 @@
      "line": 6.5,
      "name": "Toumani Camara Reb + Ast",
      "oddID": "rebounds+assists-TOUMANI_CAMARA_1_NBA-game-ou-over",
-     "odds": 108,
+     "odds": 112,
      "opposing": "rebounds+assists-TOUMANI_CAMARA_1_NBA-game-ou-under",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
@@ -19340,6 +21843,10 @@
       [
        6.5,
        108
+      ],
+      [
+       6.5,
+       112
       ],
       [
        9.5,
@@ -19360,11 +21867,15 @@
      "line": 6.5,
      "name": "Toumani Camara Reb + Ast",
      "oddID": "rebounds+assists-TOUMANI_CAMARA_1_NBA-game-ou-under",
-     "odds": -144,
+     "odds": -148,
      "opposing": "rebounds+assists-TOUMANI_CAMARA_1_NBA-game-ou-over",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
      "seen": [
+      [
+       6.5,
+       -148
+      ],
       [
        6.5,
        -144
@@ -19408,7 +21919,7 @@
      "line": null,
      "name": "Ja Morant 3-pointers made",
      "oddID": "threePointersMade-JA_MORANT_1_NBA-game-yn-yes",
-     "odds": -370,
+     "odds": -360,
      "opposing": "threePointersMade-JA_MORANT_1_NBA-game-yn-no",
      "period": "game",
      "player": "JA_MORANT_1_NBA",
@@ -19416,6 +21927,10 @@
       [
        null,
        -370
+      ],
+      [
+       null,
+       -360
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -19432,7 +21947,7 @@
      "line": null,
      "name": "Jrue Holiday 3-pointers made",
      "oddID": "threePointersMade-JRUE_HOLIDAY_1_NBA-game-yn-yes",
-     "odds": -1400,
+     "odds": -1200,
      "opposing": "threePointersMade-JRUE_HOLIDAY_1_NBA-game-yn-no",
      "period": "game",
      "player": "JRUE_HOLIDAY_1_NBA",
@@ -19440,6 +21955,10 @@
       [
        null,
        -1400
+      ],
+      [
+       null,
+       -1200
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -19456,7 +21975,7 @@
      "line": null,
      "name": "Sidy Cissoko 3-pointers made",
      "oddID": "threePointersMade-SIDY_CISSOKO_1_NBA-game-yn-yes",
-     "odds": -340,
+     "odds": -330,
      "opposing": "threePointersMade-SIDY_CISSOKO_1_NBA-game-yn-no",
      "period": "game",
      "player": "SIDY_CISSOKO_1_NBA",
@@ -19464,6 +21983,10 @@
       [
        null,
        -340
+      ],
+      [
+       null,
+       -330
       ]
      ],
      "seenSince": "2026-12-04T13:31:47Z",
@@ -19480,11 +22003,15 @@
      "line": null,
      "name": "Toumani Camara 3-pointers made",
      "oddID": "threePointersMade-TOUMANI_CAMARA_1_NBA-game-yn-yes",
-     "odds": -1800,
+     "odds": -2000,
      "opposing": "threePointersMade-TOUMANI_CAMARA_1_NBA-game-yn-no",
      "period": "game",
      "player": "TOUMANI_CAMARA_1_NBA",
      "seen": [
+      [
+       null,
+       -2000
+      ],
       [
        null,
        -1800
@@ -19504,11 +22031,15 @@
      "line": null,
      "name": "Deni Avdija Triple-double",
      "oddID": "tripleDouble-DENI_AVDIJA_1_NBA-game-yn-yes",
-     "odds": 2000,
+     "odds": 1900,
      "opposing": "tripleDouble-DENI_AVDIJA_1_NBA-game-yn-no",
      "period": "game",
      "player": "DENI_AVDIJA_1_NBA",
      "seen": [
+      [
+       null,
+       1900
+      ],
       [
        null,
        2000
@@ -19518,9 +22049,34 @@
      "side": "yes",
      "stat": "tripleDouble",
      "team": "POR"
+    },
+    {
+     "available": false,
+     "betType": "yn",
+     "book": "fanduel",
+     "entity": "KRIS_MURRAY_1_NBA",
+     "kind": "prop",
+     "line": null,
+     "name": "Kris Murray Double-double",
+     "oddID": "doubleDouble-KRIS_MURRAY_1_NBA-game-yn-yes",
+     "odds": 2000,
+     "opposing": "doubleDouble-KRIS_MURRAY_1_NBA-game-yn-no",
+     "period": "game",
+     "player": "KRIS_MURRAY_1_NBA",
+     "seen": [
+      [
+       null,
+       2000
+      ]
+     ],
+     "seenSince": "2026-12-04T13:31:47Z",
+     "side": "yes",
+     "stat": "doubleDouble",
+     "team": "MEM",
+     "withdrawn": "2026-12-04T15:58:36Z"
     }
    ],
-   "pulledAt": "2026-12-04T13:31:47Z",
+   "pulledAt": "2026-12-04T15:58:36Z",
    "start": "2026-12-06T03:00:00.000Z",
    "started": false
   }
