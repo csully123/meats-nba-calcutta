@@ -2931,6 +2931,108 @@
     "why": "This is the clearest mispricing on the board. Cleveland's net rating is -0.4 and Chicago's -3.1, a gap smaller than home court, yet the Cavaliers are laying 4.5 on the road where they are 2-6. Chicago has won four straight and plays the league's fastest pace against the 27th-ranked defense, which is still without Mobley, and Harden is fighting an illness. Take the points with the hotter home team."
    },
    "updated": "2026-12-03T13:50:06Z"
+  },
+  "2026-12-04": {
+   "parlay": {
+    "eventID": "YWMbBgQgVmVpHoTq6iai",
+    "legs": [
+     {
+      "label": "Mavericks +10.5 (alt)",
+      "line": 10.5,
+      "oddID": "points-home-game-sp-home",
+      "odds": -134
+     },
+     {
+      "label": "Under 228.5 (alt)",
+      "line": 228.5,
+      "oddID": "points-all-game-ou-under",
+      "odds": -150
+     },
+     {
+      "label": "Wembanyama over 11.5 rebounds (alt)",
+      "line": 11.5,
+      "oddID": "rebounds-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+      "odds": -182
+     }
+    ],
+    "price": 351,
+    "why": "Spurs at Mavericks sets up as a home elimination grinder. San Antonio is only 9-14 against the spread (per Pick Dawgz), Dallas has gone under in six of its last seven home games against the West, and its offense has a 106 rating over the last three games. Getting 10.5 and an alt total of 228.5 gives cushion, and every Dallas miss feeds Wembanyama, who faces a team 25th in defensive rebound rate."
+   },
+   "personal": {
+    "Beekie": {
+     "eventID": "YWMbBgQgVmVpHoTq6iai",
+     "legs": [
+      {
+       "label": "Kyrie under 23.5 points (alt)",
+       "line": 23.5,
+       "oddID": "points-KYRIE_IRVING_1_NBA-game-ou-under",
+       "odds": -135
+      },
+      {
+       "label": "Naji Marshall under 11.5 points (alt)",
+       "line": 11.5,
+       "oddID": "points-NAJI_MARSHALL_1_NBA-game-ou-under",
+       "odds": -135
+      }
+     ],
+     "price": 203,
+     "why": "Your points unders and safer alt numbers win; the totals and long shots are what cost you. So this is two points unders, no total, at about +200. San Antonio is 3rd in defensive rating, Kyrie has scored 11, 15 and 15 in his last three, and Marshall has 9 and 4 in his last two."
+    },
+    "Kev": {
+     "eventID": "wymiWBR1TZ4Q2Pl7X20m",
+     "legs": [
+      {
+       "label": "76ers +1.5 (alt)",
+       "line": 1.5,
+       "oddID": "points-away-game-sp-away",
+       "odds": -130
+      }
+     ],
+     "price": -130,
+     "why": "You grind road spreads and buy the safer number, and this is that bet. Philly is 8-2 on the road, gets a rested Embiid and LeBron, and catches an Atlanta team on its fourth game in six nights without McCollum. Taking +1.5 instead of laying it costs you a little price but keeps you in your near-even comfort zone."
+    },
+    "Mio": {
+     "eventID": "wymiWBR1TZ4Q2Pl7X20m",
+     "legs": [
+      {
+       "label": "Jalen Johnson over 34.5 PRA (alt)",
+       "line": 34.5,
+       "oddID": "points+rebounds+assists-JALEN_JOHNSON_1_NBA-game-ou-over",
+       "odds": -320
+      },
+      {
+       "label": "Hawks +6.5 (alt)",
+       "line": 6.5,
+       "oddID": "points-home-game-sp-home",
+       "odds": -225
+      }
+     ],
+     "price": -112,
+     "why": "Your formula is a PRA over bought down plus an underdog spread bought up, and you are 10-0 on dogs. With McCollum out, Jalen Johnson runs Atlanta, and he has gone 45, 45 and 38 PRA over his last three, so 34.5 has a big cushion. Atlanta at home with 6.5 points only needs to keep a Cup game competitive."
+    },
+    "Sulliver": {
+     "eventID": "YWMbBgQgVmVpHoTq6iai",
+     "legs": [
+      {
+       "label": "Flagg over 22.5 points (alt)",
+       "line": 22.5,
+       "oddID": "points-C_FLAGG_1_NBA-game-ou-over",
+       "odds": -172
+      }
+     ],
+     "price": -172,
+     "why": "You like star overs, and the fix is a shorter number, not a bigger name. Flagg averaged 28 points in Cup group play, has 34 and 28 in two of his last three, and with Martin and Sasser doubtful Dallas will run its offense through him. Buying down to 22.5 at -172 gives you a real cushion on your own idea."
+    }
+   },
+   "single": {
+    "eventID": "YWMbBgQgVmVpHoTq6iai",
+    "label": "Wembanyama over 12.5 rebounds",
+    "line": 12.5,
+    "oddID": "rebounds-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+    "odds": -112,
+    "team": "SAS",
+    "why": "Dallas is 25th in the league in defensive rebound rate and still has Dereck Lively out, leaving Daniel Gafford alone with a player averaging 12.5 boards and 31.9 points. Wembanyama grabbed 24 rebounds in the 112-111 November meeting. A Cup elimination game means heavy minutes, and Dallas's 20th-ranked offense keeps missing shots. The market priced his average, not the matchup."
+   }
   }
  },
  "games": {
@@ -13568,6 +13670,102 @@
    },
    "updated": "2026-11-04T13:52:29Z"
   },
+  "YWMbBgQgVmVpHoTq6iai": {
+   "angles": [
+    "Wemby had 52 and 24 last meeting",
+    "DAL 25th in defensive rebound rate",
+    "Lively out, Martin and Sasser doubtful",
+    "SAS 9-14 against the spread",
+    "SAS 4th game in 6 nights"
+   ],
+   "away": "SAS",
+   "blurb": "San Antonio (18-5) beat Toronto 120-109 Wednesday, while Dallas (12-9) has lost two straight, 125-101 to Boston and 104-96 to Orlando. The Spurs are 1st in net rating (+11.7) and 3rd on defense; Dallas is 20th on offense and 25th in defensive rebound rate with Lively still out. San Antonio has won seven straight in the series, but the November meeting was 112-111 with Wembanyama posting 52 and 24 (per Air Alamo). The Spurs are only 9-14 against the spread (per Pick Dawgz). The 8.5 is a lot for a home Cup elimination game; lean Dallas and under 224.5.",
+   "date": "2026-12-04",
+   "home": "DAL",
+   "injuries": [
+    {
+     "impact": "Medium",
+     "note": "Left calf strain; San Antonio loses frontcourt depth and some bench scoring.",
+     "player": "Tobias Harris",
+     "stats": "Veteran forward",
+     "status": "Out",
+     "team": "SAS"
+    },
+    {
+     "impact": "Low",
+     "note": "Recovering from right knee surgery.",
+     "player": "Jayden Quaintance",
+     "stats": "Reserve big",
+     "status": "Out",
+     "team": "SAS"
+    },
+    {
+     "impact": "Medium",
+     "note": "Right foot surgery keeps out the rim protector who would battle Wembanyama on the glass.",
+     "player": "Dereck Lively II",
+     "stats": "Starting-caliber center",
+     "status": "Out",
+     "team": "DAL"
+    },
+    {
+     "impact": "Medium",
+     "note": "Left ankle sprain; Max Christie has been starting in his place.",
+     "player": "Caleb Martin",
+     "stats": "6.5 pts, 21.9 min this season",
+     "status": "Doubtful",
+     "team": "DAL"
+    },
+    {
+     "impact": "Low",
+     "note": "Left tibialis posterior tendinopathy, a bench guard.",
+     "player": "Marcus Sasser",
+     "stats": "4.7 pts in 13.8 min",
+     "status": "Doubtful",
+     "team": "DAL"
+    },
+    {
+     "impact": "Low",
+     "note": "Right groin strain, end of the rotation.",
+     "player": "Tobi Lawal",
+     "stats": "4.5 min a game",
+     "status": "Questionable",
+     "team": "DAL"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Mavericks +10.5 (alt)",
+      "line": 10.5,
+      "oddID": "points-home-game-sp-home",
+      "odds": -134
+     },
+     {
+      "label": "Under 228.5 (alt)",
+      "line": 228.5,
+      "oddID": "points-all-game-ou-under",
+      "odds": -150
+     },
+     {
+      "label": "Wembanyama over 11.5 rebounds (alt)",
+      "line": 11.5,
+      "oddID": "rebounds-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+      "odds": -182
+     }
+    ],
+    "price": 351,
+    "why": "The script is a home elimination grinder: Dallas plays hard, its offense stays stuck in the low 100s, and the game stays inside double digits like the 112-111 meeting. Dallas has gone under in six of its last seven home games against West teams (per Pick Dawgz), and every Dallas miss is a rebound chance for Wembanyama."
+   },
+   "single": {
+    "label": "Wembanyama over 12.5 rebounds",
+    "line": 12.5,
+    "oddID": "rebounds-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+    "odds": -112,
+    "team": "SAS",
+    "why": "Dallas is 25th in defensive rebound rate and has no Lively, leaving Gafford alone with Wembanyama. Wemby pulled down 24 in the 112-111 November meeting and averages 12.5 boards this season. In a tight Cup elimination game his minutes stay up, and Dallas's 20th-ranked offense will hand him plenty of misses."
+   },
+   "updated": "2026-12-04T13:45:53Z"
+  },
   "Z0HpVcHAaiDaOhZgmTem": {
    "angles": [
     "Both teams on a back-to-back",
@@ -20375,6 +20573,96 @@
    },
    "updated": "2026-11-07T13:51:46Z"
   },
+  "wymiWBR1TZ4Q2Pl7X20m": {
+   "angles": [
+    "Embiid, LeBron rested Wednesday, fresh tonight",
+    "Jaylen Brown out, fifth straight game",
+    "ATL 4th game in 6 nights",
+    "ATL 26th in effective FG rate",
+    "PHI 27th in offensive rebound rate"
+   ],
+   "away": "PHI",
+   "blurb": "Philadelphia (18-5) beat Denver 119-103 on Wednesday with LeBron James and Joel Embiid both resting, so the two stars come into this Cup quarterfinal fresh. Atlanta (13-8) has dropped two straight, to Miami 105-100 and Indiana 127-119, and is playing its fourth game in six nights. The Hawks play fast (4th in pace) and defend well (5th in defensive rating), but they sit 26th in effective field goal rate. Atlanta has won seven straight regular-season meetings, none against LeBron or Brown (per Sports Mole). The 1.5 says coin flip; fresh stars tilt it to Philly.",
+   "date": "2026-12-04",
+   "home": "ATL",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Left hamstring management keeps him out a fifth straight game, so Maxey and Edgecombe absorb his shots.",
+     "player": "Jaylen Brown",
+     "stats": "21.6 pts, 5.7 reb this season",
+     "status": "Out",
+     "team": "PHI"
+    },
+    {
+     "impact": "Medium",
+     "note": "Left hamstring; Philly loses a rotation forward who defends and rebounds.",
+     "player": "Dean Wade",
+     "stats": "26.6 min, 4.4 reb this season",
+     "status": "Out",
+     "team": "PHI"
+    },
+    {
+     "impact": "Low",
+     "note": "Day-to-day with a back issue, a frontcourt depth piece.",
+     "player": "Dominick Barlow",
+     "stats": "Rotation forward",
+     "status": "Questionable",
+     "team": "PHI"
+    },
+    {
+     "impact": "High",
+     "note": "Left calf strain; Atlanta loses its best shot creator next to Alexander-Walker and Jalen Johnson.",
+     "player": "CJ McCollum",
+     "stats": "14.2 pts this season",
+     "status": "Out",
+     "team": "ATL"
+    },
+    {
+     "impact": "Low",
+     "note": "Left foot injury thins the frontcourt behind Okongwu.",
+     "player": "Mouhamed Gueye",
+     "stats": "Reserve big",
+     "status": "Out",
+     "team": "ATL"
+    },
+    {
+     "impact": "Low",
+     "note": "Toe injury; a depth forward Atlanta rarely leans on.",
+     "player": "Asa Newell",
+     "stats": "Reserve forward",
+     "status": "Out",
+     "team": "ATL"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "76ers -1.5",
+      "line": -1.5,
+      "oddID": "points-away-game-sp-away",
+      "odds": -105
+     },
+     {
+      "label": "Embiid over 8.5 rebounds (alt)",
+      "line": 8.5,
+      "oddID": "rebounds-JOEL_EMBIID_1_NBA-game-ou-over",
+      "odds": -172
+     }
+    ],
+    "price": 209,
+    "why": "The script is a rested Embiid controlling the paint against an Atlanta frontcourt missing Gueye and Newell. The Hawks miss plenty of shots (26th in effective FG rate), which means long rebounds for the big man, who has double-digit boards in each of his last three games. Embiid owning the glass is how Philly wins."
+   },
+   "single": {
+    "label": "76ers -1.5",
+    "line": -1.5,
+    "oddID": "points-away-game-sp-away",
+    "odds": -105,
+    "team": "PHI",
+    "why": "Embiid and LeBron sat Wednesday and walk in rested, while Atlanta is on its fourth game in six nights with McCollum out. The Hawks are 26th in effective field goal rate and 30th in free-throw rate, so their half-court offense struggles against a set defense. At -105 you are basically betting Philly wins."
+   },
+   "updated": "2026-12-04T13:45:53Z"
+  },
   "x4q7hhvxJ5L0a4mILVVZ": {
    "angles": [
     "MEM 6-0, 1st in net rating",
@@ -20934,23 +21222,23 @@
  "players": {
   "Beekie": {
    "settled": 18,
-   "text": "Beekie only plays parlays: 18 of them, three legs each, built from points props and totals, and just 5-13. Boosts still have him up $399, second in the group. The legs explain it. Points props are 19-17 and alt legs bought to safer numbers are 21-9, but totals are 6-12, and slips at +300 or longer are 0-8 against 5-5 in the +131 to +300 band. He leans hard to unders (26 of 36 props, 13 of 18 totals), splits guards and forwards, and loves Booker and Mitchell at $11 stakes. Never copies Claude. A lottery-ticket prop parlayer whose boosts carry the bankroll.",
-   "updated": "2026-12-03T13:50:32Z"
+   "text": "Beekie plays nothing but parlays: 18 three-leggers built from points props and totals, and he is 5-13, yet boosts have him up $399. The legs tell the story. Points props are 19-17 and alt legs bought to safer numbers are 21-9, but totals are 6-12 and anything +300 or longer is 0-8, against 5-5 in the +131 to +300 band. He leans hard to unders (26 of 36 props, 13 of 18 totals), splits guards and forwards, likes Booker and Mitchell, and bets $11 stakes. Never copies Claude. A lottery-ticket prop parlayer whose boosts carry the bankroll.",
+   "updated": "2026-12-04T13:45:53Z"
   },
   "Kev": {
    "settled": 15,
-   "text": "Kev is the road-spread grinder: 13 of his 15 settled bets are singles (9-4), spreads are 11 of his legs at 7-4, and 10 of 13 sides were on the away team. He lives near even money (7-5) and is 3-0 when he lays a heavy price. Every alt leg bought a safer number, and those are 5-2. All six weekly boosts went on spreads or a moneyline, and they are only 3-3. Steady $40 stakes, about five hours before tip, and he has copied Claude twice. At 10-5 but just +$14, the wins are coming cheap: a grinder who buys safety.",
-   "updated": "2026-12-03T13:50:32Z"
+   "text": "Kev is the road-spread grinder: 13 of his 15 settled bets are singles (9-4), 11 of his legs are spreads at 7-4, and 10 of 13 sides were away teams. He lives near even money (7-5) and is 3-0 laying heavy prices. All seven alt legs bought a safer number and went 5-2. All six weekly boosts went on sides and split 3-3. Stakes run around $40, about five hours before tip, and he has copied Claude twice. At 10-5 but only +$14, the wins are coming cheap. A grinder who buys safety.",
+   "updated": "2026-12-04T13:45:53Z"
   },
   "Mio": {
    "settled": 27,
-   "text": "Mio is the sharpest in the group: 22-5 and +$485, almost all on two-leg parlays (21-5) built from alt lines bought to safer numbers. That is 51 alt legs at 44-6, and 47 of 53 legs hit overall. Most slips land between -131 and -199, where he is 16-2. He pairs PRA overs (props 22-3, all overs) with spreads (14-3), and totals are 7-0. He is 10-0 backing underdogs and 6-1 on boosted parlays. Memphis and Cameron Boozer are his regulars, stakes average $32, and the only real misses are two long shots. A safety-first alt-line parlay builder.",
-   "updated": "2026-12-03T13:50:32Z"
+   "text": "Mio is the sharpest bettor here: 22-5 and +$485, almost all on two-leg parlays (21-5) built from alt lines bought to safer numbers. That is 51 alt legs at 44-6, and 47 of his 53 legs have hit. Most slips land between -131 and -199, where he is 16-2. He pairs PRA overs (props 22-3, all overs, mostly forwards) with spreads (14-3), totals are 7-0, and he is 10-0 backing underdogs. Boosted parlays are 6-1. Memphis and Cameron Boozer are regulars, stakes average $32, and the only misses that sting are two long shots. A safety-first alt-line parlay builder.",
+   "updated": "2026-12-04T13:45:53Z"
   },
   "Sulliver": {
    "settled": 10,
-   "text": "Sulliver is a star-overs bettor still looking for his footing: 2-8 and down about $96. Every prop leg has been an over, mostly points on names like SGA, Giannis and Wemby, and those legs are 2-6. Singles are 2-5 and his three parlays are 0-3. Plus-money bets are 0-4, and alt lines are 0-3. Boosts are 1-3 at an average price of +249. He has copied Claude's pick of the day five times, half his slips, and bets early at small $16 stakes. The read: a star-overs bettor leaning on Claude, who needs shorter prices more than bigger names.",
-   "updated": "2026-12-03T13:50:32Z"
+   "text": "Sulliver is a star-overs bettor still finding his footing: 2-8 and down about $96. Every prop leg has been an over, mostly points on names like SGA, Giannis and Wemby, and those legs are 2-6. Singles are 2-5, his three parlays are 0-3, plus-money bets are 0-4 and alt legs are 0-3. Boosts are 1-3 at an average price of +249. He has copied Claude's pick of the day five times, half his slips, and bets early at $16 stakes. The read: a star-overs bettor leaning on Claude, who needs shorter prices more than bigger names.",
+   "updated": "2026-12-04T13:45:53Z"
   }
  },
  "results": {
@@ -24579,6 +24867,6 @@
    "Mio": 13,
    "Sulliver": 12
   },
-  "updated": "2026-12-03T13:50:32Z"
+  "updated": "2026-12-04T13:45:53Z"
  }
 }
