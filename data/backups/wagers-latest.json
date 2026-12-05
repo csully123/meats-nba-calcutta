@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-04T16:53:30Z",
- "count": 71,
+ "backedUpAt": "2026-12-05T17:04:06Z",
+ "count": 74,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -375,6 +375,46 @@
    "stage": "regular",
    "stake": 20,
    "status": "win"
+  },
+  "5xPtMZltdhbO739Ba1yp": {
+   "_updated": "2026-12-05T07:29:19.892751Z",
+   "boost": null,
+   "createdAt": "2026-12-04T23:33:44.465Z",
+   "eventID": "wymiWBR1TZ4Q2Pl7X20m",
+   "game": "PHI at ATL",
+   "gameDate": "2026-12-04",
+   "gameStart": "2026-12-05T00:00:00.000Z",
+   "legResults": [
+    "loss"
+   ],
+   "legs": [
+    {
+     "alt": false,
+     "betType": "ml",
+     "book": "fanduel",
+     "entity": "away",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-away-game-ml-away",
+     "odds": -108,
+     "opposing": "points-home-game-ml-home",
+     "period": "game",
+     "player": null,
+     "short": "PHI ML",
+     "side": "away",
+     "stat": "points",
+     "team": "PHI"
+    }
+   ],
+   "net": -20,
+   "payout": 0,
+   "placedAt": "2026-12-04T23:33:44.395Z",
+   "player": "Kev",
+   "series": null,
+   "settledAt": "2026-12-05T07:29:19Z",
+   "stage": "cup",
+   "stake": 20,
+   "status": "loss"
   },
   "7dkdddQvMRrvuYUDEp8R": {
    "_updated": "2026-11-10T08:25:15.860889Z",
@@ -2433,6 +2473,100 @@
    "stake": 36,
    "status": "win"
   },
+  "UNxKs0JB2jyxlFYg9WCl": {
+   "_updated": "2026-12-05T07:29:20.021081Z",
+   "boost": null,
+   "createdAt": "2026-12-04T23:33:31.757Z",
+   "eventID": "YWMbBgQgVmVpHoTq6iai",
+   "game": "SAS at DAL",
+   "gameDate": "2026-12-04",
+   "gameStart": "2026-12-05T02:30:00.000Z",
+   "legResults": [
+    "loss",
+    "loss",
+    "win",
+    "win"
+   ],
+   "legs": [
+    {
+     "alt": false,
+     "betType": "sp",
+     "book": "fanduel",
+     "entity": "away",
+     "line": -8.5,
+     "name": "Spread",
+     "oddID": "points-away-game-sp-away",
+     "odds": -112,
+     "opposing": "points-home-game-sp-home",
+     "period": "game",
+     "player": null,
+     "short": "SAS -8.5",
+     "side": "away",
+     "stat": "points",
+     "team": "SAS"
+    },
+    {
+     "alt": false,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "VICTOR_WEMBANYAMA_1_NBA",
+     "line": 4.5,
+     "name": "Victor Wembanyama Blk + Stl",
+     "oddID": "blocks+steals-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+     "odds": -160,
+     "opposing": "blocks+steals-VICTOR_WEMBANYAMA_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "VICTOR_WEMBANYAMA_1_NBA",
+     "short": "Victor Wembanyama Blk + Stl Over 4.5",
+     "side": "over",
+     "stat": "blocks+steals",
+     "team": "SAS"
+    },
+    {
+     "alt": false,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "VICTOR_WEMBANYAMA_1_NBA",
+     "line": 45.5,
+     "name": "Victor Wembanyama Pts + Reb + Ast",
+     "oddID": "points+rebounds+assists-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+     "odds": -118,
+     "opposing": "points+rebounds+assists-VICTOR_WEMBANYAMA_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "VICTOR_WEMBANYAMA_1_NBA",
+     "short": "Victor Wembanyama Pts + Reb + Ast Over 45.5",
+     "side": "over",
+     "stat": "points+rebounds+assists",
+     "team": "SAS"
+    },
+    {
+     "alt": false,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "C_FLAGG_1_NBA",
+     "line": 38.5,
+     "name": "Cooper Flagg Pts + Reb + Ast",
+     "oddID": "points+rebounds+assists-C_FLAGG_1_NBA-game-ou-over",
+     "odds": -118,
+     "opposing": "points+rebounds+assists-C_FLAGG_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "C_FLAGG_1_NBA",
+     "short": "Cooper Flagg Pts + Reb + Ast Over 38.5",
+     "side": "over",
+     "stat": "points+rebounds+assists",
+     "team": "DAL"
+    }
+   ],
+   "net": -10,
+   "payout": 0,
+   "placedAt": "2026-12-04T23:33:30.586Z",
+   "player": "Kev",
+   "series": null,
+   "settledAt": "2026-12-05T07:29:19Z",
+   "stage": "cup",
+   "stake": 10,
+   "status": "loss"
+  },
   "UTKrTsVAa1J0x9Tv2Mvu": {
    "_updated": "2026-11-23T08:46:11.771827Z",
    "boost": {
@@ -2698,6 +2832,46 @@
    "stage": "regular",
    "stake": 28.63,
    "status": "loss"
+  },
+  "Z26owAbYqL0lw7AJa0V5": {
+   "_updated": "2026-12-05T07:29:20.135629Z",
+   "boost": null,
+   "createdAt": "2026-12-04T23:33:53.015Z",
+   "eventID": "YWMbBgQgVmVpHoTq6iai",
+   "game": "SAS at DAL",
+   "gameDate": "2026-12-04",
+   "gameStart": "2026-12-05T02:30:00.000Z",
+   "legResults": [
+    "win"
+   ],
+   "legs": [
+    {
+     "alt": false,
+     "betType": "ml",
+     "book": "fanduel",
+     "entity": "away",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-away-game-ml-away",
+     "odds": -340,
+     "opposing": "points-home-game-ml-home",
+     "period": "game",
+     "player": null,
+     "short": "SAS ML",
+     "side": "away",
+     "stat": "points",
+     "team": "SAS"
+    }
+   ],
+   "net": 13.52,
+   "payout": 59.49,
+   "placedAt": "2026-12-04T23:33:52.962Z",
+   "player": "Kev",
+   "series": null,
+   "settledAt": "2026-12-05T07:29:19Z",
+   "stage": "cup",
+   "stake": 45.97,
+   "status": "win"
   },
   "Z41VbrG8rtkJnXpNFvNl": {
    "_updated": "2026-11-12T08:25:49.977488Z",
