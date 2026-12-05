@@ -3033,6 +3033,104 @@
     "team": "SAS",
     "why": "Dallas is 25th in the league in defensive rebound rate and still has Dereck Lively out, leaving Daniel Gafford alone with a player averaging 12.5 boards and 31.9 points. Wembanyama grabbed 24 rebounds in the 112-111 November meeting. A Cup elimination game means heavy minutes, and Dallas's 20th-ranked offense keeps missing shots. The market priced his average, not the matchup."
    }
+  },
+  "2026-12-05": {
+   "single": {
+    "eventID": "GdVTtHIA7rFGkKsvK3WC",
+    "oddID": "points-away-game-sp-away",
+    "line": -2.5,
+    "odds": -114,
+    "label": "Celtics -2.5",
+    "team": "BOS",
+    "why": "This is a stale number: our board still has Boston -2.5 from before Detroit ruled Cade Cunningham out for a sixth straight game, and other books have moved to 5.5. Boston brings the 2nd-ranked defense and 2nd-best opponent eFG into a Cup knockout game against a Pistons offense that is 17th even with Cade. Two days of rest each, no situational excuse. Lay the short number before it moves.",
+    "updated": "2026-12-05T13:49:06Z"
+   },
+   "parlay": {
+    "eventID": "GdVTtHIA7rFGkKsvK3WC",
+    "legs": [
+     {
+      "oddID": "points-away-game-sp-away",
+      "line": -2.5,
+      "odds": -114,
+      "label": "Celtics -2.5"
+     },
+     {
+      "oddID": "rebounds-JAYSON_TATUM_1_NBA-game-ou-over",
+      "line": 7.5,
+      "odds": -120,
+      "label": "Tatum over 7.5 rebounds"
+     }
+    ],
+    "price": 244,
+    "why": "One script: Boston's defense, 2nd in rating, strangles a Pistons team missing Cade and Duren and wins comfortably at a line that should be 5.5. Tatum is averaging 7.3 rebounds and 8.3 over his last three, and Detroit ranks 28th in defensive rebound rate, so his boards come in a slow, low-percentage game. Both legs pay off the same Cade-less Detroit.",
+    "updated": "2026-12-05T13:49:06Z"
+   },
+   "personal": {
+    "Kev": {
+     "eventID": "GdVTtHIA7rFGkKsvK3WC",
+     "legs": [
+      {
+       "oddID": "points-away-game-sp-away",
+       "line": -1.5,
+       "odds": -132,
+       "label": "Celtics -1.5 (alt)"
+      }
+     ],
+     "price": -132,
+     "why": "Your kind of bet: a road spread with the number bought down. Our board still has Boston at 2.5 from before Cade was ruled out, while other books moved to 5.5, so -1.5 at -132 is a safe number on a team with the 2nd-ranked defense. You have backed Boston before and alt numbers are 5-2 for you."
+    },
+    "Beekie": {
+     "eventID": "dr4s5dR6Ke7iV0qTu0rW",
+     "legs": [
+      {
+       "oddID": "points-TY_JEROME_1_NBA-game-ou-under",
+       "line": 21.5,
+       "odds": -132,
+       "label": "Ty Jerome under 21.5 points"
+      },
+      {
+       "oddID": "points-JA_MORANT_1_NBA-game-ou-under",
+       "line": 17.5,
+       "odds": -104,
+       "label": "Ja Morant under 17.5 points"
+      }
+     ],
+     "price": 245,
+     "why": "Points unders are your bread and butter, so here are two in a game where the Memphis offense has stalled at a 100.7 rating over its last three. Jerome has scored 11, 12 and 17 in those games, and Morant has 12 and 14 in his last two. Two legs instead of three keeps you in the +131 to +300 band where you are 5-5, and no total leg, which has been your 6-12 weak spot."
+    },
+    "Mio": {
+     "eventID": "dr4s5dR6Ke7iV0qTu0rW",
+     "legs": [
+      {
+       "oddID": "points-away-game-sp-away",
+       "line": 8.5,
+       "odds": -181,
+       "label": "Grizzlies +8.5 (alt)"
+      },
+      {
+       "oddID": "points+rebounds+assists-CEDRIC_COWARD_1_NBA-game-ou-over",
+       "line": 24.5,
+       "odds": -230,
+       "label": "Coward over 24.5 pts+reb+ast (alt)"
+      }
+     ],
+     "price": 123,
+     "why": "Your Memphis, your shape: a two-leg alt parlay with the spread bought up and a PRA over bought down. Memphis gets +8.5 against a Portland team missing Lillard, and Coward has gone for 33, 31 and 25 PRA over his last three, playing over 30 minutes with Boozer and Grant out. You are 11-0 backing dogs and this keeps that streak's logic."
+    },
+    "Sulliver": {
+     "eventID": "dr4s5dR6Ke7iV0qTu0rW",
+     "legs": [
+      {
+       "oddID": "points-DENI_AVDIJA_1_NBA-game-ou-over",
+       "line": 25.5,
+       "odds": -114,
+       "label": "Deni Avdija over 25.5 points"
+      }
+     ],
+     "price": -114,
+     "why": "A star points over, the way you like it, but as a single at a short price, which is the fix your 0-4 on plus money calls for. With Lillard out and Holiday questionable, Avdija carries a 33.9 percent usage and scored 27 with 10 assists his last time out. He averages 24.2, so 25.5 needs only a normal night with more shots."
+    }
+   }
   }
  },
  "games": {
@@ -21217,28 +21315,201 @@
     "why": "Washington ranks 28th in offensive rating and fell to a 97.0 rating over its last three, scoring 75, 111 and 101. Now it plays on a back-to-back after landing around 1:20 am, its fourth game in six nights, against the league's top defense by opponent eFG."
    },
    "updated": "2026-11-12T13:51:05Z"
+  },
+  "GdVTtHIA7rFGkKsvK3WC": {
+   "date": "2026-12-05",
+   "away": "BOS",
+   "home": "DET",
+   "blurb": "NBA Cup quarterfinal, win and advance to face Philadelphia or Atlanta. Boston (14-8) has steadied after a 1-6 skid with wins at Dallas 125-101 and over Charlotte 105-99, while Detroit (14-7) beat Memphis 97-89 and is 4-1 without Cade Cunningham, who sits again. These are two of the league's best defenses (Boston 2nd, Detroit 4th in defensive rating) and two of its slowest teams (28th and 24th in pace). Detroit won the first meeting by eight, per Heavy. Our line still has Boston -2.5 from before Cade was ruled out, while other books moved to 5.5, so the lean is Boston.",
+   "angles": [
+    "Cade out, our line still -2.5",
+    "Market moved BOS to -5.5",
+    "BOS 2nd in defensive rating",
+    "Both bottom-5 pace",
+    "Duren out, DET 28th on defensive glass",
+    "Cup quarterfinal, win and advance"
+   ],
+   "injuries": [
+    {
+     "team": "DET",
+     "player": "Cade Cunningham",
+     "status": "Out",
+     "stats": "24.2 pts, 8.3 ast this season",
+     "impact": "High",
+     "note": "Right knee tendinopathy, sixth straight missed game; Detroit loses its primary scorer and playmaker."
+    },
+    {
+     "team": "DET",
+     "player": "Jalen Duren",
+     "status": "Out",
+     "stats": "13 pts, 7.5 reb in 2 games",
+     "impact": "Medium",
+     "note": "Out again, leaving Paul Reed to anchor the middle and the defensive glass thinner."
+    },
+    {
+     "team": "DET",
+     "player": "Taurean Prince",
+     "status": "Out",
+     "stats": "2.0 pts in 3 games",
+     "impact": "Low",
+     "note": "Wing depth only; little change to the rotation."
+    }
+   ],
+   "single": {
+    "oddID": "points-away-game-sp-away",
+    "line": -2.5,
+    "odds": -114,
+    "label": "Celtics -2.5",
+    "team": "BOS",
+    "why": "The line here was set before Cade Cunningham was ruled out and other books now hang Boston -5.5, so -2.5 is three points of free value. Boston is 2nd in defensive rating and 2nd in opponent eFG, and Detroit's offense ranks 17th even with Cade."
+   },
+   "parlay": {
+    "legs": [
+     {
+      "oddID": "points-away-game-sp-away",
+      "line": -2.5,
+      "odds": -114,
+      "label": "Celtics -2.5"
+     },
+     {
+      "oddID": "rebounds-JAYSON_TATUM_1_NBA-game-ou-over",
+      "line": 7.5,
+      "odds": -120,
+      "label": "Tatum over 7.5 rebounds"
+     }
+    ],
+    "price": 244,
+    "why": "Script: Boston's elite defense grinds a slow game against a Cade-less Pistons offense and wins by more than a bucket. Tatum averages 7.3 boards and 8.3 over his last three, and with Duren out Detroit is 28th in defensive rebound rate, so there are long misses for him to clean up."
+   },
+   "updated": "2026-12-05T13:49:06Z"
+  },
+  "dr4s5dR6Ke7iV0qTu0rW": {
+   "date": "2026-12-05",
+   "away": "MEM",
+   "home": "POR",
+   "blurb": "NBA Cup quarterfinal in Portland, winner gets Dallas or San Antonio in the semis. Memphis (15-8) has dropped three straight, including 97-89 at Detroit after leading by six at the half, while Portland (15-7) has won five of six and rallied from 18 down to beat Utah 118-109. Memphis is 3rd in offensive rating on the season but has posted a 100.7 over the last three, and coach Tuomas Iisalo admitted the offense has slipped, per Field Level Media. Ja Morant faces his old team for the second time. Memphis gets two days of rest to Portland's one, and with Lillard out the +4.5 looks generous.",
+   "angles": [
+    "Morant vs old team, second meeting",
+    "MEM 10-3 on the road",
+    "Rest edge MEM, 2 days vs 1",
+    "Lillard out, Holiday and Williams questionable",
+    "MEM offense 100.7 rating last 3",
+    "Other books at POR -3.5"
+   ],
+   "injuries": [
+    {
+     "team": "POR",
+     "player": "Damian Lillard",
+     "status": "Out",
+     "stats": "20.6 pts, 4.1 ast this season",
+     "impact": "High",
+     "note": "Right calf, fifth straight missed game; Portland loses its top guard scorer and leans on Avdija and Henderson."
+    },
+    {
+     "team": "POR",
+     "player": "Jrue Holiday",
+     "status": "Questionable",
+     "stats": "14.1 pts, 4.7 ast this season",
+     "impact": "Medium",
+     "note": "Left shoulder soreness; without him the backcourt is Morant, Henderson and Cissoko."
+    },
+    {
+     "team": "POR",
+     "player": "Robert Williams III",
+     "status": "Questionable",
+     "stats": "6.8 pts, 5.9 reb this season",
+     "impact": "Low",
+     "note": "Illness; if he sits, Clingan plays heavy minutes at center."
+    },
+    {
+     "team": "POR",
+     "player": "Shaedon Sharpe",
+     "status": "Out",
+     "impact": "Medium",
+     "note": "Right meniscus surgery; Portland is without a wing scorer."
+    },
+    {
+     "team": "MEM",
+     "player": "Cameron Boozer",
+     "status": "Out",
+     "stats": "16.6 pts, 9.2 reb, 5.3 ast",
+     "impact": "High",
+     "note": "Right ankle sprain; Memphis loses its rookie forward and second creator."
+    },
+    {
+     "team": "MEM",
+     "player": "Jerami Grant",
+     "status": "Out",
+     "stats": "10.6 pts this season",
+     "impact": "Medium",
+     "note": "Left calf strain; Kris Murray and Taylor Hendricks absorb his forward minutes."
+    },
+    {
+     "team": "MEM",
+     "player": "Scotty Pippen Jr.",
+     "status": "Out",
+     "stats": "6.4 pts in 5 games",
+     "impact": "Low",
+     "note": "Lumbar disc herniation; backcourt depth only."
+    },
+    {
+     "team": "MEM",
+     "player": "GG Jackson II",
+     "status": "Out",
+     "stats": "6.7 pts in 12 games",
+     "impact": "Low",
+     "note": "Foot fracture; bench forward minutes go elsewhere."
+    }
+   ],
+   "single": {
+    "oddID": "points-away-game-sp-away",
+    "line": 4.5,
+    "odds": -105,
+    "label": "Grizzlies +4.5",
+    "team": "MEM",
+    "why": "Other books have Portland -3.5 and ours still says 4.5, with Lillard out and Holiday questionable. Memphis is 10-3 on the road with a top-8 defense and two days of rest to Portland's one, so the extra point on a coin-flip-sized number is the edge."
+   },
+   "parlay": {
+    "legs": [
+     {
+      "oddID": "points-away-game-sp-away",
+      "line": 4.5,
+      "odds": -105,
+      "label": "Grizzlies +4.5"
+     },
+     {
+      "oddID": "rebounds-DONOVAN_CLINGAN_1_NBA-game-ou-over",
+      "line": 11.5,
+      "odds": -110,
+      "label": "Clingan over 11.5 rebounds"
+     }
+    ],
+    "price": 273,
+    "why": "Script: a sloppy, missed-shot game with Memphis' offense stuck (100.7 rating over its last three) and Portland without Lillard, so Memphis stays inside the number. Clingan has 13.3 boards over his last three in 34 minutes, and if Williams sits with illness he plays even more."
+   },
+   "updated": "2026-12-05T13:49:06Z"
   }
  },
  "players": {
   "Beekie": {
+   "text": "Beekie plays nothing but parlays: 18 three-leggers built from points props and totals, and he is 5-13, yet he sits up $399 thanks to boosted hits. The legs tell the story. Points props are 19-17 and alt legs bought to safer numbers are 21-9, but totals are 6-12 and anything +300 or longer is 0-8, against 5-5 in the +131 to +300 band. He leans hard to unders (26 of 36 props, 13 of 18 totals), splits guards and forwards, likes Booker and Mitchell, and bets $11 stakes. Never copies Claude. A lottery-ticket prop parlayer whose boosts carry the bankroll.",
    "settled": 18,
-   "text": "Beekie plays nothing but parlays: 18 three-leggers built from points props and totals, and he is 5-13, yet boosts have him up $399. The legs tell the story. Points props are 19-17 and alt legs bought to safer numbers are 21-9, but totals are 6-12 and anything +300 or longer is 0-8, against 5-5 in the +131 to +300 band. He leans hard to unders (26 of 36 props, 13 of 18 totals), splits guards and forwards, likes Booker and Mitchell, and bets $11 stakes. Never copies Claude. A lottery-ticket prop parlayer whose boosts carry the bankroll.",
-   "updated": "2026-12-04T13:45:53Z"
+   "updated": "2026-12-05T13:49:06Z"
   },
   "Kev": {
-   "settled": 15,
    "text": "Kev is the road-spread grinder: 13 of his 15 settled bets are singles (9-4), 11 of his legs are spreads at 7-4, and 10 of 13 sides were away teams. He lives near even money (7-5) and is 3-0 laying heavy prices. All seven alt legs bought a safer number and went 5-2. All six weekly boosts went on sides and split 3-3. Stakes run around $40, about five hours before tip, and he has copied Claude twice. At 10-5 but only +$14, the wins are coming cheap. A grinder who buys safety.",
-   "updated": "2026-12-04T13:45:53Z"
+   "settled": 15,
+   "updated": "2026-12-05T13:49:06Z"
   },
   "Mio": {
-   "settled": 27,
-   "text": "Mio is the sharpest bettor here: 22-5 and +$485, almost all on two-leg parlays (21-5) built from alt lines bought to safer numbers. That is 51 alt legs at 44-6, and 47 of his 53 legs have hit. Most slips land between -131 and -199, where he is 16-2. He pairs PRA overs (props 22-3, all overs, mostly forwards) with spreads (14-3), totals are 7-0, and he is 10-0 backing underdogs. Boosted parlays are 6-1. Memphis and Cameron Boozer are regulars, stakes average $32, and the only misses that sting are two long shots. A safety-first alt-line parlay builder.",
-   "updated": "2026-12-04T13:45:53Z"
+   "text": "Mio is the sharpest bettor here: 23-5 and +$505, almost all on two-leg parlays (22-5) built from alt lines bought to safer numbers. That is 50 of 53 alt legs bought safe, at 46-6, and 49 of his 55 legs have hit. Most slips land between -131 and -199, where he is 17-2. He pairs PRA overs (props 23-3, all overs, mostly forwards) with spreads (15-3), totals are 7-0, and he is 11-0 backing underdogs. Boosted parlays are 6-1. Memphis is his team, stakes average $32, and the only real misses are two long shots. A safety-first alt-line parlay builder.",
+   "settled": 28,
+   "updated": "2026-12-05T13:49:06Z"
   },
   "Sulliver": {
-   "settled": 10,
    "text": "Sulliver is a star-overs bettor still finding his footing: 2-8 and down about $96. Every prop leg has been an over, mostly points on names like SGA, Giannis and Wemby, and those legs are 2-6. Singles are 2-5, his three parlays are 0-3, plus-money bets are 0-4 and alt legs are 0-3. Boosts are 1-3 at an average price of +249. He has copied Claude's pick of the day five times, half his slips, and bets early at $16 stakes. The read: a star-overs bettor leaning on Claude, who needs shorter prices more than bigger names.",
-   "updated": "2026-12-04T13:45:53Z"
+   "settled": 10,
+   "updated": "2026-12-05T13:49:06Z"
   }
  },
  "results": {
@@ -24905,11 +25176,11 @@
  },
  "winOdds": {
   "odds": {
-   "Beekie": 58,
-   "Kev": 17,
-   "Mio": 13,
+   "Kev": 16,
+   "Beekie": 61,
+   "Mio": 11,
    "Sulliver": 12
   },
-  "updated": "2026-12-04T13:45:53Z"
+  "updated": "2026-12-05T13:49:06Z"
  }
 }
