@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-05T17:04:06Z",
- "count": 74,
+ "backedUpAt": "2026-12-06T16:59:26Z",
+ "count": 75,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -59,6 +59,64 @@
    "stage": "regular",
    "stake": 30,
    "status": "win"
+  },
+  "12pIfLipB32m3eLSCj3o": {
+   "_updated": "2026-12-06T07:16:53.974947Z",
+   "boost": null,
+   "createdAt": "2026-12-06T02:56:20.779Z",
+   "eventID": "dr4s5dR6Ke7iV0qTu0rW",
+   "game": "MEM at POR",
+   "gameDate": "2026-12-05",
+   "gameStart": "2026-12-06T03:00:00.000Z",
+   "legResults": [
+    "win",
+    "loss"
+   ],
+   "legs": [
+    {
+     "alt": true,
+     "betType": "sp",
+     "book": "fanduel",
+     "entity": "away",
+     "line": 13.5,
+     "name": "Spread",
+     "oddID": "points-away-game-sp-away",
+     "odds": -400,
+     "opposing": "points-home-game-sp-home",
+     "period": "game",
+     "player": null,
+     "short": "MEM +13.5 (alt)",
+     "side": "away",
+     "stat": "points",
+     "team": "MEM"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "CEDRIC_COWARD_1_NBA",
+     "line": 22.5,
+     "name": "Cedric Coward Pts + Reb + Ast",
+     "oddID": "points+rebounds+assists-CEDRIC_COWARD_1_NBA-game-ou-over",
+     "odds": -350,
+     "opposing": "points+rebounds+assists-CEDRIC_COWARD_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "CEDRIC_COWARD_1_NBA",
+     "short": "Cedric Coward Pts + Reb + Ast Over 22.5 (alt)",
+     "side": "over",
+     "stat": "points+rebounds+assists",
+     "team": "MEM"
+    }
+   ],
+   "net": -33,
+   "payout": 0,
+   "placedAt": "2026-12-06T02:56:19.633Z",
+   "player": "Mio",
+   "series": null,
+   "settledAt": "2026-12-06T07:16:53Z",
+   "stage": "cup",
+   "stake": 33,
+   "status": "loss"
   },
   "14AmrUTgK8oHoqG9vTli": {
    "_updated": "2026-11-18T08:28:29.951206Z",
