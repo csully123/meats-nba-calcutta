@@ -98242,11 +98242,11 @@
      "team": "MIL"
     },
     {
-     "altBook": "caesars",
+     "altBook": "bovada",
      "alts": [
       [
-       4.5,
-       122
+       5.5,
+       -165
       ]
      ],
      "available": true,
@@ -109051,8 +109051,8 @@
      "altBook": "caesars",
      "alts": [
       [
-       22.5,
-       -104
+       23.5,
+       -129
       ]
      ],
      "available": true,
@@ -109083,6 +109083,10 @@
       [
        22.5,
        100
+      ],
+      [
+       23.5,
+       -129
       ],
       [
        23.5,
@@ -111216,11 +111220,15 @@
      "team": "MIL"
     },
     {
-     "altBook": "betmgm",
+     "altBook": "bovada",
      "alts": [
       [
+       5.5,
+       210
+      ],
+      [
        6.5,
-       115
+       120
       ]
      ],
      "available": true,
@@ -113937,11 +113945,11 @@
      "team": "UTA"
     },
     {
-     "altBook": "betmgm",
+     "altBook": "bovada",
      "alts": [
       [
        1.5,
-       145
+       175
       ]
      ],
      "available": true,
@@ -113960,6 +113968,10 @@
       [
        1.5,
        145
+      ],
+      [
+       1.5,
+       175
       ],
       [
        1.5,
@@ -115328,7 +115340,7 @@
     {
      "available": true,
      "betType": "yn",
-     "book": "caesars",
+     "book": "betmgm",
      "entity": "KEYONTE_GEORGE_1_NBA",
      "kind": "prop",
      "line": null,
@@ -118931,7 +118943,7 @@
      "line": 8.5,
      "name": "Jaxson Hayes Reb + Ast",
      "oddID": "rebounds+assists-JAXSON_HAYES_1_NBA-game-ou-over",
-     "odds": 108,
+     "odds": 109,
      "opposing": "rebounds+assists-JAXSON_HAYES_1_NBA-game-ou-under",
      "period": "game",
      "player": "JAXSON_HAYES_1_NBA",
@@ -119003,11 +119015,15 @@
      "line": 8.5,
      "name": "Jaxson Hayes Reb + Ast",
      "oddID": "rebounds+assists-JAXSON_HAYES_1_NBA-game-ou-under",
-     "odds": -143,
+     "odds": -145,
      "opposing": "rebounds+assists-JAXSON_HAYES_1_NBA-game-ou-over",
      "period": "game",
      "player": "JAXSON_HAYES_1_NBA",
      "seen": [
+      [
+       8.5,
+       -145
+      ],
       [
        8.5,
        -143
@@ -121896,15 +121912,11 @@
      "team": "MIL"
     },
     {
-     "altBook": "bovada",
+     "altBook": "espnbet",
      "alts": [
       [
-       11.5,
-       140
-      ],
-      [
        12.5,
-       105
+       -105
       ]
      ],
      "available": true,
@@ -121923,6 +121935,10 @@
       [
        11.5,
        140
+      ],
+      [
+       12.5,
+       -105
       ],
       [
        12.5,
@@ -123101,7 +123117,7 @@
       ],
       [
        59.5,
-       170
+       175
       ],
       [
        60.5,
@@ -123203,6 +123219,10 @@
       ],
       [
        59.5,
+       175
+      ],
+      [
+       59.5,
        210
       ],
       [
@@ -123228,7 +123248,7 @@
       ],
       [
        52.5,
-       165
+       160
       ],
       [
        53.5,
@@ -123244,7 +123264,7 @@
       ],
       [
        57.5,
-       -160
+       -165
       ],
       [
        58.5,
@@ -123298,6 +123318,10 @@
       ],
       [
        52.5,
+       160
+      ],
+      [
+       52.5,
        165
       ],
       [
@@ -123335,6 +123359,10 @@
       [
        57.5,
        -200
+      ],
+      [
+       57.5,
+       -165
       ],
       [
        57.5,
@@ -123841,7 +123869,7 @@
      "alts": [
       [
        52.5,
-       -295
+       -285
       ],
       [
        53.5,
@@ -123900,6 +123928,10 @@
       [
        52.5,
        -295
+      ],
+      [
+       52.5,
+       -285
       ],
       [
        52.5,
@@ -124008,7 +124040,7 @@
       ],
       [
        56.5,
-       100
+       -102
       ],
       [
        58.5,
@@ -124016,7 +124048,7 @@
       ],
       [
        59.5,
-       -175
+       -185
       ],
       [
        60.5,
@@ -124090,6 +124122,10 @@
       ],
       [
        56.5,
+       -102
+      ],
+      [
+       56.5,
        100
       ],
       [
@@ -124107,6 +124143,10 @@
       [
        59.5,
        -210
+      ],
+      [
+       59.5,
+       -185
       ],
       [
        59.5,
@@ -126091,11 +126131,15 @@
      "team": "MIL"
     },
     {
-     "altBook": "betmgm",
+     "altBook": "bovada",
      "alts": [
       [
-       6.5,
-       115
+       5.5,
+       190
+      ],
+      [
+       7.5,
+       -150
       ]
      ],
      "available": true,
@@ -126113,6 +126157,10 @@
      "seen": [
       [
        5.5,
+       190
+      ],
+      [
+       5.5,
        210
       ],
       [
@@ -126126,6 +126174,10 @@
       [
        6.5,
        120
+      ],
+      [
+       7.5,
+       -150
       ],
       [
        7.5,
@@ -126405,6 +126457,30 @@
      "seenSince": "2026-12-06T13:41:00Z",
      "side": "under",
      "stat": "assists",
+     "team": "MIL"
+    },
+    {
+     "available": true,
+     "betType": "yn",
+     "book": "betmgm",
+     "entity": "OUSMANE_DIENG_1_NBA",
+     "kind": "prop",
+     "line": null,
+     "name": "Ousmane Dieng Double-double",
+     "oddID": "doubleDouble-OUSMANE_DIENG_1_NBA-game-yn-yes",
+     "odds": 1800,
+     "opposing": "doubleDouble-OUSMANE_DIENG_1_NBA-game-yn-no",
+     "period": "game",
+     "player": "OUSMANE_DIENG_1_NBA",
+     "seen": [
+      [
+       null,
+       1800
+      ]
+     ],
+     "seenSince": "2026-12-06T20:56:35Z",
+     "side": "yes",
+     "stat": "doubleDouble",
      "team": "MIL"
     },
     {
@@ -128748,7 +128824,7 @@
      "team": "UTA"
     }
    ],
-   "pulledAt": "2026-12-06T20:25:15Z",
+   "pulledAt": "2026-12-06T20:56:35Z",
    "start": "2026-12-06T22:00:00.000Z",
    "started": false
   },
