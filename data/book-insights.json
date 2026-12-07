@@ -3229,6 +3229,109 @@
     "updated": "2026-12-06T13:51:21Z",
     "why": "The best number on the board is a role the market has not caught up to. Myles Turner is out, and Kel'el Ware has played 29 to 30 minutes in each of his last three games with 13, 11 and 13 rebounds, 12.3 a night against a 7.7 season average. Utah is without both Markkanen and Jaren Jackson Jr., leaving Nurkic and Hayes, and Milwaukee arrives with the rest edge and a three-game win streak. Over 10.5 at -102 is a gift."
    }
+  },
+  "2026-12-07": {
+   "parlay": {
+    "eventID": "4Ek2VGogcmGQKH2v12f4",
+    "legs": [
+     {
+      "label": "Over 226.5 (alt)",
+      "line": 226.5,
+      "oddID": "points-all-game-ou-over",
+      "odds": -156
+     },
+     {
+      "label": "Matas Buzelis over 19.5 points",
+      "line": 19.5,
+      "oddID": "points-MATAS_BUZELIS_1_NBA-game-ou-over",
+      "odds": -110
+     }
+    ],
+    "price": 213,
+    "why": "This is the fastest, loosest matchup on the board: Chicago's games average 237.4 points, first in the league, and Brooklyn's defense ranks 30th. With Norman Powell doubtful, Matas Buzelis is the Bulls' first option and has scored 21.3 a game over his last three, plus 25 in a 137-107 rout of the Nets last month. Buying the total to 226.5 makes the over the safer half of the script."
+   },
+   "personal": {
+    "Beekie": {
+     "eventID": "P1qn8DOn7KY78OrzSOfm",
+     "legs": [
+      {
+       "label": "Under 215.5 (alt)",
+       "line": 215.5,
+       "oddID": "points-all-game-ou-under",
+       "odds": -210
+      },
+      {
+       "label": "Immanuel Quickley under 19.5 points (alt)",
+       "line": 19.5,
+       "oddID": "points-IMMANUEL_QUICKLEY_1_NBA-game-ou-under",
+       "odds": -200
+      },
+      {
+       "label": "Brandon Miller under 20.5 points",
+       "line": 20.5,
+       "oddID": "points-BRANDON_MILLER_1_NBA-game-ou-under",
+       "odds": -132
+      }
+     ],
+     "price": 289,
+     "why": "Your unders on player points have carried you, while full-game totals have cost you, so this one gives the total six points of cushion. Charlotte plays at the league's slowest pace with the worst offense, Brandon Miller is shooting 33.9% over the last month, and Quickley returns from managed plantar fasciitis. Three legs, priced near the underdog band where your wins have come."
+    },
+    "Kev": {
+     "eventID": "0vinjbydFNDBk1KCjEPR",
+     "legs": [
+      {
+       "label": "Warriors -2.5 (alt)",
+       "line": -2.5,
+       "oddID": "points-away-game-sp-away",
+       "odds": -116
+      }
+     ],
+     "price": -116,
+     "why": "You are at your best laying points with a road favorite and buying a safer number, and this is that bet. Curry returns to an offense that was 2nd in rating with him and 30th without, against a Pelicans defense ranked 26th. Taking -2.5 instead of -3.5 costs a little price but protects you against the minutes cap, the same way your alt spreads have gone 5-2."
+    },
+    "Mio": {
+     "eventID": "P1qn8DOn7KY78OrzSOfm",
+     "legs": [
+      {
+       "label": "Scottie Barnes over 34.5 pts+reb+ast (alt)",
+       "line": 34.5,
+       "oddID": "points+rebounds+assists-SCOTTIE_BARNES_1_NBA-game-ou-over",
+       "odds": -170
+      },
+      {
+       "label": "Raptors -1.5 (alt)",
+       "line": -1.5,
+       "oddID": "points-home-game-sp-home",
+       "odds": -205
+      }
+     ],
+     "price": 136,
+     "why": "Your formula is a star PRA over bought down plus a side bought to safety, and Barnes is the cleanest one tonight: 39.6 points, rebounds and assists a game on a 38% usage rate, back from an elbow bruise against a defense 29th in opponent eFG. Toronto -1.5 only asks the Raptors to beat a team that is 0-8 on the road."
+    },
+    "Sulliver": {
+     "eventID": "0vinjbydFNDBk1KCjEPR",
+     "legs": [
+      {
+       "label": "Stephen Curry over 21.5 points",
+       "line": 21.5,
+       "oddID": "points-STEPHEN_CURRY_1_NBA-game-ou-over",
+       "odds": -118
+      }
+     ],
+     "price": -118,
+     "why": "You like a star's points over, and your parlays have gone 0-3, so here is that idea as a clean single. Curry scored 28.9 a game before the injury and 23 in about 21 minutes over his last three, and he gets roughly 30 tonight against a Pelicans defense ranked 26th. Keeping it to one leg is the fix your record is asking for."
+    }
+   },
+   "single": {
+    "eventID": "P1qn8DOn7KY78OrzSOfm",
+    "label": "Raptors -6.5",
+    "line": -6.5,
+    "oddID": "points-home-game-sp-home",
+    "odds": -110,
+    "team": "TOR",
+    "why": "Charlotte is 0-8 on the road and ranks 30th in offensive rating, pace and turnover rate, with a net rating of -9.4 that is more than eight points worse than Toronto's. The Raptors get Scottie Barnes, Immanuel Quickley and Collin Murray-Boyles back at home on even rest, and Barnes has scored 38 a night over his last three. A road team this broken offensively, possibly without Coby White, should lose by more than 6.5."
+   },
+   "updated": "2026-12-07T13:47:36Z"
   }
  },
  "games": {
@@ -3494,6 +3597,98 @@
     "why": "Portland hit 19 threes and 24 of 26 free throws last night, a shooting line that rarely repeats. Both teams are on the second night, OKC plays at the 25th-ranked pace with the league's lowest turnover rate, and the public pushed this total up from 225.5."
    },
    "updated": "2026-11-11T13:48:18Z"
+  },
+  "0vinjbydFNDBk1KCjEPR": {
+   "angles": [
+    "Curry back, about 30-minute cap",
+    "GSW 8-3 with Curry, 3-7 without",
+    "NOP 26th in defensive rating",
+    "NOP 1st in pace",
+    "GSW 2-7 on the road"
+   ],
+   "away": "GSW",
+   "blurb": "Golden State is 11-10 and lost 114-110 to Utah last time out; New Orleans (7-16) lost 129-123 to the Lakers. The big news is Stephen Curry, expected back from an oblique tear on about a 30-minute cap, per CBS Sports and Steve Kerr. The Warriors were 8-3 with a 119 offensive rating with him and 3-7 with a 30th-ranked 102.9 without him. New Orleans plays at the league's fastest pace but ranks 26th in defensive rating. Golden State is a 3.5-point road favorite with a 231.5 total; Curry's return tilts it to the Warriors.",
+   "date": "2026-12-07",
+   "home": "NOP",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Right oblique tear, expected to return on a minutes cap after nine games out; the Warriors' offense collapsed without him.",
+     "player": "Stephen Curry",
+     "stats": "28.9 pts this season",
+     "status": "Questionable",
+     "team": "GSW"
+    },
+    {
+     "impact": "High",
+     "note": "Torn right ACL, out until January or later; Golden State loses its second creator and a top defender.",
+     "player": "Jimmy Butler III",
+     "status": "Out",
+     "team": "GSW"
+    },
+    {
+     "impact": "Medium",
+     "note": "Away from the team; Golden State is without a starting big.",
+     "player": "Kristaps Porzingis",
+     "status": "Out",
+     "team": "GSW"
+    },
+    {
+     "impact": "Medium",
+     "note": "Left patellar tendon; a rotation wing is out until around January.",
+     "player": "Moses Moody",
+     "status": "Out",
+     "team": "GSW"
+    },
+    {
+     "impact": "Low",
+     "note": "Left knee swelling; a perimeter defender off the bench is out.",
+     "player": "Gary Payton II",
+     "status": "Out",
+     "team": "GSW"
+    },
+    {
+     "impact": "Medium",
+     "note": "Foot; New Orleans could lose a scoring wing.",
+     "player": "Bennedict Mathurin",
+     "status": "Questionable",
+     "team": "NOP"
+    },
+    {
+     "impact": "Low",
+     "note": "Achilles; a reserve big expected to play.",
+     "player": "Karlo Matkovic",
+     "status": "Probable",
+     "team": "NOP"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Warriors -3.5",
+      "line": -3.5,
+      "oddID": "points-away-game-sp-away",
+      "odds": -105
+     },
+     {
+      "label": "Stephen Curry over 19.5 points (alt)",
+      "line": 19.5,
+      "oddID": "points-STEPHEN_CURRY_1_NBA-game-ou-over",
+      "odds": -172
+     }
+    ],
+    "price": 209,
+    "why": "Curry comes back and the Warriors look like their 8-3 selves. He scored 23 a game in just 20.7 minutes over his last three, so 30 minutes against a 26th-ranked defense clears 19.5 comfortably, and his scoring is what covers the spread."
+   },
+   "single": {
+    "label": "Warriors -3.5",
+    "line": -3.5,
+    "oddID": "points-away-game-sp-away",
+    "odds": -105,
+    "team": "GSW",
+    "why": "The Warriors' offense went from 2nd to 30th in rating without Curry, and he is back against a Pelicans defense ranked 26th. Golden State's season numbers are dragged down by the nine-game stretch without him, so the 3.5 is shorter than the with-Curry version of this team deserves, minutes cap and all."
+   },
+   "updated": "2026-12-07T13:47:36Z"
   },
   "0yQbsuQDcjAH3WzrI7zn": {
    "angles": [
@@ -4129,6 +4324,83 @@
     "why": "Charlotte's -14.6 net rating is the league's worst, and laying points on the road with a team that scored 91 Monday is a stretch. The market is paying for Knueppel's return, but a debut on a likely pitch count does not fix a 30th-ranked offense."
    },
    "updated": "2026-11-04T13:52:29Z"
+  },
+  "4Ek2VGogcmGQKH2v12f4": {
+   "angles": [
+    "CHI games average 237.4, 1st",
+    "BKN 30th in defensive rating",
+    "CHI 2nd in pace",
+    "Powell out, Buzelis usage up",
+    "First meeting CHI 137-107"
+   ],
+   "away": "BKN",
+   "blurb": "Brooklyn is 6-15 but won its last game 119-111 at Oklahoma City; Chicago (8-13) lost 116-104 to Cleveland after wins over Indiana and New York. Chicago plays at the 2nd-fastest pace and its games average 237.4 points, tops in the league, while Brooklyn's defensive rating is 30th and Chicago's is 27th. The Bulls won the first meeting 137-107, per Fox Sports. Brooklyn comes in with four days off to Chicago's three. Chicago is a 3.5-point favorite with a 230.5 total, and the pace and the two bad defenses lean over.",
+   "date": "2026-12-07",
+   "home": "CHI",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Hamstring; Chicago loses a starting-level scorer, and Buzelis and Hield take more shots.",
+     "player": "Norman Powell",
+     "status": "Doubtful",
+     "team": "CHI"
+    },
+    {
+     "impact": "Medium",
+     "note": "Fractured right hand, out four to six weeks; a rotation forward's minutes go to Jalen Smith and others.",
+     "player": "Caleb Wilson",
+     "status": "Out",
+     "team": "CHI"
+    },
+    {
+     "impact": "Medium",
+     "note": "Back; Brooklyn's starting guard should play, and he scored 22 in the first meeting.",
+     "player": "Egor Demin",
+     "status": "Probable",
+     "team": "BKN"
+    },
+    {
+     "impact": "Medium",
+     "note": "Right hamstring strain; Brooklyn is thinner at point guard for weeks.",
+     "player": "Nolan Traore",
+     "status": "Out",
+     "team": "BKN"
+    },
+    {
+     "impact": "Low",
+     "note": "Knee; a backup big out of the rotation.",
+     "player": "Moritz Wagner",
+     "status": "Out",
+     "team": "BKN"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Over 226.5 (alt)",
+      "line": 226.5,
+      "oddID": "points-all-game-ou-over",
+      "odds": -156
+     },
+     {
+      "label": "Matas Buzelis over 19.5 points",
+      "line": 19.5,
+      "oddID": "points-MATAS_BUZELIS_1_NBA-game-ou-over",
+      "odds": -110
+     }
+    ],
+    "price": 213,
+    "why": "A track meet where Chicago's offense runs through Buzelis with Powell out. Buzelis is averaging 21.3 points over his last three and scored 25 in the first meeting, and Brooklyn's defense is last in the league. Buying the total to 226.5 leaves room for a slower start."
+   },
+   "single": {
+    "label": "Over 230.5",
+    "line": 230.5,
+    "oddID": "points-all-game-ou-over",
+    "odds": -105,
+    "team": "",
+    "why": "Chicago's games average 237.4 points, most in the league, and Brooklyn owns the 30th-ranked defense. Both offenses shoot threes at a top-7 rate, and the first meeting landed on 244. With Powell out, Chicago's defense loses nothing, while the Nets' 3-7 last-10 came with 121.3 points allowed a night."
+   },
+   "updated": "2026-12-07T13:47:36Z"
   },
   "4OoTCs0FNXkLlYUHwvJM": {
    "angles": [
@@ -10865,6 +11137,84 @@
    },
    "updated": "2026-12-02T13:54:33Z"
   },
+  "P1qn8DOn7KY78OrzSOfm": {
+   "angles": [
+    "CHA 0-8 on the road",
+    "CHA 30th in offensive rating",
+    "Barnes, Quickley, Murray-Boyles cleared",
+    "Barnes 38 ppg over last three",
+    "Slowest pace in the league, low total"
+   ],
+   "away": "CHA",
+   "blurb": "Charlotte is 5-15, 0-8 on the road, and lost its last game 105-99 at Boston; Toronto (8-13) dropped two straight on its Texas trip, the last 120-109 at San Antonio. The numbers are lopsided: Charlotte is 30th in offensive rating, 30th in pace and 30th in turnover rate, and its net rating of -9.4 ranks 28th. Toronto gets Scottie Barnes, Immanuel Quickley and Collin Murray-Boyles back, all cleared per Yahoo Sports. Both teams come off four days of rest. The spread is Toronto by 6.5 with a 209.5 total; the factors lean Toronto.",
+   "date": "2026-12-07",
+   "home": "TOR",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Knee; Toronto keeps playing without its second star, which leaves more usage for Barnes.",
+     "player": "Kawhi Leonard",
+     "status": "Out",
+     "team": "TOR"
+    },
+    {
+     "impact": "Medium",
+     "note": "Strained right hamstring after missing seven games; if he sits, Toronto loses a starting wing scorer.",
+     "player": "RJ Barrett",
+     "status": "Questionable",
+     "team": "TOR"
+    },
+    {
+     "impact": "Low",
+     "note": "Sprained ankle; a backup big's minutes go elsewhere.",
+     "player": "Trayce Jackson-Davis",
+     "status": "Out",
+     "team": "TOR"
+    },
+    {
+     "impact": "High",
+     "note": "Left hamstring strain; Charlotte loses a starting wing and one of its better shooters.",
+     "player": "Kon Knueppel",
+     "status": "Out",
+     "team": "CHA"
+    },
+    {
+     "impact": "High",
+     "note": "Back; Charlotte's hottest scorer, and without him its 30th-ranked offense has even less.",
+     "player": "Coby White",
+     "stats": "17.4 pts this season, 31.3 over his last three",
+     "status": "Questionable",
+     "team": "CHA"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Raptors -6.5",
+      "line": -6.5,
+      "oddID": "points-home-game-sp-home",
+      "odds": -110
+     },
+     {
+      "label": "Scottie Barnes over 24.5 points",
+      "line": 24.5,
+      "oddID": "points-SCOTTIE_BARNES_1_NBA-game-ou-over",
+      "odds": -122
+     }
+    ],
+    "price": 247,
+    "why": "Toronto controls this game through Barnes, who averages 27.8 points on a 38% usage rate and scored 38 a night over his last three. Charlotte allows a 40.1% three-point rate and a .567 effective field goal percentage, 29th, so the Raptors' best player feeds while they pull away."
+   },
+   "single": {
+    "label": "Raptors -6.5",
+    "line": -6.5,
+    "oddID": "points-home-game-sp-home",
+    "odds": -110,
+    "team": "TOR",
+    "why": "Charlotte is 0-8 on the road with the league's worst offense and worst turnover rate, and its net rating (-9.4) is more than eight points below Toronto's. Barnes and Quickley return to a home team that has been competitive while short-handed. Coby White's back is the swing; the 6.5 does not fully price a Hornets offense this bad away from home."
+   },
+   "updated": "2026-12-07T13:47:36Z"
+  },
   "P32jcA7bITijPFs2qW0c": {
    "away": "ORL",
    "blurb": "Orlando is 1-2 but won 111-102 in New York on Sunday, and Franz Wagner (21.0, 8.3, 6.3) is running everything with Paolo Banchero and Jalen Suggs both out. Toronto is 2-1 after a 117-94 loss in Minnesota, playing without Kawhi Leonard. Toronto -5.5 at home is a vote for the healthier roster, and 223.5 expects a grind.",
@@ -14572,6 +14922,86 @@
     "why": "Memphis is 5-0 straight up and against the spread on the road and ninth in net rating, while New Orleans is 24th and has allowed a 144.5 defensive rating over its last three. The Pelicans are also on their fourth game in six nights with Murphy and Mathurin banged up."
    },
    "updated": "2026-11-13T14:46:15Z"
+  },
+  "Zkt8YobiPrhmjnlTJj5c": {
+   "angles": [
+    "Giannis questionable, sore left toe",
+    "Haliburton's first home game since opener",
+    "Both bottom-5 in opponent 3P%",
+    "MIA 3rd in pace, games avg 236",
+    "Last meeting MIA 145-125"
+   ],
+   "away": "MIA",
+   "blurb": "Miami is 14-7 and has won four straight, the last a 125-121 escape against Washington, while Indiana (8-14) won at Cleveland and Atlanta to get rolling with Tyrese Haliburton back from a 16-game hamstring absence. Both teams run: Miami is 3rd in pace and its games average 236.3 points, and both defenses sit 26th or worse in opponent three-point percentage. Miami won the first meeting 145-125, with Klay Thompson hitting seven threes, per the Pacers' preview. Indiana is a 1.5-point favorite with a 236.5 total, which mostly prices Giannis Antetokounmpo's sore toe; the factors lean to points.",
+   "date": "2026-12-07",
+   "home": "IND",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Sore left toe; without him Miami loses its leading scorer and rebounder, and Bobby Portis, Nikola Jovic and Andrew Wiggins absorb the minutes.",
+     "player": "Giannis Antetokounmpo",
+     "stats": "28.5 pts, 12.9 reb, 5.1 ast this season",
+     "status": "Questionable",
+     "team": "MIA"
+    },
+    {
+     "impact": "Medium",
+     "note": "Right ankle sprain; Miami loses a starting wing and some perimeter defense.",
+     "player": "Pelle Larsson",
+     "stats": "Starting guard",
+     "status": "Questionable",
+     "team": "MIA"
+    },
+    {
+     "impact": "Medium",
+     "note": "Jones fracture in the left foot, expected to miss 10 to 12 weeks; Indiana loses its bench scoring punch.",
+     "player": "Quenton Jackson",
+     "stats": "24 pts off the bench in the first meeting",
+     "status": "Out",
+     "team": "IND"
+    },
+    {
+     "impact": "Low",
+     "note": "Left meniscus surgery; a rotation wing out for months.",
+     "player": "Ben Sheppard",
+     "status": "Out",
+     "team": "IND"
+    },
+    {
+     "impact": "Low",
+     "note": "Reconditioning in the G League after an ACL tear; no change to the rotation.",
+     "player": "Johnny Furphy",
+     "status": "Out",
+     "team": "IND"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Over 233.5 (alt)",
+      "line": 233.5,
+      "oddID": "points-all-game-ou-over",
+      "odds": -136
+     },
+     {
+      "label": "Klay Thompson over 3.5 threes",
+      "line": 3.5,
+      "oddID": "threePointersMade-KLAY_THOMPSON_1_NBA-game-ou-over",
+      "odds": -158
+     }
+    ],
+    "price": 183,
+    "why": "Both defenses are bottom five against the three and both teams play fast, so this is a shootout script. Thompson averages 3.8 threes and made seven in the first meeting, and Indiana allows 36.8% from deep. Buying the total down to 233.5 keeps the over alive even if Giannis is a late scratch."
+   },
+   "single": {
+    "label": "Davion Mitchell over 8.5 assists",
+    "line": 8.5,
+    "oddID": "assists-DAVION_MITCHELL_1_NBA-game-ou-over",
+    "odds": -125,
+    "team": "MIA",
+    "why": "Mitchell averages 8.8 assists (2nd in the NBA) and 10.0 over his last three, in a game featuring two top-6 pace teams. If Giannis sits, more of the offense runs through Mitchell's hands; if he plays, the shooters around him get open looks against a Pacers defense 26th in opponent three-point percentage."
+   },
+   "updated": "2026-12-07T13:47:36Z"
   },
   "ZwreqgOw8hyXBglasOGp": {
    "angles": [
@@ -22118,23 +22548,23 @@
  "players": {
   "Beekie": {
    "settled": 18,
-   "text": "Beekie is the under-parlay specialist: all 18 settled bets are parlays of three legs, and 26 of 36 prop legs are points unders, guards and forwards evenly. The props work (19-17) and the bought-down alt legs are 21-9, but total legs are 6-12, mostly unders. Bets priced +131 to +300 are 5-5 while long shots are 0-8, so the record is 5-13, yet small stakes around $11 on big prices have him up $399. All seven boosts went on parlays at an average +355 (3-4). He bets early, about seven hours out, and never copies Claude. A long-price unders hunter who should cut the totals.",
-   "updated": "2026-12-06T13:51:21Z"
+   "text": "Beekie is the contrarian parlay builder: all 18 settled bets are 3-leg parlays at about $11, built from point-prop unders (26 of 36 prop legs) and full-game unders (13 of 18 totals). The props hold up at 19-17 and his alt legs, all bought to a safer number, are 21-9, but total legs are 6-12. He is 5-13 yet up $398.99, because the wins come at real prices: +131 to +300 parlays are 5-5 while long shots are 0-8. All seven boosts went on parlays (3-4), and he never copies Claude. Read: an under-hunting longshot builder who should live around +200.",
+   "updated": "2026-12-07T13:47:36Z"
   },
   "Kev": {
    "settled": 18,
-   "text": "Kev is the road-spread grinder: 15 of 18 settled bets are singles (10-5), spreads are his main leg at 7-5, and 13 of 16 sides were away teams. He lives near even money (7-6) and is 4-0 laying heavy prices, but his three parlays went 1-2. All seven alt legs bought a safer number and hit 5-2. Props are forward overs (Wemby, Flagg) at 5-2. All six boosts went on sides and split 3-3. Stakes average $38, about four and a half hours before tip, and he has copied Claude twice. At 11-7 but down $2.59, the wins come too cheap. A grinder who buys safety.",
-   "updated": "2026-12-06T13:51:21Z"
+   "text": "Kev is a road-favorite grinder: 15 of 18 settled bets are singles (10-5), 13 of his 16 sides were on away teams, and 12 backed favorites. Every one of his 7 alt legs bought a safer number and they went 5-2, heavy favorites are 4-0, and his prop overs, mostly on forwards like Wembanyama and Flagg, are 5-2. The leak is price: 11-7 is only -$2.59 because near-even bets run 7-6, parlays are 1-2, and his six boosted spreads went 3-3. Stakes average $38, the biggest in the group. Read: a grinder who buys safety and needs a sharper number.",
+   "updated": "2026-12-07T13:47:36Z"
   },
   "Mio": {
-   "settled": 28,
-   "text": "Mio is the sharpest bettor in the pool: 23-5 and up $505, almost entirely two-leg parlays (22-5) priced in the favorite band, where he is 17-2. Nearly every leg, 50 of 53 alts, buys a safer number, and those legs hit 46-6. He loves points-rebounds-assists overs (18 of 27 props, 23-3 overall, forwards mostly, Cameron Boozer the favorite) paired with spreads (15-3), and his underdog sides are 11-0. Boosts go on parlays and are 6-1. Stakes swing from $10 to $100, about five hours before tip. A safety-buying combo builder, and it is working.",
-   "updated": "2026-12-06T13:51:21Z"
+   "settled": 29,
+   "text": "Mio is the ladder builder, and it is working: 28 of 29 settled bets are parlays averaging 2.1 legs, 23-6 for +$472.10, with legs hitting 50-7. Ninety-three percent of his legs use alternate lines, nearly all bought to a safer number (47-7), which lands most slips in the -131 to -199 range, 17-3. Props are all overs, mostly points-rebounds-assists combos on forwards (23-4), totals are 7-0, and his underdog sides are 12-0. Memphis is his team (7 bets), boosts are 6-1, and only the two long shots lost. Read: a safety-buying combo grinder with the best process in the book.",
+   "updated": "2026-12-07T13:47:36Z"
   },
   "Sulliver": {
    "settled": 10,
-   "text": "Sulliver is the star chaser, and it has been rough: 2-8 and down $96. Props are his main leg, all overs on names like SGA, Giannis and Wembanyama, and they are 2-6. Singles went 2-5, three parlays went 0-3, and the long shots and underdog prices are 0-4. He has copied Claude's pick five times, more than anyone. His three alt legs went 0-3, and boosts are 1-3 at an average +249. Stakes are modest, about $16, placed roughly eight hours out. The near-even singles (2-3) are the only thing close to working. A star-props fan who needs shorter prices.",
-   "updated": "2026-12-06T13:51:21Z"
+   "text": "Sulliver is a star-chaser still finding his lane: 10 settled bets, 2-8, -$95.70. Seven were singles (2-5) and three were parlays (0-3), and his 8 prop legs, all overs and mostly points on stars like Shai Gilgeous-Alexander, went 2-6. He leans on Claude more than anyone, copying the pick of the day five times. Alt lines are 0-3, boosts 1-3, and favorites only 1-3, so nothing has clicked yet; stakes are modest at $16.50. Read: no settled pattern yet, a star-overs bettor who should stay in singles.",
+   "updated": "2026-12-07T13:47:36Z"
   }
  },
  "results": {
@@ -25967,11 +26397,11 @@
  },
  "winOdds": {
   "odds": {
-   "Beekie": 62,
+   "Beekie": 63,
    "Kev": 13,
-   "Mio": 13,
+   "Mio": 12,
    "Sulliver": 12
   },
-  "updated": "2026-12-06T13:51:21Z"
+  "updated": "2026-12-07T13:47:36Z"
  }
 }
