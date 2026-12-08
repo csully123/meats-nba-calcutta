@@ -3332,6 +3332,109 @@
     "why": "Charlotte is 0-8 on the road and ranks 30th in offensive rating, pace and turnover rate, with a net rating of -9.4 that is more than eight points worse than Toronto's. The Raptors get Scottie Barnes, Immanuel Quickley and Collin Murray-Boyles back at home on even rest, and Barnes has scored 38 a night over his last three. A road team this broken offensively, possibly without Coby White, should lose by more than 6.5."
    },
    "updated": "2026-12-07T13:47:36Z"
+  },
+  "2026-12-08": {
+   "single": {
+    "eventID": "kNLhyZWLABV8VPNhws3M",
+    "oddID": "points-all-game-ou-under",
+    "line": 214.5,
+    "odds": -105,
+    "label": "Under 214.5",
+    "team": "",
+    "why": "The best number on the board is the under in a Cup semifinal rematch of an 87-86 game. Boston is 2nd in defensive rating and allows a 50.4 percent effective field goal rate, 2nd in the league, and plays at the 28th-ranked pace. Atlanta's offense ranks 20th in rating and 26th in shooting with CJ McCollum out, and the Hawks' 4th-ranked defense keeps Boston honest too. Knockout games tighten up; 214.5 assumes they will not."
+   },
+   "parlay": {
+    "eventID": "7IuWXWOPnETnMt7unjh4",
+    "legs": [
+     {
+      "oddID": "points-away-game-sp-away",
+      "line": -7.5,
+      "odds": -115,
+      "label": "Spurs -7.5"
+     },
+     {
+      "oddID": "points-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+      "line": 30.5,
+      "odds": -114,
+      "label": "Wembanyama over 30.5 points"
+     },
+     {
+      "oddID": "assists-DEAARON_FOX_1_NBA-game-ou-over",
+      "line": 5.5,
+      "odds": -104,
+      "label": "Fox over 5.5 assists"
+     }
+    ],
+    "price": 588,
+    "why": "The script is San Antonio, 1st in net rating at +11.5 and coming off three days of rest, pulling away from a Memphis team missing Cameron Boozer with Ty Jerome and Cedric Coward questionable. Wembanyama has averaged 38 over his last three on a 42.6 percent usage rate, and Fox, with 7.7 assists a game in that span, is the one setting him up. If the Spurs cover, both of those almost always come with it."
+   },
+   "updated": "2026-12-08T13:49:39Z",
+   "personal": {
+    "Kev": {
+     "eventID": "7IuWXWOPnETnMt7unjh4",
+     "legs": [
+      {
+       "oddID": "points-away-game-sp-away",
+       "line": -5.5,
+       "odds": -156,
+       "label": "Spurs -5.5 (alt)"
+      }
+     ],
+     "price": -156,
+     "why": "You love a road favorite, you have backed the Spurs more than anyone, and your bought-down numbers are 5-2. San Antonio is 1st in net rating with a rest edge over a Memphis team missing Boozer and maybe Jerome and Coward. Taking -5.5 instead of -7.5 is your safer-number habit, as a single, which is where your record lives."
+    },
+    "Beekie": {
+     "eventID": "kNLhyZWLABV8VPNhws3M",
+     "legs": [
+      {
+       "oddID": "points-NICKEIL_ALEXANDERWALKER_1_NBA-game-ou-under",
+       "line": 20.5,
+       "odds": -114,
+       "label": "Alexander-Walker under 20.5 points"
+      },
+      {
+       "oddID": "points-PAUL_GEORGE_1_NBA-game-ou-under",
+       "line": 18.5,
+       "odds": -130,
+       "label": "George under 18.5 points"
+      }
+     ],
+     "price": 232,
+     "why": "Your point-prop unders hold up while your game totals have been leaking, so tonight is two prop unders and no total. Boston is 2nd in defense and allows the 2nd-lowest three-point percentage, and Alexander-Walker is at 15.7 over his last three. Atlanta's defense is 5th, and George is at 16.3 lately. Two legs lands right in your +131 to +300 sweet spot."
+    },
+    "Mio": {
+     "eventID": "7IuWXWOPnETnMt7unjh4",
+     "legs": [
+      {
+       "oddID": "points-home-game-sp-home",
+       "line": 10.5,
+       "odds": -160,
+       "label": "Grizzlies +10.5 (alt)"
+      },
+      {
+       "oddID": "points+rebounds+assists-CAM_SPENCER_1_NBA-game-ou-over",
+       "line": 19.5,
+       "odds": -174,
+       "label": "Spencer over 19.5 pts+reb+ast (alt)"
+      }
+     ],
+     "price": 156,
+     "why": "It is your Grizzlies at home, and your alt ladders are 47-7. Memphis is short-handed, so you get ten and a half points instead of picking them, and Cam Spencer is the guy whose role grows with Boozer out: 24 points, 7 assists and 5 rebounds against Portland. A two-leg, bought-down combo over is exactly your winning shape."
+    },
+    "Sulliver": {
+     "eventID": "7IuWXWOPnETnMt7unjh4",
+     "legs": [
+      {
+       "oddID": "points-DYLAN_HARPER_1_NBA-game-ou-over",
+       "line": 18.5,
+       "odds": -120,
+       "label": "Harper over 18.5 points"
+      }
+     ],
+     "price": -120,
+     "why": "Stay in singles on a star over, the one spot where you have cashed. Dylan Harper is at 27.7 points over his last three, scored 31 in the quarterfinal, and plays 31 minutes a night next to Wembanyama. Memphis is thin on the wing with Coward questionable, and -120 is a fair price for a player who has been running hot."
+    }
+   }
   }
  },
  "games": {
@@ -22543,28 +22646,193 @@
     "why": "Washington ranks 28th in offensive rating and fell to a 97.0 rating over its last three, scoring 75, 111 and 101. Now it plays on a back-to-back after landing around 1:20 am, its fourth game in six nights, against the league's top defense by opponent eFG."
    },
    "updated": "2026-11-12T13:51:05Z"
+  },
+  "kNLhyZWLABV8VPNhws3M": {
+   "date": "2026-12-08",
+   "away": "BOS",
+   "home": "ATL",
+   "blurb": "Cup semifinal and a rematch of Atlanta's 87-86 win in Boston on Nov. 27. Boston (15-8) has won three straight, rallying past Detroit 117-103 in the quarterfinal, while Atlanta (14-8) came back from 13 down to beat Philadelphia 107-98, per NBA.com. The Celtics are 2nd in defensive rating (107.0) and 28th in pace; the Hawks play 4th-fastest but rank 26th in effective field goal percentage. Atlanta has the rest edge and home floor, though CJ McCollum is still out. Boston -3.5 and 214.5 say a tight, grinding game, and the factors lean Boston and the under.",
+   "angles": [
+    "Rematch of ATL's 87-86 Cup win",
+    "BOS 2nd in defensive rating",
+    "ATL 26th in effective FG%",
+    "McCollum out, Dort questionable",
+    "ATL rest edge, 3 days off"
+   ],
+   "injuries": [
+    {
+     "team": "ATL",
+     "player": "CJ McCollum",
+     "status": "Out",
+     "stats": "14.2 pts, 4.0 ast this season",
+     "impact": "High",
+     "note": "Out with a left calf injury since mid-November, which takes away a second creator and pushes more on Jalen Johnson and Nickeil Alexander-Walker."
+    },
+    {
+     "team": "ATL",
+     "player": "Luguentz Dort",
+     "status": "Questionable",
+     "stats": "9.9 pts, 24.3 min this season",
+     "impact": "Medium",
+     "note": "Hurt his shoulder against Philadelphia and is a game-time call; without him Atlanta loses its best perimeter defender for Tatum."
+    },
+    {
+     "team": "ATL",
+     "player": "Asa Newell",
+     "status": "Out",
+     "impact": "Low",
+     "note": "Out after toe surgery; a reserve big whose absence thins the frontcourt depth."
+    }
+   ],
+   "single": {
+    "oddID": "points-all-game-ou-under",
+    "line": 214.5,
+    "odds": -105,
+    "label": "Under 214.5",
+    "team": "",
+    "why": "Boston is 2nd in defensive rating and 28th in pace, and Atlanta ranks 26th in effective field goal percentage with CJ McCollum still out. The November meeting finished 87-86, and a Cup semifinal should be just as tight and deliberate, so 214.5 is too many."
+   },
+   "parlay": {
+    "legs": [
+     {
+      "oddID": "points-away-game-sp-away",
+      "line": -3.5,
+      "odds": -110,
+      "label": "Celtics -3.5"
+     },
+     {
+      "oddID": "points-all-game-ou-under",
+      "line": 214.5,
+      "odds": -105,
+      "label": "Under 214.5"
+     },
+     {
+      "oddID": "rebounds-NEEMIAS_QUETA_1_NBA-game-ou-over",
+      "line": 6.5,
+      "odds": -122,
+      "label": "Queta over 6.5 rebounds"
+     }
+    ],
+    "price": 578,
+    "why": "The script is Boston's defense winning a slugfest: the Celtics allow a 50.4 percent effective field goal rate, 2nd in the league, against a Hawks offense that ranks 26th in shooting. Lots of misses means boards for Queta, who averages 7.6 rebounds, and a low-scoring Boston cover."
+   },
+   "updated": "2026-12-08T13:49:39Z"
+  },
+  "7IuWXWOPnETnMt7unjh4": {
+   "date": "2026-12-08",
+   "away": "SAS",
+   "home": "MEM",
+   "blurb": "San Antonio (19-5) is first in the West and beat Dallas 129-122 in the quarterfinal behind 40 from Victor Wembanyama and 31 from Dylan Harper, per NBA.com. Memphis (16-8) ground out a 102-88 win in Portland, but its last three games show a 102.5 offensive rating at a 93.6 pace. The Spurs are 1st in net rating (+11.5) and have three days off to Memphis's two after the flight home from the West Coast. Cameron Boozer is out and Ty Jerome and Cedric Coward are questionable. Spurs -7.5 and 219.5 lean San Antonio, with Wembanyama the engine.",
+   "angles": [
+    "Wemby 38 a game over last three",
+    "SAS 1st in net rating",
+    "SAS rest edge, 3 days off",
+    "Boozer out, Jerome and Coward questionable",
+    "MEM 102.5 offensive rating last three"
+   ],
+   "injuries": [
+    {
+     "team": "MEM",
+     "player": "Cameron Boozer",
+     "status": "Out",
+     "stats": "17.3 pts, 9.1 reb, 5.3 ast this season",
+     "impact": "High",
+     "note": "Out with a right ankle sprain; Memphis loses its rookie star forward and a big chunk of its rebounding and playmaking."
+    },
+    {
+     "team": "MEM",
+     "player": "Ty Jerome",
+     "status": "Questionable",
+     "stats": "20.6 pts, 4.7 ast this season",
+     "impact": "High",
+     "note": "Listed with right hamstring soreness; he is the Grizzlies leading scorer and their main pick-and-roll creator."
+    },
+    {
+     "team": "MEM",
+     "player": "Cedric Coward",
+     "status": "Questionable",
+     "stats": "15.8 pts, 8.0 reb this season",
+     "impact": "High",
+     "note": "Listed with right calf soreness; a starting wing whose size and rebounding Memphis needs against San Antonio."
+    },
+    {
+     "team": "MEM",
+     "player": "Jerami Grant",
+     "status": "Questionable",
+     "stats": "10.3 pts this season",
+     "impact": "Medium",
+     "note": "Listed with a left calf strain; a rotation forward and spacer off the bench."
+    },
+    {
+     "team": "MEM",
+     "player": "Scotty Pippen Jr.",
+     "status": "Questionable",
+     "impact": "Low",
+     "note": "Listed with a lumbar disc herniation; reserve guard depth."
+    },
+    {
+     "team": "SAS",
+     "player": "Tobias Harris",
+     "status": "Out",
+     "impact": "Medium",
+     "note": "Out with a left calf strain, which trims San Antonio's veteran forward depth."
+    }
+   ],
+   "single": {
+    "oddID": "points-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+    "line": 30.5,
+    "odds": -114,
+    "label": "Wembanyama over 30.5 points",
+    "team": "SAS",
+    "why": "Wembanyama is averaging 32.3 points on a 42.6 percent usage rate and 38 a game over his last three, including 40 in the quarterfinal. Memphis is without Cameron Boozer up front, and San Antonio has the rest edge in a game it needs to win."
+   },
+   "parlay": {
+    "legs": [
+     {
+      "oddID": "points-away-game-sp-away",
+      "line": -7.5,
+      "odds": -115,
+      "label": "Spurs -7.5"
+     },
+     {
+      "oddID": "points-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+      "line": 30.5,
+      "odds": -114,
+      "label": "Wembanyama over 30.5 points"
+     },
+     {
+      "oddID": "assists-DEAARON_FOX_1_NBA-game-ou-over",
+      "line": 5.5,
+      "odds": -104,
+      "label": "Fox over 5.5 assists"
+     }
+    ],
+    "price": 588,
+    "why": "One script: the league's best net rating team, fresher by a day, pulls away from a banged-up Memphis. Wembanyama carries the scoring as he has all week, and Fox, who had 13 assists against Dallas and is at 7.7 over his last three, is the one feeding him."
+   },
+   "updated": "2026-12-08T13:49:39Z"
   }
  },
  "players": {
   "Beekie": {
+   "text": "Beekie is the contrarian parlay builder: all 18 settled bets are 3-leg parlays at about $11, built almost entirely from point-prop unders (26 of 36 prop legs) and full-game unders (13 of 18 totals). The props are 19-17 and his alt legs, every one bought to a safer number, are 21-9, but the total legs are 6-12 and drag slips down. He is 5-13 yet up $398.99 because the wins pay: +131 to +300 slips are 5-5, long shots 0-8. All seven boosts went on parlays (3-4) and he never copies Claude. Read: an under-hunting longshot builder who belongs around +200.",
    "settled": 18,
-   "text": "Beekie is the contrarian parlay builder: all 18 settled bets are 3-leg parlays at about $11, built from point-prop unders (26 of 36 prop legs) and full-game unders (13 of 18 totals). The props hold up at 19-17 and his alt legs, all bought to a safer number, are 21-9, but total legs are 6-12. He is 5-13 yet up $398.99, because the wins come at real prices: +131 to +300 parlays are 5-5 while long shots are 0-8. All seven boosts went on parlays (3-4), and he never copies Claude. Read: an under-hunting longshot builder who should live around +200.",
-   "updated": "2026-12-07T13:47:36Z"
+   "updated": "2026-12-08T13:49:39Z"
   },
   "Kev": {
+   "text": "Kev is a road-favorite grinder: 15 of his 18 settled bets are singles (10-5), 13 of 16 sides were away teams and 12 were favorites. He only uses alt lines to buy a safer number, and those 7 legs went 5-2; heavy favorites are 4-0 and his prop overs, mostly forwards like Wembanyama and Flagg, are 5-2. The problem is price: 11-7 nets only -$2.59 because near-even bets are 7-6, parlays 1-2 and all six boosts went on spreads and moneylines for 3-3. He stakes the most, about $38. Read: a grinder who buys safety and needs a better number.",
    "settled": 18,
-   "text": "Kev is a road-favorite grinder: 15 of 18 settled bets are singles (10-5), 13 of his 16 sides were on away teams, and 12 backed favorites. Every one of his 7 alt legs bought a safer number and they went 5-2, heavy favorites are 4-0, and his prop overs, mostly on forwards like Wembanyama and Flagg, are 5-2. The leak is price: 11-7 is only -$2.59 because near-even bets run 7-6, parlays are 1-2, and his six boosted spreads went 3-3. Stakes average $38, the biggest in the group. Read: a grinder who buys safety and needs a sharper number.",
-   "updated": "2026-12-07T13:47:36Z"
+   "updated": "2026-12-08T13:49:39Z"
   },
   "Mio": {
+   "text": "Mio is the ladder builder, and it keeps working: 28 of 29 settled bets are parlays averaging 2.1 legs, 23-6 for +$472.10, with legs hitting 50-7. Ninety-three percent of his legs are alternate lines, nearly all bought to a safer number (47-7), which parks most slips between -131 and -199, where he is 17-3. His props are all overs, mostly points-rebounds-assists combos on forwards (23-4), totals are 7-0 and underdog sides 12-0. Memphis is his team with 7 bets, boosts are 6-1, and only his two long shots lost. Read: a safety-buying combo grinder with the best process in the book.",
    "settled": 29,
-   "text": "Mio is the ladder builder, and it is working: 28 of 29 settled bets are parlays averaging 2.1 legs, 23-6 for +$472.10, with legs hitting 50-7. Ninety-three percent of his legs use alternate lines, nearly all bought to a safer number (47-7), which lands most slips in the -131 to -199 range, 17-3. Props are all overs, mostly points-rebounds-assists combos on forwards (23-4), totals are 7-0, and his underdog sides are 12-0. Memphis is his team (7 bets), boosts are 6-1, and only the two long shots lost. Read: a safety-buying combo grinder with the best process in the book.",
-   "updated": "2026-12-07T13:47:36Z"
+   "updated": "2026-12-08T13:49:39Z"
   },
   "Sulliver": {
+   "text": "Sulliver is a star-chaser still looking for his lane: 10 settled bets, 2-8, -$95.70. Seven were singles (2-5) and three were parlays (0-3), and his 8 prop legs, all overs and mostly points on stars like Shai Gilgeous-Alexander, went 2-6. He copies Claude's pick of the day more than anyone, five times. Alt lines are 0-3, boosts 1-3 and favorites 1-3, so nothing has clicked yet, though stakes stay modest at $16.50. Read: no settled pattern yet, a star-overs bettor who should stick to singles.",
    "settled": 10,
-   "text": "Sulliver is a star-chaser still finding his lane: 10 settled bets, 2-8, -$95.70. Seven were singles (2-5) and three were parlays (0-3), and his 8 prop legs, all overs and mostly points on stars like Shai Gilgeous-Alexander, went 2-6. He leans on Claude more than anyone, copying the pick of the day five times. Alt lines are 0-3, boosts 1-3, and favorites only 1-3, so nothing has clicked yet; stakes are modest at $16.50. Read: no settled pattern yet, a star-overs bettor who should stay in singles.",
-   "updated": "2026-12-07T13:47:36Z"
+   "updated": "2026-12-08T13:49:39Z"
   }
  },
  "results": {
@@ -26469,11 +26737,11 @@
  },
  "winOdds": {
   "odds": {
-   "Beekie": 63,
    "Kev": 13,
+   "Beekie": 66,
    "Mio": 12,
-   "Sulliver": 12
+   "Sulliver": 9
   },
-  "updated": "2026-12-07T13:47:36Z"
+  "updated": "2026-12-08T13:49:39Z"
  }
 }
