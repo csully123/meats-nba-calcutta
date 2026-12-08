@@ -1,5 +1,5 @@
 {
- "backedUpAt": "2026-12-07T21:44:49Z",
+ "backedUpAt": "2026-12-08T20:17:13Z",
  "count": 76,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
@@ -61,7 +61,7 @@
    "status": "win"
   },
   "0NaJQmofoiYGGTX6LOHC": {
-   "_updated": "2026-12-07T16:17:52.889504Z",
+   "_updated": "2026-12-08T04:58:32.609511Z",
    "boost": {
     "id": "week:2026-12-07",
     "label": "1.5x weekly",
@@ -72,6 +72,10 @@
    "game": "BKN at CHI",
    "gameDate": "2026-12-07",
    "gameStart": "2026-12-08T01:00:00.000Z",
+   "legResults": [
+    "loss",
+    "loss"
+   ],
    "legs": [
     {
      "alt": true,
@@ -108,15 +112,15 @@
      "team": "CHI"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -30,
+   "payout": 0,
    "placedAt": "2026-12-07T16:17:52.329Z",
    "player": "Mio",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-08T04:58:32Z",
    "stage": "regular",
    "stake": 30,
-   "status": "open"
+   "status": "loss"
   },
   "12pIfLipB32m3eLSCj3o": {
    "_updated": "2026-12-06T07:16:53.974947Z",
