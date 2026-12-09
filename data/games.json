@@ -8096,13 +8096,13 @@
   "awayColor": "008348",
   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
   "awayName": "Boston Celtics",
-  "awayScore": null,
+  "awayScore": 111,
   "date": "2026-12-08",
   "home": "ATL",
   "homeColor": "c8102e",
   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
   "homeName": "Atlanta Hawks",
-  "homeScore": null,
+  "homeScore": 97,
   "id": "401937079",
   "label": "NBA Cup",
   "multiplier": 1,
@@ -8112,20 +8112,20 @@
   "spreadUpdated": "2026-12-08T06:53:03Z",
   "stage": "cup",
   "start": "2026-12-09T00:00:00Z",
-  "status": "scheduled"
+  "status": "final"
  },
  "401937080": {
   "away": "SAS",
   "awayColor": "000000",
   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
   "awayName": "San Antonio Spurs",
-  "awayScore": null,
+  "awayScore": 62,
   "date": "2026-12-08",
   "home": "MEM",
   "homeColor": "5d76a9",
   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
   "homeName": "Memphis Grizzlies",
-  "homeScore": null,
+  "homeScore": 49,
   "id": "401937080",
   "label": "NBA Cup",
   "multiplier": 1,
@@ -8135,7 +8135,7 @@
   "spreadUpdated": "2026-12-08T19:18:59Z",
   "stage": "cup",
   "start": "2026-12-09T02:30:00Z",
-  "status": "scheduled"
+  "status": "inprogress"
  },
  "401937096": {
   "away": "PHX",
