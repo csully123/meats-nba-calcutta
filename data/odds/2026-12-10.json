@@ -1,0 +1,5192 @@
+{
+ "date": "2026-12-10",
+ "games": {
+  "46Dq8lHbIHtXvu1g6sxu": {
+   "away": "CHI",
+   "awayColor": "#CE1141",
+   "awayName": "Chicago Bulls",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "46Dq8lHbIHtXvu1g6sxu",
+   "finalized": false,
+   "home": "ORL",
+   "homeColor": "#007DC5",
+   "homeName": "Orlando Magic",
+   "markets": [],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T00:00:00.000Z",
+   "started": false
+  },
+  "An1DtJ4GU8UfEmuNi55p": {
+   "away": "HOU",
+   "awayColor": "#FFFFFF",
+   "awayName": "Houston Rockets",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "An1DtJ4GU8UfEmuNi55p",
+   "finalized": false,
+   "home": "LAC",
+   "homeColor": "#006BB6",
+   "homeName": "Los Angeles Clippers",
+   "markets": [
+    {
+     "available": true,
+     "betType": "ml",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-away-game-ml-away",
+     "odds": -405,
+     "opposing": "points-home-game-ml-home",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       null,
+       -405
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "away",
+     "stat": "points",
+     "team": "HOU"
+    },
+    {
+     "available": true,
+     "betType": "ml",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-home-game-ml-home",
+     "odds": 319,
+     "opposing": "points-away-game-ml-away",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       null,
+       319
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "home",
+     "stat": "points",
+     "team": "LAC"
+    },
+    {
+     "available": true,
+     "betType": "sp",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": -9.5,
+     "name": "Spread",
+     "oddID": "points-away-game-sp-away",
+     "odds": -110,
+     "opposing": "points-home-game-sp-home",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       -9.5,
+       -110
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "away",
+     "stat": "points",
+     "team": "HOU"
+    },
+    {
+     "available": true,
+     "betType": "sp",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 9.5,
+     "name": "Spread",
+     "oddID": "points-home-game-sp-home",
+     "odds": -110,
+     "opposing": "points-away-game-sp-away",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       9.5,
+       -110
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "home",
+     "stat": "points",
+     "team": "LAC"
+    },
+    {
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "all",
+     "kind": "game",
+     "line": 220.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-over",
+     "odds": -110,
+     "opposing": "points-all-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       220.5,
+       -110
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "all",
+     "kind": "game",
+     "line": 220.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -110,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       220.5,
+       -110
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "alts": [
+      [
+       105.5,
+       -553
+      ],
+      [
+       106.5,
+       -462
+      ],
+      [
+       107.5,
+       -385
+      ],
+      [
+       108.5,
+       -322
+      ],
+      [
+       109.5,
+       -276
+      ],
+      [
+       110.5,
+       -236
+      ],
+      [
+       111.5,
+       -202
+      ],
+      [
+       112.5,
+       -174
+      ],
+      [
+       113.5,
+       -150
+      ],
+      [
+       114.5,
+       -130
+      ],
+      [
+       117.5,
+       120
+      ],
+      [
+       118.5,
+       138
+      ],
+      [
+       119.5,
+       161
+      ],
+      [
+       120.5,
+       185
+      ],
+      [
+       121.5,
+       213
+      ],
+      [
+       122.5,
+       247
+      ],
+      [
+       123.5,
+       280
+      ],
+      [
+       124.5,
+       322
+      ],
+      [
+       125.5,
+       369
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": 116.5,
+     "name": "Total",
+     "oddID": "points-away-game-ou-over",
+     "odds": 103,
+     "opposing": "points-away-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       105.5,
+       -553
+      ],
+      [
+       106.5,
+       -462
+      ],
+      [
+       107.5,
+       -385
+      ],
+      [
+       108.5,
+       -322
+      ],
+      [
+       109.5,
+       -276
+      ],
+      [
+       110.5,
+       -236
+      ],
+      [
+       111.5,
+       -202
+      ],
+      [
+       112.5,
+       -174
+      ],
+      [
+       113.5,
+       -150
+      ],
+      [
+       114.5,
+       -130
+      ],
+      [
+       116.5,
+       103
+      ],
+      [
+       117.5,
+       120
+      ],
+      [
+       118.5,
+       138
+      ],
+      [
+       119.5,
+       161
+      ],
+      [
+       120.5,
+       185
+      ],
+      [
+       121.5,
+       213
+      ],
+      [
+       122.5,
+       247
+      ],
+      [
+       123.5,
+       280
+      ],
+      [
+       124.5,
+       322
+      ],
+      [
+       125.5,
+       369
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": "HOU"
+    },
+    {
+     "alts": [
+      [
+       105.5,
+       385
+      ],
+      [
+       106.5,
+       334
+      ],
+      [
+       107.5,
+       286
+      ],
+      [
+       108.5,
+       245
+      ],
+      [
+       109.5,
+       213
+      ],
+      [
+       110.5,
+       185
+      ],
+      [
+       111.5,
+       160
+      ],
+      [
+       112.5,
+       139
+      ],
+      [
+       113.5,
+       121
+      ],
+      [
+       114.5,
+       105
+      ],
+      [
+       117.5,
+       -149
+      ],
+      [
+       118.5,
+       -173
+      ],
+      [
+       119.5,
+       -203
+      ],
+      [
+       120.5,
+       -236
+      ],
+      [
+       121.5,
+       -276
+      ],
+      [
+       122.5,
+       -325
+      ],
+      [
+       123.5,
+       -376
+      ],
+      [
+       124.5,
+       -444
+      ],
+      [
+       125.5,
+       -523
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": 116.5,
+     "name": "Total",
+     "oddID": "points-away-game-ou-under",
+     "odds": -128,
+     "opposing": "points-away-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       105.5,
+       385
+      ],
+      [
+       106.5,
+       334
+      ],
+      [
+       107.5,
+       286
+      ],
+      [
+       108.5,
+       245
+      ],
+      [
+       109.5,
+       213
+      ],
+      [
+       110.5,
+       185
+      ],
+      [
+       111.5,
+       160
+      ],
+      [
+       112.5,
+       139
+      ],
+      [
+       113.5,
+       121
+      ],
+      [
+       114.5,
+       105
+      ],
+      [
+       116.5,
+       -128
+      ],
+      [
+       117.5,
+       -149
+      ],
+      [
+       118.5,
+       -173
+      ],
+      [
+       119.5,
+       -203
+      ],
+      [
+       120.5,
+       -236
+      ],
+      [
+       121.5,
+       -276
+      ],
+      [
+       122.5,
+       -325
+      ],
+      [
+       123.5,
+       -376
+      ],
+      [
+       124.5,
+       -444
+      ],
+      [
+       125.5,
+       -523
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": "HOU"
+    },
+    {
+     "alts": [
+      [
+       95.5,
+       -505
+      ],
+      [
+       96.5,
+       -428
+      ],
+      [
+       97.5,
+       -356
+      ],
+      [
+       98.5,
+       -302
+      ],
+      [
+       99.5,
+       -256
+      ],
+      [
+       100.5,
+       -220
+      ],
+      [
+       101.5,
+       -186
+      ],
+      [
+       102.5,
+       -161
+      ],
+      [
+       103.5,
+       -139
+      ],
+      [
+       106.5,
+       111
+      ],
+      [
+       107.5,
+       128
+      ],
+      [
+       108.5,
+       147
+      ],
+      [
+       109.5,
+       170
+      ],
+      [
+       110.5,
+       195
+      ],
+      [
+       111.5,
+       224
+      ],
+      [
+       112.5,
+       257
+      ],
+      [
+       113.5,
+       299
+      ],
+      [
+       114.5,
+       345
+      ],
+      [
+       115.5,
+       391
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 104.5,
+     "name": "Total",
+     "oddID": "points-home-game-ou-over",
+     "odds": -121,
+     "opposing": "points-home-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       95.5,
+       -505
+      ],
+      [
+       96.5,
+       -428
+      ],
+      [
+       97.5,
+       -356
+      ],
+      [
+       98.5,
+       -302
+      ],
+      [
+       99.5,
+       -256
+      ],
+      [
+       100.5,
+       -220
+      ],
+      [
+       101.5,
+       -186
+      ],
+      [
+       102.5,
+       -161
+      ],
+      [
+       103.5,
+       -139
+      ],
+      [
+       104.5,
+       -121
+      ],
+      [
+       106.5,
+       111
+      ],
+      [
+       107.5,
+       128
+      ],
+      [
+       108.5,
+       147
+      ],
+      [
+       109.5,
+       170
+      ],
+      [
+       110.5,
+       195
+      ],
+      [
+       111.5,
+       224
+      ],
+      [
+       112.5,
+       257
+      ],
+      [
+       113.5,
+       299
+      ],
+      [
+       114.5,
+       345
+      ],
+      [
+       115.5,
+       391
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": "LAC"
+    },
+    {
+     "alts": [
+      [
+       95.5,
+       358
+      ],
+      [
+       96.5,
+       313
+      ],
+      [
+       97.5,
+       268
+      ],
+      [
+       98.5,
+       231
+      ],
+      [
+       99.5,
+       199
+      ],
+      [
+       100.5,
+       173
+      ],
+      [
+       101.5,
+       148
+      ],
+      [
+       102.5,
+       129
+      ],
+      [
+       103.5,
+       112
+      ],
+      [
+       106.5,
+       -138
+      ],
+      [
+       107.5,
+       -159
+      ],
+      [
+       108.5,
+       -185
+      ],
+      [
+       109.5,
+       -216
+      ],
+      [
+       110.5,
+       -250
+      ],
+      [
+       111.5,
+       -291
+      ],
+      [
+       112.5,
+       -341
+      ],
+      [
+       113.5,
+       -406
+      ],
+      [
+       114.5,
+       -482
+      ],
+      [
+       115.5,
+       -563
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 104.5,
+     "name": "Total",
+     "oddID": "points-home-game-ou-under",
+     "odds": -103,
+     "opposing": "points-home-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       95.5,
+       358
+      ],
+      [
+       96.5,
+       313
+      ],
+      [
+       97.5,
+       268
+      ],
+      [
+       98.5,
+       231
+      ],
+      [
+       99.5,
+       199
+      ],
+      [
+       100.5,
+       173
+      ],
+      [
+       101.5,
+       148
+      ],
+      [
+       102.5,
+       129
+      ],
+      [
+       103.5,
+       112
+      ],
+      [
+       104.5,
+       -103
+      ],
+      [
+       106.5,
+       -138
+      ],
+      [
+       107.5,
+       -159
+      ],
+      [
+       108.5,
+       -185
+      ],
+      [
+       109.5,
+       -216
+      ],
+      [
+       110.5,
+       -250
+      ],
+      [
+       111.5,
+       -291
+      ],
+      [
+       112.5,
+       -341
+      ],
+      [
+       113.5,
+       -406
+      ],
+      [
+       114.5,
+       -482
+      ],
+      [
+       115.5,
+       -563
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": "LAC"
+    }
+   ],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T03:30:00.000Z",
+   "started": false
+  },
+  "D39jbhh5HLwHMGBL3KfA": {
+   "away": "OKC",
+   "awayColor": "#3479BC",
+   "awayName": "Oklahoma City Thunder",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "D39jbhh5HLwHMGBL3KfA",
+   "finalized": false,
+   "home": "PHX",
+   "homeColor": "#E56020",
+   "homeName": "Phoenix Suns",
+   "markets": [
+    {
+     "available": true,
+     "betType": "ml",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-away-game-ml-away",
+     "odds": -158,
+     "opposing": "points-home-game-ml-home",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       null,
+       -158
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "away",
+     "stat": "points",
+     "team": "OKC"
+    },
+    {
+     "available": true,
+     "betType": "ml",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-home-game-ml-home",
+     "odds": 133,
+     "opposing": "points-away-game-ml-away",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       null,
+       133
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "home",
+     "stat": "points",
+     "team": "PHX"
+    },
+    {
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "all",
+     "kind": "game",
+     "line": 222.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-over",
+     "odds": -110,
+     "opposing": "points-all-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       222.5,
+       -110
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "all",
+     "kind": "game",
+     "line": 222.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -110,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       222.5,
+       -110
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "available": true,
+     "betType": "sp",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": -2.5,
+     "name": "Spread",
+     "oddID": "points-away-game-sp-away",
+     "odds": -115,
+     "opposing": "points-home-game-sp-home",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       -2.5,
+       -115
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "away",
+     "stat": "points",
+     "team": "OKC"
+    },
+    {
+     "available": true,
+     "betType": "sp",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 2.5,
+     "name": "Spread",
+     "oddID": "points-home-game-sp-home",
+     "odds": -105,
+     "opposing": "points-away-game-sp-away",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       2.5,
+       -105
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "home",
+     "stat": "points",
+     "team": "PHX"
+    },
+    {
+     "alts": [
+      [
+       102.5,
+       -555
+      ],
+      [
+       103.5,
+       -470
+      ],
+      [
+       104.5,
+       -391
+      ],
+      [
+       105.5,
+       -332
+      ],
+      [
+       106.5,
+       -282
+      ],
+      [
+       107.5,
+       -241
+      ],
+      [
+       108.5,
+       -206
+      ],
+      [
+       109.5,
+       -178
+      ],
+      [
+       110.5,
+       -155
+      ],
+      [
+       111.5,
+       -133
+      ],
+      [
+       114.5,
+       117
+      ],
+      [
+       115.5,
+       134
+      ],
+      [
+       116.5,
+       158
+      ],
+      [
+       117.5,
+       181
+      ],
+      [
+       118.5,
+       212
+      ],
+      [
+       119.5,
+       243
+      ],
+      [
+       120.5,
+       278
+      ],
+      [
+       121.5,
+       319
+      ],
+      [
+       122.5,
+       365
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": 113.5,
+     "name": "Total",
+     "oddID": "points-away-game-ou-over",
+     "odds": 102,
+     "opposing": "points-away-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       102.5,
+       -555
+      ],
+      [
+       103.5,
+       -470
+      ],
+      [
+       104.5,
+       -391
+      ],
+      [
+       105.5,
+       -332
+      ],
+      [
+       106.5,
+       -282
+      ],
+      [
+       107.5,
+       -241
+      ],
+      [
+       108.5,
+       -206
+      ],
+      [
+       109.5,
+       -178
+      ],
+      [
+       110.5,
+       -155
+      ],
+      [
+       111.5,
+       -133
+      ],
+      [
+       113.5,
+       102
+      ],
+      [
+       114.5,
+       117
+      ],
+      [
+       115.5,
+       134
+      ],
+      [
+       116.5,
+       158
+      ],
+      [
+       117.5,
+       181
+      ],
+      [
+       118.5,
+       212
+      ],
+      [
+       119.5,
+       243
+      ],
+      [
+       120.5,
+       278
+      ],
+      [
+       121.5,
+       319
+      ],
+      [
+       122.5,
+       365
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": "OKC"
+    },
+    {
+     "alts": [
+      [
+       102.5,
+       386
+      ],
+      [
+       103.5,
+       338
+      ],
+      [
+       104.5,
+       290
+      ],
+      [
+       105.5,
+       251
+      ],
+      [
+       106.5,
+       217
+      ],
+      [
+       107.5,
+       189
+      ],
+      [
+       108.5,
+       163
+      ],
+      [
+       109.5,
+       142
+      ],
+      [
+       110.5,
+       124
+      ],
+      [
+       111.5,
+       107
+      ],
+      [
+       114.5,
+       -146
+      ],
+      [
+       115.5,
+       -168
+      ],
+      [
+       116.5,
+       -199
+      ],
+      [
+       117.5,
+       -230
+      ],
+      [
+       118.5,
+       -274
+      ],
+      [
+       119.5,
+       -319
+      ],
+      [
+       120.5,
+       -372
+      ],
+      [
+       121.5,
+       -438
+      ],
+      [
+       122.5,
+       -516
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": 113.5,
+     "name": "Total",
+     "oddID": "points-away-game-ou-under",
+     "odds": -127,
+     "opposing": "points-away-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       102.5,
+       386
+      ],
+      [
+       103.5,
+       338
+      ],
+      [
+       104.5,
+       290
+      ],
+      [
+       105.5,
+       251
+      ],
+      [
+       106.5,
+       217
+      ],
+      [
+       107.5,
+       189
+      ],
+      [
+       108.5,
+       163
+      ],
+      [
+       109.5,
+       142
+      ],
+      [
+       110.5,
+       124
+      ],
+      [
+       111.5,
+       107
+      ],
+      [
+       113.5,
+       -127
+      ],
+      [
+       114.5,
+       -146
+      ],
+      [
+       115.5,
+       -168
+      ],
+      [
+       116.5,
+       -199
+      ],
+      [
+       117.5,
+       -230
+      ],
+      [
+       118.5,
+       -274
+      ],
+      [
+       119.5,
+       -319
+      ],
+      [
+       120.5,
+       -372
+      ],
+      [
+       121.5,
+       -438
+      ],
+      [
+       122.5,
+       -516
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": "OKC"
+    },
+    {
+     "alts": [
+      [
+       100.5,
+       -483
+      ],
+      [
+       101.5,
+       -406
+      ],
+      [
+       102.5,
+       -345
+      ],
+      [
+       103.5,
+       -295
+      ],
+      [
+       104.5,
+       -255
+      ],
+      [
+       105.5,
+       -220
+      ],
+      [
+       106.5,
+       -188
+      ],
+      [
+       107.5,
+       -162
+      ],
+      [
+       108.5,
+       -141
+      ],
+      [
+       111.5,
+       110
+      ],
+      [
+       112.5,
+       126
+      ],
+      [
+       113.5,
+       144
+      ],
+      [
+       114.5,
+       164
+      ],
+      [
+       115.5,
+       188
+      ],
+      [
+       116.5,
+       214
+      ],
+      [
+       117.5,
+       248
+      ],
+      [
+       118.5,
+       284
+      ],
+      [
+       119.5,
+       328
+      ],
+      [
+       120.5,
+       374
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 109.5,
+     "name": "Total",
+     "oddID": "points-home-game-ou-over",
+     "odds": -121,
+     "opposing": "points-home-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       100.5,
+       -483
+      ],
+      [
+       101.5,
+       -406
+      ],
+      [
+       102.5,
+       -345
+      ],
+      [
+       103.5,
+       -295
+      ],
+      [
+       104.5,
+       -255
+      ],
+      [
+       105.5,
+       -220
+      ],
+      [
+       106.5,
+       -188
+      ],
+      [
+       107.5,
+       -162
+      ],
+      [
+       108.5,
+       -141
+      ],
+      [
+       109.5,
+       -121
+      ],
+      [
+       111.5,
+       110
+      ],
+      [
+       112.5,
+       126
+      ],
+      [
+       113.5,
+       144
+      ],
+      [
+       114.5,
+       164
+      ],
+      [
+       115.5,
+       188
+      ],
+      [
+       116.5,
+       214
+      ],
+      [
+       117.5,
+       248
+      ],
+      [
+       118.5,
+       284
+      ],
+      [
+       119.5,
+       328
+      ],
+      [
+       120.5,
+       374
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": "PHX"
+    },
+    {
+     "alts": [
+      [
+       100.5,
+       346
+      ],
+      [
+       101.5,
+       299
+      ],
+      [
+       102.5,
+       260
+      ],
+      [
+       103.5,
+       227
+      ],
+      [
+       104.5,
+       198
+      ],
+      [
+       105.5,
+       173
+      ],
+      [
+       106.5,
+       149
+      ],
+      [
+       107.5,
+       130
+      ],
+      [
+       108.5,
+       113
+      ],
+      [
+       111.5,
+       -137
+      ],
+      [
+       112.5,
+       -157
+      ],
+      [
+       113.5,
+       -181
+      ],
+      [
+       114.5,
+       -207
+      ],
+      [
+       115.5,
+       -240
+      ],
+      [
+       116.5,
+       -277
+      ],
+      [
+       117.5,
+       -327
+      ],
+      [
+       118.5,
+       -383
+      ],
+      [
+       119.5,
+       -453
+      ],
+      [
+       120.5,
+       -533
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 109.5,
+     "name": "Total",
+     "oddID": "points-home-game-ou-under",
+     "odds": -102,
+     "opposing": "points-home-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       100.5,
+       346
+      ],
+      [
+       101.5,
+       299
+      ],
+      [
+       102.5,
+       260
+      ],
+      [
+       103.5,
+       227
+      ],
+      [
+       104.5,
+       198
+      ],
+      [
+       105.5,
+       173
+      ],
+      [
+       106.5,
+       149
+      ],
+      [
+       107.5,
+       130
+      ],
+      [
+       108.5,
+       113
+      ],
+      [
+       109.5,
+       -102
+      ],
+      [
+       111.5,
+       -137
+      ],
+      [
+       112.5,
+       -157
+      ],
+      [
+       113.5,
+       -181
+      ],
+      [
+       114.5,
+       -207
+      ],
+      [
+       115.5,
+       -240
+      ],
+      [
+       116.5,
+       -277
+      ],
+      [
+       117.5,
+       -327
+      ],
+      [
+       118.5,
+       -383
+      ],
+      [
+       119.5,
+       -453
+      ],
+      [
+       120.5,
+       -533
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": "PHX"
+    }
+   ],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T02:00:00.000Z",
+   "started": false
+  },
+  "DY8oxAgv2lCH44184A1L": {
+   "away": "NOP",
+   "awayColor": "#002B5C",
+   "awayName": "New Orleans Pelicans",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "DY8oxAgv2lCH44184A1L",
+   "finalized": false,
+   "home": "BKN",
+   "homeColor": "#FFFFFF",
+   "homeName": "Brooklyn Nets",
+   "markets": [
+    {
+     "available": true,
+     "betType": "ml",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-away-game-ml-away",
+     "odds": -104,
+     "opposing": "points-home-game-ml-home",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       null,
+       -104
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "away",
+     "stat": "points",
+     "team": "NOP"
+    },
+    {
+     "available": true,
+     "betType": "ml",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-home-game-ml-home",
+     "odds": -114,
+     "opposing": "points-away-game-ml-away",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       null,
+       -114
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "home",
+     "stat": "points",
+     "team": "BKN"
+    },
+    {
+     "altBook": "bovada",
+     "alts": [
+      [
+       221.5,
+       -290
+      ],
+      [
+       222.5,
+       -260
+      ],
+      [
+       223.5,
+       -240
+      ],
+      [
+       224.5,
+       -215
+      ],
+      [
+       225.5,
+       -190
+      ],
+      [
+       226.5,
+       -170
+      ],
+      [
+       227.5,
+       -160
+      ],
+      [
+       228.5,
+       -145
+      ],
+      [
+       229.5,
+       -130
+      ],
+      [
+       230.0,
+       -125
+      ],
+      [
+       231.0,
+       -115
+      ],
+      [
+       231.5,
+       -110
+      ],
+      [
+       232.0,
+       -105
+      ],
+      [
+       232.5,
+       100
+      ],
+      [
+       233.5,
+       110
+      ],
+      [
+       234.5,
+       120
+      ],
+      [
+       235.5,
+       130
+      ],
+      [
+       236.5,
+       145
+      ],
+      [
+       237.5,
+       155
+      ],
+      [
+       238.5,
+       170
+      ],
+      [
+       239.5,
+       190
+      ],
+      [
+       240.5,
+       205
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "all",
+     "kind": "game",
+     "line": 230.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-over",
+     "odds": -115,
+     "opposing": "points-all-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       221.5,
+       -290
+      ],
+      [
+       222.5,
+       -260
+      ],
+      [
+       223.5,
+       -240
+      ],
+      [
+       224.5,
+       -215
+      ],
+      [
+       225.5,
+       -190
+      ],
+      [
+       226.5,
+       -170
+      ],
+      [
+       227.5,
+       -160
+      ],
+      [
+       228.5,
+       -145
+      ],
+      [
+       229.5,
+       -130
+      ],
+      [
+       230.0,
+       -125
+      ],
+      [
+       230.5,
+       -115
+      ],
+      [
+       231.0,
+       -115
+      ],
+      [
+       231.5,
+       -110
+      ],
+      [
+       232.0,
+       -105
+      ],
+      [
+       232.5,
+       100
+      ],
+      [
+       233.5,
+       110
+      ],
+      [
+       234.5,
+       120
+      ],
+      [
+       235.5,
+       130
+      ],
+      [
+       236.5,
+       145
+      ],
+      [
+       237.5,
+       155
+      ],
+      [
+       238.5,
+       170
+      ],
+      [
+       239.5,
+       190
+      ],
+      [
+       240.5,
+       205
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "altBook": "bovada",
+     "alts": [
+      [
+       221.5,
+       210
+      ],
+      [
+       222.5,
+       190
+      ],
+      [
+       223.5,
+       175
+      ],
+      [
+       224.5,
+       160
+      ],
+      [
+       225.5,
+       145
+      ],
+      [
+       226.5,
+       130
+      ],
+      [
+       227.5,
+       120
+      ],
+      [
+       228.5,
+       110
+      ],
+      [
+       229.5,
+       100
+      ],
+      [
+       230.0,
+       -105
+      ],
+      [
+       231.0,
+       -115
+      ],
+      [
+       231.5,
+       -120
+      ],
+      [
+       232.0,
+       -125
+      ],
+      [
+       232.5,
+       -130
+      ],
+      [
+       233.5,
+       -145
+      ],
+      [
+       234.5,
+       -160
+      ],
+      [
+       235.5,
+       -170
+      ],
+      [
+       236.5,
+       -190
+      ],
+      [
+       237.5,
+       -210
+      ],
+      [
+       238.5,
+       -230
+      ],
+      [
+       239.5,
+       -260
+      ],
+      [
+       240.5,
+       -280
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "all",
+     "kind": "game",
+     "line": 230.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -105,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       221.5,
+       210
+      ],
+      [
+       222.5,
+       190
+      ],
+      [
+       223.5,
+       175
+      ],
+      [
+       224.5,
+       160
+      ],
+      [
+       225.5,
+       145
+      ],
+      [
+       226.5,
+       130
+      ],
+      [
+       227.5,
+       120
+      ],
+      [
+       228.5,
+       110
+      ],
+      [
+       229.5,
+       100
+      ],
+      [
+       230.0,
+       -105
+      ],
+      [
+       230.5,
+       -105
+      ],
+      [
+       231.0,
+       -115
+      ],
+      [
+       231.5,
+       -120
+      ],
+      [
+       232.0,
+       -125
+      ],
+      [
+       232.5,
+       -130
+      ],
+      [
+       233.5,
+       -145
+      ],
+      [
+       234.5,
+       -160
+      ],
+      [
+       235.5,
+       -170
+      ],
+      [
+       236.5,
+       -190
+      ],
+      [
+       237.5,
+       -210
+      ],
+      [
+       238.5,
+       -230
+      ],
+      [
+       239.5,
+       -260
+      ],
+      [
+       240.5,
+       -280
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "altBook": "bovada",
+     "alts": [
+      [
+       -8.5,
+       280
+      ],
+      [
+       -7.5,
+       245
+      ],
+      [
+       -6.5,
+       210
+      ],
+      [
+       -5.5,
+       185
+      ],
+      [
+       -4.5,
+       160
+      ],
+      [
+       -3.5,
+       135
+      ],
+      [
+       -2.5,
+       115
+      ],
+      [
+       -1.5,
+       105
+      ],
+      [
+       1.0,
+       -115
+      ],
+      [
+       2.0,
+       -130
+      ],
+      [
+       2.5,
+       -135
+      ],
+      [
+       3.5,
+       -160
+      ],
+      [
+       4.5,
+       -185
+      ],
+      [
+       5.5,
+       -220
+      ],
+      [
+       6.5,
+       -260
+      ],
+      [
+       7.5,
+       -295
+      ],
+      [
+       8.5,
+       -350
+      ],
+      [
+       9.5,
+       -410
+      ],
+      [
+       10.5,
+       -475
+      ]
+     ],
+     "available": true,
+     "betType": "sp",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": 1.5,
+     "name": "Spread",
+     "oddID": "points-away-game-sp-away",
+     "odds": -115,
+     "opposing": "points-home-game-sp-home",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       -8.5,
+       280
+      ],
+      [
+       -7.5,
+       245
+      ],
+      [
+       -6.5,
+       210
+      ],
+      [
+       -5.5,
+       185
+      ],
+      [
+       -4.5,
+       160
+      ],
+      [
+       -3.5,
+       135
+      ],
+      [
+       -2.5,
+       115
+      ],
+      [
+       -1.5,
+       105
+      ],
+      [
+       1.0,
+       -115
+      ],
+      [
+       1.5,
+       -115
+      ],
+      [
+       2.0,
+       -130
+      ],
+      [
+       2.5,
+       -135
+      ],
+      [
+       3.5,
+       -160
+      ],
+      [
+       4.5,
+       -185
+      ],
+      [
+       5.5,
+       -220
+      ],
+      [
+       6.5,
+       -260
+      ],
+      [
+       7.5,
+       -295
+      ],
+      [
+       8.5,
+       -350
+      ],
+      [
+       9.5,
+       -410
+      ],
+      [
+       10.5,
+       -475
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "away",
+     "stat": "points",
+     "team": "NOP"
+    },
+    {
+     "altBook": "bovada",
+     "alts": [
+      [
+       -10.5,
+       320
+      ],
+      [
+       -9.5,
+       280
+      ],
+      [
+       -8.5,
+       245
+      ],
+      [
+       -7.5,
+       215
+      ],
+      [
+       -6.5,
+       190
+      ],
+      [
+       -5.5,
+       165
+      ],
+      [
+       -4.5,
+       140
+      ],
+      [
+       -3.5,
+       120
+      ],
+      [
+       -2.5,
+       105
+      ],
+      [
+       -2.0,
+       100
+      ],
+      [
+       -1.0,
+       -115
+      ],
+      [
+       1.5,
+       -135
+      ],
+      [
+       2.5,
+       -150
+      ],
+      [
+       3.5,
+       -180
+      ],
+      [
+       4.5,
+       -215
+      ],
+      [
+       5.5,
+       -250
+      ],
+      [
+       6.5,
+       -290
+      ],
+      [
+       7.5,
+       -350
+      ],
+      [
+       8.5,
+       -410
+      ]
+     ],
+     "available": true,
+     "betType": "sp",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": -1.5,
+     "name": "Spread",
+     "oddID": "points-home-game-sp-home",
+     "odds": -105,
+     "opposing": "points-away-game-sp-away",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       -10.5,
+       320
+      ],
+      [
+       -9.5,
+       280
+      ],
+      [
+       -8.5,
+       245
+      ],
+      [
+       -7.5,
+       215
+      ],
+      [
+       -6.5,
+       190
+      ],
+      [
+       -5.5,
+       165
+      ],
+      [
+       -4.5,
+       140
+      ],
+      [
+       -3.5,
+       120
+      ],
+      [
+       -2.5,
+       105
+      ],
+      [
+       -2.0,
+       100
+      ],
+      [
+       -1.5,
+       -105
+      ],
+      [
+       -1.0,
+       -115
+      ],
+      [
+       1.5,
+       -135
+      ],
+      [
+       2.5,
+       -150
+      ],
+      [
+       3.5,
+       -180
+      ],
+      [
+       4.5,
+       -215
+      ],
+      [
+       5.5,
+       -250
+      ],
+      [
+       6.5,
+       -290
+      ],
+      [
+       7.5,
+       -350
+      ],
+      [
+       8.5,
+       -410
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "home",
+     "stat": "points",
+     "team": "BKN"
+    },
+    {
+     "alts": [
+      [
+       105.5,
+       -520
+      ],
+      [
+       106.5,
+       -441
+      ],
+      [
+       107.5,
+       -369
+      ],
+      [
+       108.5,
+       -315
+      ],
+      [
+       109.5,
+       -271
+      ],
+      [
+       110.5,
+       -230
+      ],
+      [
+       111.5,
+       -196
+      ],
+      [
+       112.5,
+       -170
+      ],
+      [
+       113.5,
+       -148
+      ],
+      [
+       116.5,
+       103
+      ],
+      [
+       117.5,
+       119
+      ],
+      [
+       118.5,
+       137
+      ],
+      [
+       119.5,
+       159
+      ],
+      [
+       120.5,
+       182
+      ],
+      [
+       121.5,
+       210
+      ],
+      [
+       122.5,
+       242
+      ],
+      [
+       123.5,
+       276
+      ],
+      [
+       124.5,
+       317
+      ],
+      [
+       125.5,
+       363
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": 114.5,
+     "name": "Total",
+     "oddID": "points-away-game-ou-over",
+     "odds": -128,
+     "opposing": "points-away-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       105.5,
+       -520
+      ],
+      [
+       106.5,
+       -441
+      ],
+      [
+       107.5,
+       -369
+      ],
+      [
+       108.5,
+       -315
+      ],
+      [
+       109.5,
+       -271
+      ],
+      [
+       110.5,
+       -230
+      ],
+      [
+       111.5,
+       -196
+      ],
+      [
+       112.5,
+       -170
+      ],
+      [
+       113.5,
+       -148
+      ],
+      [
+       114.5,
+       -128
+      ],
+      [
+       116.5,
+       103
+      ],
+      [
+       117.5,
+       119
+      ],
+      [
+       118.5,
+       137
+      ],
+      [
+       119.5,
+       159
+      ],
+      [
+       120.5,
+       182
+      ],
+      [
+       121.5,
+       210
+      ],
+      [
+       122.5,
+       242
+      ],
+      [
+       123.5,
+       276
+      ],
+      [
+       124.5,
+       317
+      ],
+      [
+       125.5,
+       363
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": "NOP"
+    },
+    {
+     "alts": [
+      [
+       105.5,
+       367
+      ],
+      [
+       106.5,
+       321
+      ],
+      [
+       107.5,
+       276
+      ],
+      [
+       108.5,
+       240
+      ],
+      [
+       109.5,
+       210
+      ],
+      [
+       110.5,
+       180
+      ],
+      [
+       111.5,
+       156
+      ],
+      [
+       112.5,
+       136
+      ],
+      [
+       113.5,
+       119
+      ],
+      [
+       116.5,
+       -128
+      ],
+      [
+       117.5,
+       -148
+      ],
+      [
+       118.5,
+       -171
+      ],
+      [
+       119.5,
+       -200
+      ],
+      [
+       120.5,
+       -232
+      ],
+      [
+       121.5,
+       -271
+      ],
+      [
+       122.5,
+       -318
+      ],
+      [
+       123.5,
+       -370
+      ],
+      [
+       124.5,
+       -436
+      ],
+      [
+       125.5,
+       -513
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": 114.5,
+     "name": "Total",
+     "oddID": "points-away-game-ou-under",
+     "odds": 103,
+     "opposing": "points-away-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       105.5,
+       367
+      ],
+      [
+       106.5,
+       321
+      ],
+      [
+       107.5,
+       276
+      ],
+      [
+       108.5,
+       240
+      ],
+      [
+       109.5,
+       210
+      ],
+      [
+       110.5,
+       180
+      ],
+      [
+       111.5,
+       156
+      ],
+      [
+       112.5,
+       136
+      ],
+      [
+       113.5,
+       119
+      ],
+      [
+       114.5,
+       103
+      ],
+      [
+       116.5,
+       -128
+      ],
+      [
+       117.5,
+       -148
+      ],
+      [
+       118.5,
+       -171
+      ],
+      [
+       119.5,
+       -200
+      ],
+      [
+       120.5,
+       -232
+      ],
+      [
+       121.5,
+       -271
+      ],
+      [
+       122.5,
+       -318
+      ],
+      [
+       123.5,
+       -370
+      ],
+      [
+       124.5,
+       -436
+      ],
+      [
+       125.5,
+       -513
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": "NOP"
+    },
+    {
+     "alts": [
+      [
+       105.5,
+       -524
+      ],
+      [
+       106.5,
+       -444
+      ],
+      [
+       107.5,
+       -379
+      ],
+      [
+       108.5,
+       -321
+      ],
+      [
+       109.5,
+       -275
+      ],
+      [
+       110.5,
+       -237
+      ],
+      [
+       111.5,
+       -204
+      ],
+      [
+       112.5,
+       -177
+      ],
+      [
+       113.5,
+       -153
+      ],
+      [
+       114.5,
+       -133
+      ],
+      [
+       117.5,
+       111
+      ],
+      [
+       118.5,
+       127
+      ],
+      [
+       119.5,
+       145
+      ],
+      [
+       120.5,
+       166
+      ],
+      [
+       121.5,
+       190
+      ],
+      [
+       122.5,
+       217
+      ],
+      [
+       123.5,
+       249
+      ],
+      [
+       124.5,
+       284
+      ],
+      [
+       125.5,
+       330
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 116.5,
+     "name": "Total",
+     "oddID": "points-home-game-ou-over",
+     "odds": -103,
+     "opposing": "points-home-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       105.5,
+       -524
+      ],
+      [
+       106.5,
+       -444
+      ],
+      [
+       107.5,
+       -379
+      ],
+      [
+       108.5,
+       -321
+      ],
+      [
+       109.5,
+       -275
+      ],
+      [
+       110.5,
+       -237
+      ],
+      [
+       111.5,
+       -204
+      ],
+      [
+       112.5,
+       -177
+      ],
+      [
+       113.5,
+       -153
+      ],
+      [
+       114.5,
+       -133
+      ],
+      [
+       116.5,
+       -103
+      ],
+      [
+       117.5,
+       111
+      ],
+      [
+       118.5,
+       127
+      ],
+      [
+       119.5,
+       145
+      ],
+      [
+       120.5,
+       166
+      ],
+      [
+       121.5,
+       190
+      ],
+      [
+       122.5,
+       217
+      ],
+      [
+       123.5,
+       249
+      ],
+      [
+       124.5,
+       284
+      ],
+      [
+       125.5,
+       330
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": "BKN"
+    },
+    {
+     "alts": [
+      [
+       105.5,
+       369
+      ],
+      [
+       106.5,
+       322
+      ],
+      [
+       107.5,
+       282
+      ],
+      [
+       108.5,
+       244
+      ],
+      [
+       109.5,
+       213
+      ],
+      [
+       110.5,
+       186
+      ],
+      [
+       111.5,
+       162
+      ],
+      [
+       112.5,
+       142
+      ],
+      [
+       113.5,
+       123
+      ],
+      [
+       114.5,
+       107
+      ],
+      [
+       117.5,
+       -138
+      ],
+      [
+       118.5,
+       -158
+      ],
+      [
+       119.5,
+       -182
+      ],
+      [
+       120.5,
+       -210
+      ],
+      [
+       121.5,
+       -243
+      ],
+      [
+       122.5,
+       -281
+      ],
+      [
+       123.5,
+       -329
+      ],
+      [
+       124.5,
+       -383
+      ],
+      [
+       125.5,
+       -456
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 116.5,
+     "name": "Total",
+     "oddID": "points-home-game-ou-under",
+     "odds": -121,
+     "opposing": "points-home-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       105.5,
+       369
+      ],
+      [
+       106.5,
+       322
+      ],
+      [
+       107.5,
+       282
+      ],
+      [
+       108.5,
+       244
+      ],
+      [
+       109.5,
+       213
+      ],
+      [
+       110.5,
+       186
+      ],
+      [
+       111.5,
+       162
+      ],
+      [
+       112.5,
+       142
+      ],
+      [
+       113.5,
+       123
+      ],
+      [
+       114.5,
+       107
+      ],
+      [
+       116.5,
+       -121
+      ],
+      [
+       117.5,
+       -138
+      ],
+      [
+       118.5,
+       -158
+      ],
+      [
+       119.5,
+       -182
+      ],
+      [
+       120.5,
+       -210
+      ],
+      [
+       121.5,
+       -243
+      ],
+      [
+       122.5,
+       -281
+      ],
+      [
+       123.5,
+       -329
+      ],
+      [
+       124.5,
+       -383
+      ],
+      [
+       125.5,
+       -456
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": "BKN"
+    }
+   ],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T00:30:00.000Z",
+   "started": false
+  },
+  "HVFBS1tAJQq9a4QdTQQ9": {
+   "away": "CLE",
+   "awayColor": "#871539",
+   "awayName": "Cleveland Cavaliers",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "HVFBS1tAJQq9a4QdTQQ9",
+   "finalized": false,
+   "home": "MIA",
+   "homeColor": "#98002E",
+   "homeName": "Miami Heat",
+   "markets": [],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T00:30:00.000Z",
+   "started": false
+  },
+  "KEq34wVJUXeD1n46mq79": {
+   "away": "UTA",
+   "awayColor": "#002B5C",
+   "awayName": "Utah Jazz",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "KEq34wVJUXeD1n46mq79",
+   "finalized": false,
+   "home": "LAL",
+   "homeColor": "#FDB927",
+   "homeName": "Los Angeles Lakers",
+   "markets": [],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T03:00:00.000Z",
+   "started": false
+  },
+  "KWRbLmckOSbc0Q70zaeQ": {
+   "away": "IND",
+   "awayColor": "#00275D",
+   "awayName": "Indiana Pacers",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "KWRbLmckOSbc0Q70zaeQ",
+   "finalized": false,
+   "home": "WAS",
+   "homeColor": "#F5002F",
+   "homeName": "Washington Wizards",
+   "markets": [
+    {
+     "available": true,
+     "betType": "ml",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-away-game-ml-away",
+     "odds": -180,
+     "opposing": "points-home-game-ml-home",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       null,
+       -180
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "away",
+     "stat": "points",
+     "team": "IND"
+    },
+    {
+     "available": true,
+     "betType": "ml",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-home-game-ml-home",
+     "odds": 151,
+     "opposing": "points-away-game-ml-away",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       null,
+       151
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "home",
+     "stat": "points",
+     "team": "WAS"
+    },
+    {
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "all",
+     "kind": "game",
+     "line": 231.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-over",
+     "odds": -110,
+     "opposing": "points-all-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       231.5,
+       -110
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "all",
+     "kind": "game",
+     "line": 231.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -110,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       231.5,
+       -110
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "available": true,
+     "betType": "sp",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": -4.5,
+     "name": "Spread",
+     "oddID": "points-away-game-sp-away",
+     "odds": -110,
+     "opposing": "points-home-game-sp-home",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       -4.5,
+       -110
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "away",
+     "stat": "points",
+     "team": "IND"
+    },
+    {
+     "available": true,
+     "betType": "sp",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 4.5,
+     "name": "Spread",
+     "oddID": "points-home-game-sp-home",
+     "odds": -110,
+     "opposing": "points-away-game-sp-away",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       4.5,
+       -110
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "home",
+     "stat": "points",
+     "team": "WAS"
+    },
+    {
+     "alts": [
+      [
+       108.5,
+       -467
+      ],
+      [
+       109.5,
+       -396
+      ],
+      [
+       110.5,
+       -335
+      ],
+      [
+       111.5,
+       -285
+      ],
+      [
+       112.5,
+       -246
+      ],
+      [
+       113.5,
+       -212
+      ],
+      [
+       114.5,
+       -185
+      ],
+      [
+       115.5,
+       -160
+      ],
+      [
+       116.5,
+       -138
+      ],
+      [
+       119.5,
+       109
+      ],
+      [
+       120.5,
+       125
+      ],
+      [
+       121.5,
+       143
+      ],
+      [
+       122.5,
+       163
+      ],
+      [
+       123.5,
+       187
+      ],
+      [
+       124.5,
+       214
+      ],
+      [
+       125.5,
+       243
+      ],
+      [
+       126.5,
+       280
+      ],
+      [
+       127.5,
+       320
+      ],
+      [
+       128.5,
+       364
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": 117.5,
+     "name": "Total",
+     "oddID": "points-away-game-ou-over",
+     "odds": -121,
+     "opposing": "points-away-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       108.5,
+       -467
+      ],
+      [
+       109.5,
+       -396
+      ],
+      [
+       110.5,
+       -335
+      ],
+      [
+       111.5,
+       -285
+      ],
+      [
+       112.5,
+       -246
+      ],
+      [
+       113.5,
+       -212
+      ],
+      [
+       114.5,
+       -185
+      ],
+      [
+       115.5,
+       -160
+      ],
+      [
+       116.5,
+       -138
+      ],
+      [
+       117.5,
+       -121
+      ],
+      [
+       119.5,
+       109
+      ],
+      [
+       120.5,
+       125
+      ],
+      [
+       121.5,
+       143
+      ],
+      [
+       122.5,
+       163
+      ],
+      [
+       123.5,
+       187
+      ],
+      [
+       124.5,
+       214
+      ],
+      [
+       125.5,
+       243
+      ],
+      [
+       126.5,
+       280
+      ],
+      [
+       127.5,
+       320
+      ],
+      [
+       128.5,
+       364
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": "IND"
+    },
+    {
+     "alts": [
+      [
+       108.5,
+       336
+      ],
+      [
+       109.5,
+       293
+      ],
+      [
+       110.5,
+       254
+      ],
+      [
+       111.5,
+       220
+      ],
+      [
+       112.5,
+       192
+      ],
+      [
+       113.5,
+       167
+      ],
+      [
+       114.5,
+       147
+      ],
+      [
+       115.5,
+       128
+      ],
+      [
+       116.5,
+       111
+      ],
+      [
+       119.5,
+       -135
+      ],
+      [
+       120.5,
+       -155
+      ],
+      [
+       121.5,
+       -179
+      ],
+      [
+       122.5,
+       -206
+      ],
+      [
+       123.5,
+       -239
+      ],
+      [
+       124.5,
+       -277
+      ],
+      [
+       125.5,
+       -320
+      ],
+      [
+       126.5,
+       -375
+      ],
+      [
+       127.5,
+       -440
+      ],
+      [
+       128.5,
+       -514
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": 117.5,
+     "name": "Total",
+     "oddID": "points-away-game-ou-under",
+     "odds": -103,
+     "opposing": "points-away-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       108.5,
+       336
+      ],
+      [
+       109.5,
+       293
+      ],
+      [
+       110.5,
+       254
+      ],
+      [
+       111.5,
+       220
+      ],
+      [
+       112.5,
+       192
+      ],
+      [
+       113.5,
+       167
+      ],
+      [
+       114.5,
+       147
+      ],
+      [
+       115.5,
+       128
+      ],
+      [
+       116.5,
+       111
+      ],
+      [
+       117.5,
+       -103
+      ],
+      [
+       119.5,
+       -135
+      ],
+      [
+       120.5,
+       -155
+      ],
+      [
+       121.5,
+       -179
+      ],
+      [
+       122.5,
+       -206
+      ],
+      [
+       123.5,
+       -239
+      ],
+      [
+       124.5,
+       -277
+      ],
+      [
+       125.5,
+       -320
+      ],
+      [
+       126.5,
+       -375
+      ],
+      [
+       127.5,
+       -440
+      ],
+      [
+       128.5,
+       -514
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": "IND"
+    },
+    {
+     "alts": [
+      [
+       103.5,
+       -529
+      ],
+      [
+       104.5,
+       -449
+      ],
+      [
+       105.5,
+       -378
+      ],
+      [
+       106.5,
+       -319
+      ],
+      [
+       107.5,
+       -268
+      ],
+      [
+       108.5,
+       -231
+      ],
+      [
+       109.5,
+       -199
+      ],
+      [
+       110.5,
+       -172
+      ],
+      [
+       111.5,
+       -149
+      ],
+      [
+       112.5,
+       -129
+      ],
+      [
+       115.5,
+       118
+      ],
+      [
+       116.5,
+       136
+      ],
+      [
+       117.5,
+       158
+      ],
+      [
+       118.5,
+       181
+      ],
+      [
+       119.5,
+       211
+      ],
+      [
+       120.5,
+       245
+      ],
+      [
+       121.5,
+       279
+      ],
+      [
+       122.5,
+       323
+      ],
+      [
+       123.5,
+       370
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 114.5,
+     "name": "Total",
+     "oddID": "points-home-game-ou-over",
+     "odds": 103,
+     "opposing": "points-home-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       103.5,
+       -529
+      ],
+      [
+       104.5,
+       -449
+      ],
+      [
+       105.5,
+       -378
+      ],
+      [
+       106.5,
+       -319
+      ],
+      [
+       107.5,
+       -268
+      ],
+      [
+       108.5,
+       -231
+      ],
+      [
+       109.5,
+       -199
+      ],
+      [
+       110.5,
+       -172
+      ],
+      [
+       111.5,
+       -149
+      ],
+      [
+       112.5,
+       -129
+      ],
+      [
+       114.5,
+       103
+      ],
+      [
+       115.5,
+       118
+      ],
+      [
+       116.5,
+       136
+      ],
+      [
+       117.5,
+       158
+      ],
+      [
+       118.5,
+       181
+      ],
+      [
+       119.5,
+       211
+      ],
+      [
+       120.5,
+       245
+      ],
+      [
+       121.5,
+       279
+      ],
+      [
+       122.5,
+       323
+      ],
+      [
+       123.5,
+       370
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": "WAS"
+    },
+    {
+     "alts": [
+      [
+       103.5,
+       372
+      ],
+      [
+       104.5,
+       325
+      ],
+      [
+       105.5,
+       281
+      ],
+      [
+       106.5,
+       243
+      ],
+      [
+       107.5,
+       208
+      ],
+      [
+       108.5,
+       181
+      ],
+      [
+       109.5,
+       158
+      ],
+      [
+       110.5,
+       138
+      ],
+      [
+       111.5,
+       119
+      ],
+      [
+       112.5,
+       104
+      ],
+      [
+       115.5,
+       -147
+      ],
+      [
+       116.5,
+       -171
+      ],
+      [
+       117.5,
+       -199
+      ],
+      [
+       118.5,
+       -231
+      ],
+      [
+       119.5,
+       -272
+      ],
+      [
+       120.5,
+       -322
+      ],
+      [
+       121.5,
+       -374
+      ],
+      [
+       122.5,
+       -445
+      ],
+      [
+       123.5,
+       -526
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 114.5,
+     "name": "Total",
+     "oddID": "points-home-game-ou-under",
+     "odds": -127,
+     "opposing": "points-home-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       103.5,
+       372
+      ],
+      [
+       104.5,
+       325
+      ],
+      [
+       105.5,
+       281
+      ],
+      [
+       106.5,
+       243
+      ],
+      [
+       107.5,
+       208
+      ],
+      [
+       108.5,
+       181
+      ],
+      [
+       109.5,
+       158
+      ],
+      [
+       110.5,
+       138
+      ],
+      [
+       111.5,
+       119
+      ],
+      [
+       112.5,
+       104
+      ],
+      [
+       114.5,
+       -127
+      ],
+      [
+       115.5,
+       -147
+      ],
+      [
+       116.5,
+       -171
+      ],
+      [
+       117.5,
+       -199
+      ],
+      [
+       118.5,
+       -231
+      ],
+      [
+       119.5,
+       -272
+      ],
+      [
+       120.5,
+       -322
+      ],
+      [
+       121.5,
+       -374
+      ],
+      [
+       122.5,
+       -445
+      ],
+      [
+       123.5,
+       -526
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": "WAS"
+    }
+   ],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T00:00:00.000Z",
+   "started": false
+  },
+  "NPI66LLcVJ4kjCasMvbp": {
+   "away": "TOR",
+   "awayColor": "#CE1141",
+   "awayName": "Toronto Raptors",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "NPI66LLcVJ4kjCasMvbp",
+   "finalized": false,
+   "home": "MIL",
+   "homeColor": "#00471B",
+   "homeName": "Milwaukee Bucks",
+   "markets": [],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T01:00:00.000Z",
+   "started": false
+  },
+  "P7f5aN3bnoVygiPvCp9n": {
+   "away": "NYK",
+   "awayColor": "#006BB6",
+   "awayName": "New York Knicks",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "P7f5aN3bnoVygiPvCp9n",
+   "finalized": false,
+   "home": "CHA",
+   "homeColor": "#008CA8",
+   "homeName": "Charlotte Hornets",
+   "markets": [
+    {
+     "available": true,
+     "betType": "ml",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-away-game-ml-away",
+     "odds": -224,
+     "opposing": "points-home-game-ml-home",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       null,
+       -224
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "away",
+     "stat": "points",
+     "team": "NYK"
+    },
+    {
+     "available": true,
+     "betType": "ml",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-home-game-ml-home",
+     "odds": 186,
+     "opposing": "points-away-game-ml-away",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       null,
+       186
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "home",
+     "stat": "points",
+     "team": "CHA"
+    },
+    {
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "all",
+     "kind": "game",
+     "line": 206.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-over",
+     "odds": -110,
+     "opposing": "points-all-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       206.5,
+       -110
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "all",
+     "kind": "game",
+     "line": 206.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -110,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       206.5,
+       -110
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "available": true,
+     "betType": "sp",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": -5.5,
+     "name": "Spread",
+     "oddID": "points-away-game-sp-away",
+     "odds": -115,
+     "opposing": "points-home-game-sp-home",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       -5.5,
+       -115
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "away",
+     "stat": "points",
+     "team": "NYK"
+    },
+    {
+     "available": true,
+     "betType": "sp",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 5.5,
+     "name": "Spread",
+     "oddID": "points-home-game-sp-home",
+     "odds": -105,
+     "opposing": "points-away-game-sp-away",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       5.5,
+       -105
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "home",
+     "stat": "points",
+     "team": "CHA"
+    },
+    {
+     "alts": [
+      [
+       96.5,
+       -537
+      ],
+      [
+       97.5,
+       -452
+      ],
+      [
+       98.5,
+       -380
+      ],
+      [
+       99.5,
+       -319
+      ],
+      [
+       100.5,
+       -271
+      ],
+      [
+       101.5,
+       -230
+      ],
+      [
+       102.5,
+       -194
+      ],
+      [
+       103.5,
+       -169
+      ],
+      [
+       104.5,
+       -146
+      ],
+      [
+       107.5,
+       107
+      ],
+      [
+       108.5,
+       124
+      ],
+      [
+       109.5,
+       144
+      ],
+      [
+       110.5,
+       165
+      ],
+      [
+       111.5,
+       192
+      ],
+      [
+       112.5,
+       221
+      ],
+      [
+       113.5,
+       256
+      ],
+      [
+       114.5,
+       296
+      ],
+      [
+       115.5,
+       341
+      ],
+      [
+       116.5,
+       391
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": 105.5,
+     "name": "Total",
+     "oddID": "points-away-game-ou-over",
+     "odds": -125,
+     "opposing": "points-away-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       96.5,
+       -537
+      ],
+      [
+       97.5,
+       -452
+      ],
+      [
+       98.5,
+       -380
+      ],
+      [
+       99.5,
+       -319
+      ],
+      [
+       100.5,
+       -271
+      ],
+      [
+       101.5,
+       -230
+      ],
+      [
+       102.5,
+       -194
+      ],
+      [
+       103.5,
+       -169
+      ],
+      [
+       104.5,
+       -146
+      ],
+      [
+       105.5,
+       -125
+      ],
+      [
+       107.5,
+       107
+      ],
+      [
+       108.5,
+       124
+      ],
+      [
+       109.5,
+       144
+      ],
+      [
+       110.5,
+       165
+      ],
+      [
+       111.5,
+       192
+      ],
+      [
+       112.5,
+       221
+      ],
+      [
+       113.5,
+       256
+      ],
+      [
+       114.5,
+       296
+      ],
+      [
+       115.5,
+       341
+      ],
+      [
+       116.5,
+       391
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": "NYK"
+    },
+    {
+     "alts": [
+      [
+       96.5,
+       377
+      ],
+      [
+       97.5,
+       327
+      ],
+      [
+       98.5,
+       282
+      ],
+      [
+       99.5,
+       243
+      ],
+      [
+       100.5,
+       210
+      ],
+      [
+       101.5,
+       181
+      ],
+      [
+       102.5,
+       154
+      ],
+      [
+       103.5,
+       135
+      ],
+      [
+       104.5,
+       117
+      ],
+      [
+       107.5,
+       -133
+      ],
+      [
+       108.5,
+       -154
+      ],
+      [
+       109.5,
+       -180
+      ],
+      [
+       110.5,
+       -209
+      ],
+      [
+       111.5,
+       -246
+      ],
+      [
+       112.5,
+       -288
+      ],
+      [
+       113.5,
+       -338
+      ],
+      [
+       114.5,
+       -401
+      ],
+      [
+       115.5,
+       -474
+      ],
+      [
+       116.5,
+       -562
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "away",
+     "kind": "game",
+     "line": 105.5,
+     "name": "Total",
+     "oddID": "points-away-game-ou-under",
+     "odds": 101,
+     "opposing": "points-away-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       96.5,
+       377
+      ],
+      [
+       97.5,
+       327
+      ],
+      [
+       98.5,
+       282
+      ],
+      [
+       99.5,
+       243
+      ],
+      [
+       100.5,
+       210
+      ],
+      [
+       101.5,
+       181
+      ],
+      [
+       102.5,
+       154
+      ],
+      [
+       103.5,
+       135
+      ],
+      [
+       104.5,
+       117
+      ],
+      [
+       105.5,
+       101
+      ],
+      [
+       107.5,
+       -133
+      ],
+      [
+       108.5,
+       -154
+      ],
+      [
+       109.5,
+       -180
+      ],
+      [
+       110.5,
+       -209
+      ],
+      [
+       111.5,
+       -246
+      ],
+      [
+       112.5,
+       -288
+      ],
+      [
+       113.5,
+       -338
+      ],
+      [
+       114.5,
+       -401
+      ],
+      [
+       115.5,
+       -474
+      ],
+      [
+       116.5,
+       -562
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": "NYK"
+    },
+    {
+     "alts": [
+      [
+       90.5,
+       -529
+      ],
+      [
+       91.5,
+       -450
+      ],
+      [
+       92.5,
+       -380
+      ],
+      [
+       93.5,
+       -321
+      ],
+      [
+       94.5,
+       -273
+      ],
+      [
+       95.5,
+       -233
+      ],
+      [
+       96.5,
+       -198
+      ],
+      [
+       97.5,
+       -170
+      ],
+      [
+       98.5,
+       -147
+      ],
+      [
+       101.5,
+       105
+      ],
+      [
+       102.5,
+       121
+      ],
+      [
+       103.5,
+       140
+      ],
+      [
+       104.5,
+       161
+      ],
+      [
+       105.5,
+       185
+      ],
+      [
+       106.5,
+       212
+      ],
+      [
+       107.5,
+       246
+      ],
+      [
+       108.5,
+       285
+      ],
+      [
+       109.5,
+       326
+      ],
+      [
+       110.5,
+       373
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 99.5,
+     "name": "Total",
+     "oddID": "points-home-game-ou-over",
+     "odds": -126,
+     "opposing": "points-home-game-ou-under",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       90.5,
+       -529
+      ],
+      [
+       91.5,
+       -450
+      ],
+      [
+       92.5,
+       -380
+      ],
+      [
+       93.5,
+       -321
+      ],
+      [
+       94.5,
+       -273
+      ],
+      [
+       95.5,
+       -233
+      ],
+      [
+       96.5,
+       -198
+      ],
+      [
+       97.5,
+       -170
+      ],
+      [
+       98.5,
+       -147
+      ],
+      [
+       99.5,
+       -126
+      ],
+      [
+       101.5,
+       105
+      ],
+      [
+       102.5,
+       121
+      ],
+      [
+       103.5,
+       140
+      ],
+      [
+       104.5,
+       161
+      ],
+      [
+       105.5,
+       185
+      ],
+      [
+       106.5,
+       212
+      ],
+      [
+       107.5,
+       246
+      ],
+      [
+       108.5,
+       285
+      ],
+      [
+       109.5,
+       326
+      ],
+      [
+       110.5,
+       373
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "over",
+     "stat": "points",
+     "team": "CHA"
+    },
+    {
+     "alts": [
+      [
+       90.5,
+       372
+      ],
+      [
+       91.5,
+       326
+      ],
+      [
+       92.5,
+       283
+      ],
+      [
+       93.5,
+       244
+      ],
+      [
+       94.5,
+       211
+      ],
+      [
+       95.5,
+       183
+      ],
+      [
+       96.5,
+       157
+      ],
+      [
+       97.5,
+       136
+      ],
+      [
+       98.5,
+       118
+      ],
+      [
+       101.5,
+       -131
+      ],
+      [
+       102.5,
+       -151
+      ],
+      [
+       103.5,
+       -175
+      ],
+      [
+       104.5,
+       -203
+      ],
+      [
+       105.5,
+       -236
+      ],
+      [
+       106.5,
+       -273
+      ],
+      [
+       107.5,
+       -324
+      ],
+      [
+       108.5,
+       -383
+      ],
+      [
+       109.5,
+       -450
+      ],
+      [
+       110.5,
+       -531
+      ]
+     ],
+     "available": true,
+     "betType": "ou",
+     "book": "draftkings",
+     "entity": "home",
+     "kind": "game",
+     "line": 99.5,
+     "name": "Total",
+     "oddID": "points-home-game-ou-under",
+     "odds": 102,
+     "opposing": "points-home-game-ou-over",
+     "period": "game",
+     "player": null,
+     "seen": [
+      [
+       90.5,
+       372
+      ],
+      [
+       91.5,
+       326
+      ],
+      [
+       92.5,
+       283
+      ],
+      [
+       93.5,
+       244
+      ],
+      [
+       94.5,
+       211
+      ],
+      [
+       95.5,
+       183
+      ],
+      [
+       96.5,
+       157
+      ],
+      [
+       97.5,
+       136
+      ],
+      [
+       98.5,
+       118
+      ],
+      [
+       99.5,
+       102
+      ],
+      [
+       101.5,
+       -131
+      ],
+      [
+       102.5,
+       -151
+      ],
+      [
+       103.5,
+       -175
+      ],
+      [
+       104.5,
+       -203
+      ],
+      [
+       105.5,
+       -236
+      ],
+      [
+       106.5,
+       -273
+      ],
+      [
+       107.5,
+       -324
+      ],
+      [
+       108.5,
+       -383
+      ],
+      [
+       109.5,
+       -450
+      ],
+      [
+       110.5,
+       -531
+      ]
+     ],
+     "seenSince": "2026-12-09T11:04:06Z",
+     "side": "under",
+     "stat": "points",
+     "team": "CHA"
+    }
+   ],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T00:00:00.000Z",
+   "started": false
+  },
+  "gg5PQ9IA5MenIBChpa5H": {
+   "away": "DET",
+   "awayColor": "#006BB6",
+   "awayName": "Detroit Pistons",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "gg5PQ9IA5MenIBChpa5H",
+   "finalized": false,
+   "home": "PHI",
+   "homeColor": "#006BB6",
+   "homeName": "Philadelphia 76ers",
+   "markets": [],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T00:00:00.000Z",
+   "started": false
+  },
+  "tXD3IqZvpxbmd4wjdKiH": {
+   "away": "POR",
+   "awayColor": "#F0163A",
+   "awayName": "Portland Trail Blazers",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "tXD3IqZvpxbmd4wjdKiH",
+   "finalized": false,
+   "home": "DAL",
+   "homeColor": "#007DC5",
+   "homeName": "Dallas Mavericks",
+   "markets": [],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T01:00:00.000Z",
+   "started": false
+  },
+  "twMdjqExCDqPENl5eYOP": {
+   "away": "MIN",
+   "awayColor": "#005083",
+   "awayName": "Minnesota Timberwolves",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "twMdjqExCDqPENl5eYOP",
+   "finalized": false,
+   "home": "SAC",
+   "homeColor": "#724C9F",
+   "homeName": "Sacramento Kings",
+   "markets": [],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T03:00:00.000Z",
+   "started": false
+  },
+  "xVTaUENu5c8wVcHWoy4B": {
+   "away": "DEN",
+   "awayColor": "#4FA8FF",
+   "awayName": "Denver Nuggets",
+   "cancelled": false,
+   "date": "2026-12-10",
+   "display": "",
+   "ended": false,
+   "eventID": "xVTaUENu5c8wVcHWoy4B",
+   "finalized": false,
+   "home": "GSW",
+   "homeColor": "#FDB927",
+   "homeName": "Golden State Warriors",
+   "markets": [],
+   "pulledAt": "2026-12-09T11:04:06Z",
+   "start": "2026-12-11T03:00:00.000Z",
+   "started": false
+  }
+ }
+}
