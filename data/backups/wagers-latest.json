@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-09T23:21:47Z",
- "count": 76,
+ "backedUpAt": "2026-12-11T01:26:12Z",
+ "count": 77,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -2894,6 +2894,81 @@
    "stage": "regular",
    "stake": 10,
    "status": "win"
+  },
+  "Yga8NYjcpfPn6Vxfk5zT": {
+   "_updated": "2026-12-10T16:05:10.371674Z",
+   "boost": {
+    "id": "week:2026-12-07",
+    "label": "1.5x weekly",
+    "mult": 1.5
+   },
+   "createdAt": "2026-12-10T16:05:10.239Z",
+   "eventID": "An1DtJ4GU8UfEmuNi55p",
+   "game": "HOU at LAC",
+   "gameDate": "2026-12-10",
+   "gameStart": "2026-12-11T03:30:00.000Z",
+   "legs": [
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "all",
+     "line": 226.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -182,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "short": "Game Under 226.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "ALPEREN_SENGUN_1_NBA",
+     "line": 23.5,
+     "name": "Alperen Sengun Points",
+     "oddID": "points-ALPEREN_SENGUN_1_NBA-game-ou-under",
+     "odds": -200,
+     "opposing": "points-ALPEREN_SENGUN_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "ALPEREN_SENGUN_1_NBA",
+     "short": "Alperen Sengun Points Under 23.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "HOU"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "BRANDON_INGRAM_1_NBA",
+     "line": 22.5,
+     "name": "Brandon Ingram Points",
+     "oddID": "points-BRANDON_INGRAM_1_NBA-game-ou-under",
+     "odds": -200,
+     "opposing": "points-BRANDON_INGRAM_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "BRANDON_INGRAM_1_NBA",
+     "short": "Brandon Ingram Points Under 22.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "LAC"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2026-12-10T16:05:07.689Z",
+   "player": "Beekie",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 20,
+   "status": "open"
   },
   "YohypGQ2kalUcgx3HPED": {
    "_updated": "2026-11-08T08:12:25.191510Z",
