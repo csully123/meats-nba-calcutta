@@ -3532,6 +3532,103 @@
     "why": "Orlando swept a four-game road trip and now comes home, where it is 1-6 and, per SI, has not covered a single time. The Magic's offense ranks 23rd and they play the 27th-fastest pace, so they rarely build big leads, while Chicago is 13-6 against the spread as an underdog. The 8.5 points are set by the road sweep everyone saw, not the home numbers."
    },
    "updated": "2026-12-10T13:54:14Z"
+  },
+  "2026-12-11": {
+   "parlay": {
+    "eventID": "FOiBhOxqdaUqYn9uUQbx",
+    "legs": [
+     {
+      "label": "Celtics +4.5 (alt)",
+      "line": 4.5,
+      "oddID": "points-home-game-sp-home",
+      "odds": -132
+     },
+     {
+      "label": "Fox over 12.5 points",
+      "line": 12.5,
+      "oddID": "points-DEAARON_FOX_1_NBA-game-ou-over",
+      "odds": -118
+     }
+    ],
+    "price": 225,
+    "why": "The game script is a depleted Spurs team leaning on Fox while a fully healthy Boston keeps the margin tight. San Antonio is 1st in net rating at +11.8, but Johnson, Harris and Kornet are out and Harper and Wembanyama are questionable, and every absence helps both legs. Boston plays at the 28th-ranked pace and allows the league's lowest three-point percentage, the kind of profile that keeps a final within one possession."
+   },
+   "personal": {
+    "Beekie": {
+     "eventID": "FOiBhOxqdaUqYn9uUQbx",
+     "legs": [
+      {
+       "label": "George under 18.5 points (alt)",
+       "line": 18.5,
+       "oddID": "points-PAUL_GEORGE_1_NBA-game-ou-under",
+       "odds": -160
+      },
+      {
+       "label": "Queta under 9.5 points",
+       "line": 9.5,
+       "oddID": "points-NEEMIAS_QUETA_1_NBA-game-ou-under",
+       "odds": -110
+      }
+     ],
+     "price": 210,
+     "why": "Your point-prop unders keep paying while totals leak, so it is two Boston unders and no total. George is at 15.3 over his last three against a Spurs defense ranked 3rd, and Queta has 10.0 lately going at a frontcourt built around shot-blocking. Buying George up to 18.5 is your safer-number habit, and two legs lands you in your +131 to +300 sweet spot."
+    },
+    "Kev": {
+     "eventID": "FOiBhOxqdaUqYn9uUQbx",
+     "legs": [
+      {
+       "label": "Castle over 14.5 points (alt)",
+       "line": 14.5,
+       "oddID": "points-STEPHON_CASTLE_1_NBA-game-ou-over",
+       "odds": -205
+      }
+     ],
+     "price": -205,
+     "why": "You back the Spurs more than anyone and your bought-down numbers are 5-2, so here is a safer Spurs number as a single. With Harper questionable and Johnson and Harris out, Castle's 27.9% usage climbs, and he has 20.3 points over his last three. Buying the line from 16.5 to 14.5 is your heavy-favorite lane, where you are 4-0."
+    },
+    "Mio": {
+     "eventID": "FOiBhOxqdaUqYn9uUQbx",
+     "legs": [
+      {
+       "label": "Celtics +7.5 (alt)",
+       "line": 7.5,
+       "oddID": "points-home-game-sp-home",
+       "odds": -205
+      },
+      {
+       "label": "Tatum over 29.5 pts+reb+ast (alt)",
+       "line": 29.5,
+       "oddID": "points+rebounds+assists-JAYSON_TATUM_1_NBA-game-ou-over",
+       "odds": -770
+      }
+     ],
+     "price": -147,
+     "why": "Your dog spreads are 12-0 and your forward combo overs keep cashing, and Boston is one of your teams. A fully healthy Celtics side catching 7.5 against a Spurs team missing three rotation players, with two stars questionable, is your ladder. Tatum has averaged 40 points, rebounds and assists over his last three, so 29.5 is a bought-down floor that keeps you in your -131 to -199 zone."
+    },
+    "Sulliver": {
+     "eventID": "FOiBhOxqdaUqYn9uUQbx",
+     "legs": [
+      {
+       "label": "Tatum over 24.5 points",
+       "line": 24.5,
+       "oddID": "points-JAYSON_TATUM_1_NBA-game-ou-over",
+       "odds": -128
+      }
+     ],
+     "price": -128,
+     "why": "You like star overs, so take the biggest star with a clean bill of health, as a single. Tatum is at 27.0 points this season and dropped 33 with seven threes in the semifinal, and Boston lists nobody on its report. Keeping it to one leg is the fix your 2-5 singles and 0-3 parlays point to."
+    }
+   },
+   "single": {
+    "eventID": "FOiBhOxqdaUqYn9uUQbx",
+    "label": "Fox over 12.5 points",
+    "line": 12.5,
+    "oddID": "points-DEAARON_FOX_1_NBA-game-ou-over",
+    "odds": -118,
+    "team": "SAS",
+    "why": "With one game on the board, the best value is the player the injury report hands the ball to. Harper is questionable with an ankle sprain and Johnson and Harris are out, so Fox's 22% usage climbs; he is already at 17.0 points and 8.3 assists over his last three. Boston is 2nd in defensive rating, but a 12.5 line sits right on his season average before any bump."
+   },
+   "updated": "2026-12-11T13:43:31Z"
   }
  },
  "games": {
@@ -8432,6 +8529,88 @@
     "why": "Atlanta ranks 28th in defensive rebounding, and Allen is pulling 9.7 boards in just 28 minutes, with 12 last night. Two teams on the second night of a back-to-back, Cleveland landing around 1:30 am, means tired legs and short jumpers, so more misses for him to clean up. The total moving down is priced in; his rebound line is not."
    },
    "updated": "2026-10-29T15:27:50Z"
+  },
+  "FOiBhOxqdaUqYn9uUQbx": {
+   "angles": [
+    "Cup final, neutral floor in Indianapolis",
+    "Wemby, Harper questionable; Johnson, Harris out",
+    "BOS 1st in opponent 3-point pct",
+    "BOS 28th in pace, games average 213",
+    "Harper out means Fox, Castle usage up"
+   ],
+   "away": "SAS",
+   "blurb": "It's the NBA Cup final on a neutral floor in Indianapolis, so Boston's home tag is just a label. The Spurs (20-5) beat Dallas 129-122 and Memphis 109-91 to get here, and the Celtics (16-8) have won four straight, including 111-97 over Atlanta. San Antonio is 1st in net rating at +11.8, but Boston is 2nd in defense, 1st in opponent three-point percentage and 28th in pace. San Antonio won 126-105 on Nov. 29, yet Wembanyama and Harper are questionable and three rotation players are out, per Yahoo. Spurs -2.5 and 211.5 price a tight, slow game, and the depth gap leans Boston.",
+   "date": "2026-12-11",
+   "home": "BOS",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Left knee contusion from the semifinal; he says he intends to play, and without him San Antonio loses its best scorer and rim protector.",
+     "player": "Victor Wembanyama",
+     "stats": "32.5 pts, 12.3 reb this season",
+     "status": "Questionable",
+     "team": "SAS"
+    },
+    {
+     "impact": "High",
+     "note": "Right ankle sprain after 7 minutes against Memphis with negative X-rays; his absence pushes shots to Fox, Castle and Vassell.",
+     "player": "Dylan Harper",
+     "stats": "18.9 pts, 4.2 ast this season",
+     "status": "Questionable",
+     "team": "SAS"
+    },
+    {
+     "impact": "Medium",
+     "note": "Right hamstring strain expected to cost several weeks, thinning the forward rotation behind Champagnie.",
+     "player": "Keldon Johnson",
+     "stats": "8.2 pts, 5.2 reb this season",
+     "status": "Out",
+     "team": "SAS"
+    },
+    {
+     "impact": "Medium",
+     "note": "Left calf strain, another frontcourt body San Antonio is missing.",
+     "player": "Tobias Harris",
+     "stats": "Forward",
+     "status": "Out",
+     "team": "SAS"
+    },
+    {
+     "impact": "Low",
+     "note": "Out for personal reasons, so the backup center minutes behind Wembanyama get thin.",
+     "player": "Luke Kornet",
+     "stats": "3.9 pts, 3.9 reb this season",
+     "status": "Out",
+     "team": "SAS"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Celtics +4.5 (alt)",
+      "line": 4.5,
+      "oddID": "points-home-game-sp-home",
+      "odds": -132
+     },
+     {
+      "label": "Fox over 12.5 points",
+      "line": 12.5,
+      "oddID": "points-DEAARON_FOX_1_NBA-game-ou-over",
+      "odds": -118
+     }
+    ],
+    "price": 225,
+    "why": "The script is a short-handed Spurs team leaning on Fox while a fully healthy Boston keeps it within a possession. San Antonio is without Johnson, Harris and Kornet and may lose Harper or a limited Wembanyama; either absence helps both legs. Boston allows the league's lowest three-point percentage and plays at the 28th-ranked pace, which keeps margins tight."
+   },
+   "single": {
+    "label": "Fox over 12.5 points",
+    "line": 12.5,
+    "oddID": "points-DEAARON_FOX_1_NBA-game-ou-over",
+    "odds": -118,
+    "team": "SAS",
+    "why": "Harper (18.9 points, 27.5% usage) is questionable with a sprained ankle and a doctor who reviewed the video leans toward him sitting, per Yahoo. Fox is already at 17.0 points in 33 minutes over his last three, and a line of 12.5 barely clears his 12.7 season average."
+   },
+   "updated": "2026-12-11T13:43:31Z"
   },
   "FjHFKxqlkH6IXJHtOvyC": {
    "angles": [
@@ -23885,23 +24064,23 @@
  "players": {
   "Beekie": {
    "settled": 18,
-   "text": "Beekie is the contrarian parlay builder: all 18 settled bets are 3-leg parlays at about $11, built entirely from point-prop unders (26 of 36 prop legs) and game totals, mostly unders (13 of 18). The props are 19-17 and his alt legs, every one bought to a safer number, are 21-9, but the total legs are 6-12 and drag slips down. He is 5-13 yet up $398.99 because the wins pay: +131 to +300 slips are 5-5, long shots 0-8. All seven boosts went on parlays (3-4) and he never copies Claude. Read: an under-hunting longshot builder who belongs around +200.",
-   "updated": "2026-12-10T13:54:14Z"
+   "text": "Beekie is the contrarian parlay builder: all 18 settled bets are 3-leg parlays at about $11, made of point-prop unders (26 of 36 prop legs) and game totals, mostly unders (13 of 18). His props are 19-17 and his alt legs, every one bought to a safer number, are 21-9; total legs are 6-12. He is 5-13 yet up $398.99: +131 to +300 slips are 5-5, long shots 0-8. All seven boosts went on parlays (3-4), and he never copies Claude. Read: an under-hunting longshot builder who belongs around +200.",
+   "updated": "2026-12-11T13:43:31Z"
   },
   "Kev": {
    "settled": 18,
-   "text": "Kev is a road-favorite grinder: 15 of his 18 settled bets are singles (10-5), 13 of 16 sides were away teams and 12 were favorites. He only uses alt lines to buy a safer number, and those 7 legs went 5-2; heavy favorites are 4-0 and his prop overs, mostly forwards like Wembanyama and Flagg, are 5-2. The problem is price: 11-7 nets only -$2.59 because near-even bets are 7-6, parlays 1-2 and all six boosts went on spreads and moneylines for 3-3. He stakes the most, about $38. Read: a grinder who buys safety and needs a better number.",
-   "updated": "2026-12-10T13:54:14Z"
+   "text": "Kev is a road-favorite grinder who wants a single: 15 of his 18 settled bets are straight bets (10-5), 13 of his 16 sides were away teams and 12 were favorites. Every alt line he takes buys a safer number, and those 7 legs are 5-2; heavy favorites are 4-0 and his prop overs, mostly forwards like Wembanyama and Flagg, are 5-2. The leak is price: 11-7 nets just -$2.59 because near-even bets are 7-6, parlays 1-2 and all six boosts went on spreads or moneylines for 3-3. Biggest stakes in the book at about $38, and San Antonio is his team. Read: a grinder who buys safety and needs a better number.",
+   "updated": "2026-12-11T13:43:31Z"
   },
   "Mio": {
    "settled": 30,
-   "text": "Mio is the ladder builder, and it keeps working: 29 of 30 settled bets are parlays averaging 2.1 legs, 23-7 overall for +$442.10, with legs hitting 50-9. Ninety-two percent of his legs are alternate lines, nearly all bought to a safer number (47-8), which parks most slips between -131 and -199, where he is 17-3. His props are all overs, mostly points-rebounds-assists combos on forwards (23-4), totals are 7-1 and underdog sides 12-0. Memphis is his team with 7 bets, boosts are 6-2, and both long shots lost. Read: a safety-buying combo grinder with the best process in the book.",
-   "updated": "2026-12-10T13:54:14Z"
+   "text": "Mio is the ladder builder, and it keeps working: 29 of 30 settled bets are parlays averaging 2.1 legs, 23-7 for +$442.10, with legs hitting 50-9. Ninety-two percent of his legs are alternate lines, almost all bought to a safer number (47-8), which parks slips between -131 and -199, where he is 17-3. Props are all overs, mostly points-rebounds-assists combos on forwards (23-4), totals 7-1 and underdog sides 12-0. Memphis is his team with 7 bets, boosts are 6-2, and both long shots lost. Read: a safety-buying combo grinder with the best process in the book.",
+   "updated": "2026-12-11T13:43:31Z"
   },
   "Sulliver": {
    "settled": 10,
-   "text": "Sulliver is a star-chaser still looking for his lane: 10 settled bets, 2-8, -$95.70. Seven were singles (2-5) and three were parlays (0-3), and his 8 prop legs, all overs and mostly points on stars like Shai Gilgeous-Alexander, went 2-6. He copies Claude's pick of the day more than anyone, five times. Alt lines are 0-3, boosts 1-3 and favorites 1-3, so nothing has clicked yet, though stakes stay modest at $16.50. Read: no settled pattern yet, a star-overs bettor who should stick to singles.",
-   "updated": "2026-12-10T13:54:14Z"
+   "text": "Sulliver is a star-chaser still finding his lane: 10 settled bets, 2-8, -$95.70. Seven were singles (2-5) and three were parlays (0-3), and his 8 prop legs, all overs and mostly points on stars like Shai Gilgeous-Alexander, went 2-6. He copies Claude's pick of the day more than anyone, five times. Alt lines are 0-3, boosts 1-3 and favorites 1-3, so nothing has clicked yet, though stakes stay modest at $16.50. Read: no settled pattern yet, a star-overs bettor who should stick to singles.",
+   "updated": "2026-12-11T13:43:31Z"
   }
  },
  "results": {
@@ -28065,11 +28244,11 @@
  },
  "winOdds": {
   "odds": {
-   "Beekie": 65,
-   "Kev": 14,
-   "Mio": 12,
-   "Sulliver": 9
+   "Beekie": 61,
+   "Kev": 15,
+   "Mio": 14,
+   "Sulliver": 10
   },
-  "updated": "2026-12-10T13:54:14Z"
+  "updated": "2026-12-11T13:43:31Z"
  }
 }
