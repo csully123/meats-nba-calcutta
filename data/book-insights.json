@@ -24249,6 +24249,7 @@
    "single": "win"
   },
   "2026-12-10": {
+   "parlay": "win",
    "personal": {
     "Beekie": "loss",
     "Kev": "win",
@@ -24900,6 +24901,22 @@
      "r": "loss",
      "teams": [
       "LAC"
+     ]
+    }
+   },
+   "An1DtJ4GU8UfEmuNi55p": {
+    "parlay": {
+     "date": "2026-12-10",
+     "r": "win",
+     "teams": [
+      "HOU"
+     ]
+    },
+    "single": {
+     "date": "2026-12-10",
+     "r": "win",
+     "teams": [
+      "HOU"
      ]
     }
    },
