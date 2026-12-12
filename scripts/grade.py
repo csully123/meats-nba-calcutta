@@ -18,6 +18,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+import corrections  # noqa: E402
+sys.path.insert(0, str(ROOT / "scripts"))
 from backup import firebase_config, sign_in, unwrap  # noqa: E402
 
 ODDS_DIR = ROOT / "data" / "odds"
@@ -197,6 +199,8 @@ def main() -> int:
         if not doc:
             continue
         w = {k: unwrap(v) for k, v in (doc.get("fields") or {}).items()}
+        w["id"] = doc.get("name", "").rsplit("/", 1)[-1]
+        corrections.apply([w])  # a bet moved to another name or token by the commissioner settles as corrected
         g = games.get(w.get("eventID"))
         if not g or not g.get("results"):
             continue

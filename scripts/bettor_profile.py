@@ -17,6 +17,9 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import corrections  # noqa: E402
+
 PLAYERS = ["Kev", "Beekie", "Mio", "Sulliver"]
 SETTLED = ("win", "loss", "push", "void")
 STAT_WORDS = re.compile(r" (Points|Rebounds|Assists|3-pointers made|Pts \+ Reb \+ Ast|Pts \+ Reb|Pts \+ Ast|Reb \+ Ast|Steals|Blocks|"
@@ -100,7 +103,7 @@ def load(path: Path, default):
 
 
 def main():
-    wagers = list(load(ROOT / "data" / "backups" / "wagers-latest.json", {}).get("wagers", {}).values())
+    wagers = list(corrections.apply(load(ROOT / "data" / "backups" / "wagers-latest.json", {}).get("wagers", {})).values())
     rosters = {norm(k): v for k, v in load(ROOT / "data" / "rosters.json", {}).get("players", {}).items()}
     for k in load(ROOT / "data" / "rosters.json", {}).get("players", {}):
         ROSTER_BY_NORM.setdefault(norm(k), k)

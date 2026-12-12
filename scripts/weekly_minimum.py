@@ -15,6 +15,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import corrections  # noqa: E402
 ADJ = ROOT / "data" / "adjustments.json"
 ET = ZoneInfo("America/New_York")
 START, RELOAD, MIN_WEEKLY, FOUL_OUT = 200.0, 100.0, 20.0, 6
@@ -90,7 +92,7 @@ def main(argv):
     adjustments = data.setdefault("adjustments", [])
     have = {a.get("id") for a in adjustments}
     cfg = json.loads((ROOT / "data" / "config.json").read_text())
-    wagers = list(json.loads((ROOT / "data" / "backups" / "wagers-latest.json").read_text()).get("wagers", {}).values())
+    wagers = list(corrections.apply(json.loads((ROOT / "data" / "backups" / "wagers-latest.json").read_text()).get("wagers", {})).values())
     added = 0
     for player in cfg["players"]:
         pid = f"min:{player}:{week}"

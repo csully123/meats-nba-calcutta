@@ -1,0 +1,11 @@
+{
+  "about": "Commissioner corrections to stored bets, applied wherever bets are read (the page, the grader, the profile and odds scripts). The Firestore document itself is never edited. Each entry is keyed by the wager id: {player (the name the bet belongs to), boost (the token object, or null for none), note, at}.",
+  "corrections": {
+    "puFtCq3PoRJexitmYneF": {
+      "player": "Sulliver",
+      "boost": {"id": "week:2026-12-07", "label": "1.5x weekly", "mult": 1.5},
+      "note": "Placed under Kev's name by mistake on Dec 11 (Celtics +4.5 alt with Fox over 13.5, 49.35). Moved to Sulliver with his own weekly token; Kev's weekly token restored.",
+      "at": "2026-12-12T16:00:00Z"
+    }
+  }
+}

@@ -19,6 +19,8 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import corrections  # noqa: E402
 PLAYERS = ["Kev", "Beekie", "Mio", "Sulliver"]
 START, RELOAD = 200.0, 100.0
 PEN = [0, .10, .25, .45, .70, .90]
@@ -160,7 +162,7 @@ def simulate(wagers, today, seed=20261028):
 
 
 def main():
-    wagers = list(json.loads((ROOT / "data" / "backups" / "wagers-latest.json").read_text()).get("wagers", {}).values())
+    wagers = list(corrections.apply(json.loads((ROOT / "data" / "backups" / "wagers-latest.json").read_text()).get("wagers", {})).values())
     out = simulate(wagers, datetime.now(timezone.utc).date())
     json.dump(out, sys.stdout, indent=1)
     print()

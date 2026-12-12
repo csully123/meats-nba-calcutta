@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from win_odds import PLAYERS, simulate  # noqa: E402
+import corrections  # noqa: E402
 
 OUT = ROOT / "data" / "win-odds-history.json"
 BACKUPS = ROOT / "data" / "backups"
@@ -32,7 +33,7 @@ def load():
 
 def point_from(path: Path, stamp: datetime):
     data = json.loads(path.read_text())
-    wagers = list((data.get("wagers") or {}).values())
+    wagers = list(corrections.apply(data.get("wagers") or {}).values())
     out = simulate(wagers, stamp.date())
     return {"t": stamp.replace(microsecond=0).isoformat().replace("+00:00", "Z"), "odds": out["odds"],
             "stacks": {p: out["now"][p]["stack"] for p in PLAYERS}}
