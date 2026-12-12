@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-12T01:24:54Z",
- "count": 81,
+ "backedUpAt": "2026-12-12T23:58:23Z",
+ "count": 82,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -1674,7 +1674,7 @@
    "status": "win"
   },
   "KF2LHhQSNEZSc5vTpOnK": {
-   "_updated": "2026-12-11T23:38:30.176807Z",
+   "_updated": "2026-12-12T05:48:34.155461Z",
    "boost": {
     "id": "cupfinal",
     "label": "1.5x Cup final",
@@ -1685,6 +1685,11 @@
    "game": "SAS at BOS",
    "gameDate": "2026-12-11",
    "gameStart": "2026-12-12T01:00:00.000Z",
+   "legResults": [
+    "win",
+    "win",
+    "win"
+   ],
    "legs": [
     {
      "alt": true,
@@ -1738,15 +1743,15 @@
      "team": "BOS"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": 76.3,
+   "payout": 96.3,
    "placedAt": "2026-12-11T23:38:28.603Z",
    "player": "Beekie",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-12T05:48:34Z",
    "stage": "cupfinal",
    "stake": 20,
-   "status": "open"
+   "status": "win"
   },
   "M5eiUOyboicoudexJ6HN": {
    "_updated": "2026-11-25T04:04:25.881699Z",
@@ -2238,7 +2243,7 @@
    "status": "loss"
   },
   "R5YRf6QX2qJuhQXIhI0l": {
-   "_updated": "2026-12-11T21:57:33.925797Z",
+   "_updated": "2026-12-12T05:48:34.314120Z",
    "boost": {
     "id": "cupfinal",
     "label": "1.5x Cup final",
@@ -2249,6 +2254,11 @@
    "game": "SAS at BOS",
    "gameDate": "2026-12-11",
    "gameStart": "2026-12-12T01:00:00.000Z",
+   "legResults": [
+    "loss",
+    "loss",
+    "win"
+   ],
    "legs": [
     {
      "alt": false,
@@ -2302,15 +2312,15 @@
      "team": "SAS"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -37.01,
+   "payout": 0,
    "placedAt": "2026-12-11T21:57:32.657Z",
    "player": "Kev",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-12T05:48:34Z",
    "stage": "cupfinal",
    "stake": 37.01,
-   "status": "open"
+   "status": "loss"
   },
   "RrFZ8BW2rdq3cHKsg8I2": {
    "_updated": "2026-11-01T08:08:08.962430Z",
@@ -2882,7 +2892,7 @@
    "status": "loss"
   },
   "Ui7ECgMf5wgspbfIayy9": {
-   "_updated": "2026-12-11T23:35:21.638756Z",
+   "_updated": "2026-12-12T05:48:34.486350Z",
    "boost": {
     "id": "cupfinal",
     "label": "1.5x Cup final",
@@ -2893,6 +2903,11 @@
    "game": "SAS at BOS",
    "gameDate": "2026-12-11",
    "gameStart": "2026-12-12T01:00:00.000Z",
+   "legResults": [
+    "loss",
+    "win",
+    "loss"
+   ],
    "legs": [
     {
      "alt": true,
@@ -2946,15 +2961,15 @@
      "team": "SAS"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -40,
+   "payout": 0,
    "placedAt": "2026-12-11T23:35:20.410Z",
    "player": "Mio",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-12T05:48:34Z",
    "stage": "cupfinal",
    "stake": 40,
-   "status": "open"
+   "status": "loss"
   },
   "Vb8pouU6UoMQBFvYqiHj": {
    "_updated": "2026-10-31T07:59:22.741961Z",
@@ -4624,7 +4639,7 @@
    "status": "win"
   },
   "puFtCq3PoRJexitmYneF": {
-   "_updated": "2026-12-11T16:13:31.521347Z",
+   "_updated": "2026-12-12T05:48:34.602425Z",
    "boost": {
     "id": "week:2026-12-07",
     "label": "1.5x weekly",
@@ -4635,6 +4650,10 @@
    "game": "SAS at BOS",
    "gameDate": "2026-12-11",
    "gameStart": "2026-12-12T01:00:00.000Z",
+   "legResults": [
+    "win",
+    "loss"
+   ],
    "legs": [
     {
      "alt": true,
@@ -4671,15 +4690,15 @@
      "team": "SAS"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -49.35,
+   "payout": 0,
    "placedAt": "2026-12-11T16:13:30.660Z",
    "player": "Kev",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-12T05:48:34Z",
    "stage": "cupfinal",
    "stake": 49.35,
-   "status": "open"
+   "status": "loss"
   },
   "qRXThnZS8owLCjepqtvS": {
    "_updated": "2026-10-31T07:59:22.881666Z",
@@ -4884,6 +4903,77 @@
    "stage": "regular",
    "stake": 5,
    "status": "loss"
+  },
+  "vXDTRQRACJDgiaTv85DK": {
+   "_updated": "2026-12-12T15:15:57.991914Z",
+   "boost": null,
+   "createdAt": "2026-12-12T15:15:57.915Z",
+   "eventID": "67rtFiLEKnd5cxjsMY6f",
+   "game": "MIL at MEM",
+   "gameDate": "2026-12-12",
+   "gameStart": "2026-12-12T22:00:00.000Z",
+   "legs": [
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "all",
+     "line": 230.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -170,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "short": "Game Under 230.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "CEDRIC_COWARD_1_NBA",
+     "line": 20.5,
+     "name": "Cedric Coward Points",
+     "oddID": "points-CEDRIC_COWARD_1_NBA-game-ou-under",
+     "odds": -185,
+     "opposing": "points-CEDRIC_COWARD_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "CEDRIC_COWARD_1_NBA",
+     "short": "Cedric Coward Points Under 20.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "MEM"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "TYLER_HERRO_1_NBA",
+     "line": 24.5,
+     "name": "Tyler Herro Points",
+     "oddID": "points-TYLER_HERRO_1_NBA-game-ou-under",
+     "odds": -200,
+     "opposing": "points-TYLER_HERRO_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "TYLER_HERRO_1_NBA",
+     "short": "Tyler Herro Points Under 24.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "MIL"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2026-12-12T15:15:55.792Z",
+   "player": "Beekie",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 20,
+   "status": "open"
   }
  }
 }
