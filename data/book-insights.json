@@ -24437,6 +24437,16 @@
    },
    "single": "win"
   },
+  "2026-12-11": {
+   "parlay": "loss",
+   "personal": {
+    "Beekie": "loss",
+    "Kev": "win",
+    "Mio": "win",
+    "Sulliver": "loss"
+   },
+   "single": "loss"
+  },
   "games": {
    "07DHJxFV7qO1nHJkQYvi": {
     "parlay": {
@@ -25336,6 +25346,23 @@
      "r": "loss",
      "teams": [
       "CLE"
+     ]
+    }
+   },
+   "FOiBhOxqdaUqYn9uUQbx": {
+    "parlay": {
+     "date": "2026-12-11",
+     "r": "loss",
+     "teams": [
+      "BOS",
+      "SAS"
+     ]
+    },
+    "single": {
+     "date": "2026-12-11",
+     "r": "loss",
+     "teams": [
+      "SAS"
      ]
     }
    },
