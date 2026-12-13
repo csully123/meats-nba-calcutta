@@ -25222,7 +25222,8 @@
     "Kev": "win",
     "Mio": "win",
     "Sulliver": "loss"
-   }
+   },
+   "single": "win"
   },
   "games": {
    "07DHJxFV7qO1nHJkQYvi": {
@@ -27790,6 +27791,22 @@
      "r": "loss",
      "teams": [
       "DEN"
+     ]
+    }
+   },
+   "dWtvBfaG3BeIM922RhMU": {
+    "parlay": {
+     "date": "2026-12-12",
+     "r": "loss",
+     "teams": [
+      "ATL"
+     ]
+    },
+    "single": {
+     "date": "2026-12-12",
+     "r": "win",
+     "teams": [
+      "ATL"
      ]
     }
    },
