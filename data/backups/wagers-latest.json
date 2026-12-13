@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-12T23:58:23Z",
- "count": 82,
+ "backedUpAt": "2026-12-13T23:43:19Z",
+ "count": 84,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -120,6 +120,68 @@
    "settledAt": "2026-12-08T04:58:32Z",
    "stage": "regular",
    "stake": 30,
+   "status": "loss"
+  },
+  "0SFVqTQvLf3UhhkRpOcm": {
+   "_updated": "2026-12-13T04:20:26.891250Z",
+   "boost": {
+    "id": "week:2026-12-07",
+    "label": "1.5x weekly",
+    "mult": 1.5
+   },
+   "createdAt": "2026-12-13T00:07:30.042Z",
+   "eventID": "fnm009kDBW4gvRMHowxb",
+   "game": "ORL at PHI",
+   "gameDate": "2026-12-12",
+   "gameStart": "2026-12-13T00:30:00.000Z",
+   "legResults": [
+    "loss",
+    "win"
+   ],
+   "legs": [
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "FRANZ_WAGNER_1_NBA",
+     "line": 19.5,
+     "name": "Franz Wagner Points",
+     "oddID": "points-FRANZ_WAGNER_1_NBA-game-ou-over",
+     "odds": -400,
+     "opposing": "points-FRANZ_WAGNER_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "FRANZ_WAGNER_1_NBA",
+     "short": "Franz Wagner Points Over 19.5 (alt)",
+     "side": "over",
+     "stat": "points",
+     "team": "ORL"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "TYRESE_MAXEY_1_NBA",
+     "line": 16.5,
+     "name": "Tyrese Maxey Points",
+     "oddID": "points-TYRESE_MAXEY_1_NBA-game-ou-over",
+     "odds": -650,
+     "opposing": "points-TYRESE_MAXEY_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "TYRESE_MAXEY_1_NBA",
+     "short": "Tyrese Maxey Points Over 16.5 (alt)",
+     "side": "over",
+     "stat": "points",
+     "team": "PHI"
+    }
+   ],
+   "net": -40.1,
+   "payout": 0,
+   "placedAt": "2026-12-13T00:07:28.637Z",
+   "player": "Kev",
+   "series": null,
+   "settledAt": "2026-12-13T04:20:26Z",
+   "stage": "regular",
+   "stake": 40.1,
    "status": "loss"
   },
   "12pIfLipB32m3eLSCj3o": {
@@ -4864,6 +4926,77 @@
    "stake": 50.27,
    "status": "win"
   },
+  "rubvl5sssUVRZFdu2jZm": {
+   "_updated": "2026-12-13T15:21:52.936441Z",
+   "boost": null,
+   "createdAt": "2026-12-13T15:21:52.885Z",
+   "eventID": "er9CGyZ6KO6Us5bF9Ai0",
+   "game": "HOU at CHI",
+   "gameDate": "2026-12-13",
+   "gameStart": "2026-12-13T23:00:00.000Z",
+   "legs": [
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "all",
+     "line": 230.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -166,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "short": "Game Under 230.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "ALPEREN_SENGUN_1_NBA",
+     "line": 24.5,
+     "name": "Alperen Sengun Points",
+     "oddID": "points-ALPEREN_SENGUN_1_NBA-game-ou-under",
+     "odds": -210,
+     "opposing": "points-ALPEREN_SENGUN_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "ALPEREN_SENGUN_1_NBA",
+     "short": "Alperen Sengun Points Under 24.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "HOU"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "MATAS_BUZELIS_1_NBA",
+     "line": 19.5,
+     "name": "Matas Buzelis Points",
+     "oddID": "points-MATAS_BUZELIS_1_NBA-game-ou-under",
+     "odds": -220,
+     "opposing": "points-MATAS_BUZELIS_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "MATAS_BUZELIS_1_NBA",
+     "short": "Matas Buzelis Points Under 19.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "CHI"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2026-12-13T15:21:50.445Z",
+   "player": "Beekie",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 20,
+   "status": "open"
+  },
   "u6hvTLHErrtaSes9gCHD": {
    "_updated": "2026-10-28T08:09:34.037592Z",
    "boost": null,
@@ -4905,13 +5038,18 @@
    "status": "loss"
   },
   "vXDTRQRACJDgiaTv85DK": {
-   "_updated": "2026-12-12T15:15:57.991914Z",
+   "_updated": "2026-12-13T04:20:27.058262Z",
    "boost": null,
    "createdAt": "2026-12-12T15:15:57.915Z",
    "eventID": "67rtFiLEKnd5cxjsMY6f",
    "game": "MIL at MEM",
    "gameDate": "2026-12-12",
    "gameStart": "2026-12-12T22:00:00.000Z",
+   "legResults": [
+    "loss",
+    "loss",
+    "win"
+   ],
    "legs": [
     {
      "alt": true,
@@ -4965,15 +5103,15 @@
      "team": "MIL"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -20,
+   "payout": 0,
    "placedAt": "2026-12-12T15:15:55.792Z",
    "player": "Beekie",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-13T04:20:26Z",
    "stage": "regular",
    "stake": 20,
-   "status": "open"
+   "status": "loss"
   }
  }
 }
