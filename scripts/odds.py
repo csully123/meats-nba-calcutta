@@ -14,6 +14,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -58,8 +60,18 @@ def fetch(params: dict) -> list:
             q["cursor"] = cursor
         req = urllib.request.Request(BASE + "/events/?" + urllib.parse.urlencode(q),
                                      headers={"x-api-key": key, "User-Agent": "meats-nba-calcutta/1.0"})
-        with urllib.request.urlopen(req, timeout=90) as r:
-            d = json.load(r)
+        # The feed answers with a 5xx now and then (a 500 on Dec 8 killed a pre-tip pull); retry before giving up.
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(req, timeout=90) as r:
+                    d = json.load(r)
+                break
+            except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as e:
+                code = getattr(e, "code", None)
+                if attempt == 3 or (code is not None and code < 500 and code != 429):
+                    raise
+                print(f"feed request failed ({e}); retrying in {15 * (attempt + 1)}s", file=sys.stderr)
+                time.sleep(15 * (attempt + 1))
         out.extend(d.get("data") or [])
         cursor = d.get("nextCursor")
         if not cursor:

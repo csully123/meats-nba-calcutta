@@ -3,8 +3,12 @@
   "corrections": {
     "puFtCq3PoRJexitmYneF": {
       "player": "Sulliver",
-      "boost": {"id": "week:2026-12-07", "label": "1.5x weekly", "mult": 1.5},
-      "note": "Placed under Kev's name by mistake on Dec 11 (Celtics +4.5 alt with Fox over 13.5, 49.35). Moved to Sulliver with his own weekly token; Kev's weekly token restored.",
+      "boost": {
+        "id": "week:2026-12-07",
+        "label": "1.5x weekly",
+        "mult": 1.5
+      },
+      "note": "Placed under Kev's name by mistake on Dec 11 (Celtics +4.5 alt with Fox over 13.5, 49.35). Moved to Sulliver with his own weekly token; Kev's weekly token restored; loss capped at Sulliver's own 25% max (16.07) by the matching adjustment.",
       "at": "2026-12-12T16:00:00Z"
     }
   }
