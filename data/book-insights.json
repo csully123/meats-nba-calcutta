@@ -27169,10 +27169,14 @@
    "single": "win"
   },
   "2026-12-15": {
+   "parlay": "win",
    "personal": {
+    "Beekie": "loss",
     "Kev": "win",
+    "Mio": "loss",
     "Sulliver": "win"
-   }
+   },
+   "single": "win"
   },
   "games": {
    "07DHJxFV7qO1nHJkQYvi": {
@@ -29744,6 +29748,23 @@
      "r": "win",
      "teams": [
       "DET"
+     ]
+    }
+   },
+   "aRJY74u7FYGOKZPlpkG1": {
+    "parlay": {
+     "date": "2026-12-15",
+     "r": "win",
+     "teams": [
+      "DEN",
+      "POR"
+     ]
+    },
+    "single": {
+     "date": "2026-12-15",
+     "r": "win",
+     "teams": [
+      "POR"
      ]
     }
    },
