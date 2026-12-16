@@ -1,155 +1,6 @@
 {
- "updated": "2026-12-15T08:59:03+00:00",
+ "updated": "2026-12-16T05:17:02+00:00",
  "days": {
-  "2026-12-15": {
-   "401910115": {
-    "matchup": "SAS at CLE",
-    "tipET": "8:00 PM ET",
-    "away": {
-     "team": "SAS",
-     "site": "away",
-     "tipLocal": "8:00 pm",
-     "altitude": null,
-     "gamesIn4Nights": 2,
-     "gamesIn6Nights": 3,
-     "gamesIn7Nights": 3,
-     "restDays": 1,
-     "lastGame": {
-      "opp": "LAC",
-      "where": "home",
-      "result": "W 111-106",
-      "margin": 5,
-      "overtime": true
-     },
-     "lastGameDate": "2026-12-13",
-     "tzShiftSinceLast": 1.0,
-     "streak": {
-      "kind": "roadTrip",
-      "game": 1,
-      "of": 2
-     },
-     "nextGame": {
-      "date": "2026-12-16",
-      "opp": "TOR",
-      "where": "away",
-      "daysUntil": 1
-     },
-     "notes": [
-      "SAS went to overtime last game",
-      "SAS first leg of a back-to-back (plays in Toronto tomorrow)"
-     ]
-    },
-    "home": {
-     "team": "CLE",
-     "site": "home",
-     "tipLocal": "8:00 pm",
-     "altitude": null,
-     "gamesIn4Nights": 2,
-     "gamesIn6Nights": 3,
-     "gamesIn7Nights": 3,
-     "restDays": 2,
-     "lastGame": {
-      "opp": "GSW",
-      "where": "home",
-      "result": "L 106-116",
-      "margin": -10,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-12",
-     "streak": {
-      "kind": "homestand",
-      "game": 2,
-      "of": 2
-     },
-     "nextGame": {
-      "date": "2026-12-16",
-      "opp": "ORL",
-      "where": "away",
-      "daysUntil": 1
-     },
-     "notes": [
-      "CLE first leg of a back-to-back (plays in Orlando tomorrow)"
-     ]
-    },
-    "notes": [
-     "Rest edge CLE: 2 days off vs 1 for SAS",
-     "SAS went to overtime last game",
-     "SAS first leg of a back-to-back (plays in Toronto tomorrow)",
-     "CLE first leg of a back-to-back (plays in Orlando tomorrow)"
-    ]
-   },
-   "401910116": {
-    "matchup": "DEN at POR",
-    "tipET": "11:00 PM ET",
-    "away": {
-     "team": "DEN",
-     "site": "away",
-     "tipLocal": "8:00 pm",
-     "altitude": null,
-     "gamesIn4Nights": 2,
-     "gamesIn6Nights": 3,
-     "gamesIn7Nights": 3,
-     "restDays": 2,
-     "lastGame": {
-      "opp": "UTA",
-      "where": "away",
-      "result": "W 137-123",
-      "margin": 14,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-12",
-     "tzShiftSinceLast": -1.0,
-     "streak": {
-      "kind": "roadTrip",
-      "game": 3,
-      "of": 3
-     },
-     "nextGame": {
-      "date": "2026-12-17",
-      "opp": "ATL",
-      "where": "home",
-      "daysUntil": 2
-     },
-     "notes": [
-      "DEN last game of a 3-game road trip"
-     ]
-    },
-    "home": {
-     "team": "POR",
-     "site": "home",
-     "tipLocal": "8:00 pm",
-     "altitude": null,
-     "gamesIn4Nights": 2,
-     "gamesIn6Nights": 3,
-     "gamesIn7Nights": 3,
-     "restDays": 2,
-     "lastGame": {
-      "opp": "ATL",
-      "where": "home",
-      "result": "L 114-121",
-      "margin": -7,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-12",
-     "streak": {
-      "kind": "homestand",
-      "game": 2,
-      "of": 2
-     },
-     "nextGame": {
-      "date": "2026-12-17",
-      "opp": "IND",
-      "where": "away",
-      "daysUntil": 2
-     },
-     "notes": []
-    },
-    "notes": [
-     "Even rest: both teams 2 days off",
-     "DEN last game of a 3-game road trip"
-    ]
-   }
-  },
   "2026-12-16": {
    "401910117": {
     "matchup": "WAS at BOS",
@@ -163,6 +14,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "BOS",
+      "where": "away",
+      "result": "L 103-134",
+      "margin": -31,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "streak": {
       "kind": "roadTrip",
@@ -186,6 +44,13 @@
      "gamesIn6Nights": 4,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "WAS",
+      "where": "home",
+      "result": "W 134-103",
+      "margin": 31,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "streak": {
       "kind": "homestand",
@@ -255,6 +120,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "TOR",
+      "where": "home",
+      "result": "W 110-99",
+      "margin": 11,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "streak": {
       "kind": "homestand",
@@ -287,6 +159,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "ATL",
+      "where": "home",
+      "result": "W 124-106",
+      "margin": 18,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "tzShiftSinceLast": 2.0,
      "streak": {
@@ -314,6 +193,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "BKN",
+      "where": "home",
+      "result": "L 106-108",
+      "margin": -2,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "streak": {
       "kind": "homestand",
@@ -349,6 +235,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "MEM",
+      "where": "away",
+      "result": "L 129-135",
+      "margin": -6,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "tzShiftSinceLast": 1.0,
      "streak": {
@@ -451,6 +344,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "PHI",
+      "where": "home",
+      "result": "W 133-101",
+      "margin": 32,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "streak": {
       "kind": "homestand",
@@ -482,6 +382,13 @@
      "gamesIn6Nights": 2,
      "gamesIn7Nights": 3,
      "restDays": 1,
+     "lastGame": {
+      "opp": "MIL",
+      "where": "home",
+      "result": "W 119-104",
+      "margin": 15,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "tzShiftSinceLast": 1.0,
      "streak": {
@@ -508,6 +415,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "DET",
+      "where": "away",
+      "result": "W 108-106",
+      "margin": 2,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "tzShiftSinceLast": 0.0,
      "streak": {
@@ -580,6 +494,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "CHA",
+      "where": "away",
+      "result": "L 99-110",
+      "margin": -11,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "tzShiftSinceLast": 0.0,
      "streak": {
@@ -619,6 +540,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "MIN",
+      "where": "home",
+      "result": "L 115-119",
+      "margin": -4,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "tzShiftSinceLast": 1.0,
      "streak": {
@@ -645,6 +573,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "MIA",
+      "where": "home",
+      "result": "L 120-125",
+      "margin": -5,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "streak": {
       "kind": "homestand",
@@ -679,6 +614,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "CHI",
+      "where": "away",
+      "result": "W 125-120",
+      "margin": 5,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "tzShiftSinceLast": 0.0,
      "streak": {
@@ -703,6 +645,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 3,
      "restDays": 1,
+     "lastGame": {
+      "opp": "GSW",
+      "where": "home",
+      "result": "W 135-129",
+      "margin": 6,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "streak": {
       "kind": "homestand",
@@ -733,6 +682,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "HOU",
+      "where": "away",
+      "result": "W 113-107",
+      "margin": 6,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "tzShiftSinceLast": 0.0,
      "streak": {
@@ -759,6 +715,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "LAL",
+      "where": "away",
+      "result": "L 103-111",
+      "margin": -8,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "tzShiftSinceLast": 2.0,
      "streak": {
@@ -869,6 +832,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "DAL",
+      "where": "away",
+      "result": "L 104-119",
+      "margin": -15,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "tzShiftSinceLast": 0.0,
      "streak": {
@@ -895,6 +865,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "NYK",
+      "where": "home",
+      "result": "L 107-113",
+      "margin": -6,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "streak": {
       "kind": "homestand",
@@ -929,6 +906,13 @@
      "gamesIn6Nights": 2,
      "gamesIn7Nights": 3,
      "restDays": 1,
+     "lastGame": {
+      "opp": "NOP",
+      "where": "home",
+      "result": "W 111-103",
+      "margin": 8,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "tzShiftSinceLast": 2.0,
      "streak": {
@@ -956,6 +940,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 1,
+     "lastGame": {
+      "opp": "UTA",
+      "where": "away",
+      "result": "W 119-115",
+      "margin": 4,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-14",
      "tzShiftSinceLast": 1.0,
      "streak": {
@@ -978,6 +969,217 @@
      "LAL crossed 2 time zones eastward since its last game",
      "LAL game 1 of a 3-game road trip",
      "MIN first game home after a 3-game road trip"
+    ]
+   }
+  },
+  "2026-12-17": {
+   "401910130": {
+    "matchup": "POR at IND",
+    "tipET": "7:00 PM ET",
+    "away": {
+     "team": "POR",
+     "site": "away",
+     "tipLocal": "7:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 2,
+     "gamesIn6Nights": 3,
+     "gamesIn7Nights": 3,
+     "restDays": 1,
+     "lastGameDate": "2026-12-15",
+     "tzShiftSinceLast": 3.0,
+     "streak": {
+      "kind": "roadTrip",
+      "game": 1,
+      "of": 3
+     },
+     "nextGame": {
+      "date": "2026-12-19",
+      "opp": "CHA",
+      "where": "away",
+      "daysUntil": 2
+     },
+     "notes": [
+      "POR crossed 3 time zones eastward since its last game",
+      "POR game 1 of a 3-game road trip"
+     ]
+    },
+    "home": {
+     "team": "IND",
+     "site": "home",
+     "tipLocal": "7:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 2,
+     "gamesIn6Nights": 3,
+     "gamesIn7Nights": 3,
+     "restDays": 0,
+     "lastGameDate": "2026-12-16",
+     "backToBack": true,
+     "streak": {
+      "kind": "homestand",
+      "game": 3,
+      "of": 3
+     },
+     "nextGame": {
+      "date": "2026-12-20",
+      "opp": "LAC",
+      "where": "away",
+      "daysUntil": 3
+     },
+     "notes": [
+      "IND on a back-to-back with no travel (played at home last night)"
+     ]
+    },
+    "notes": [
+     "Rest edge POR: 1 day off vs 0 for IND (IND on a back-to-back)",
+     "POR crossed 3 time zones eastward since its last game",
+     "POR game 1 of a 3-game road trip",
+     "IND on a back-to-back with no travel (played at home last night)"
+    ]
+   },
+   "401910131": {
+    "matchup": "DAL at PHI",
+    "tipET": "7:00 PM ET",
+    "away": {
+     "team": "DAL",
+     "site": "away",
+     "tipLocal": "7:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 3,
+     "gamesIn6Nights": 3,
+     "gamesIn7Nights": 3,
+     "restDays": 0,
+     "lastGameDate": "2026-12-16",
+     "backToBack": true,
+     "travel": {
+      "from": "Brooklyn",
+      "to": "Philadelphia",
+      "miles": 83,
+      "estLanding": "1:00 am",
+      "estHotel": "1:45 am",
+      "tzShift": 0.0
+     },
+     "tzShiftSinceLast": 0.0,
+     "streak": {
+      "kind": "roadTrip",
+      "game": 2,
+      "of": 2
+     },
+     "nextGame": {
+      "date": "2026-12-19",
+      "opp": "CHI",
+      "where": "home",
+      "daysUntil": 2
+     },
+     "notes": [
+      "DAL on a back-to-back: played in Brooklyn last night, flew 83 miles and landed in Philadelphia around 1:00 am; estimate, check the news for delays",
+      "DAL playing its 3rd game in 4 nights"
+     ]
+    },
+    "home": {
+     "team": "PHI",
+     "site": "home",
+     "tipLocal": "7:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 2,
+     "gamesIn6Nights": 3,
+     "gamesIn7Nights": 3,
+     "restDays": 2,
+     "lastGame": {
+      "opp": "ORL",
+      "where": "away",
+      "result": "L 101-133",
+      "margin": -32,
+      "overtime": false
+     },
+     "lastGameDate": "2026-12-14",
+     "tzShiftSinceLast": 0.0,
+     "streak": {
+      "kind": "homestand",
+      "game": 1,
+      "of": 1
+     },
+     "nextGame": {
+      "date": "2026-12-21",
+      "opp": "CHA",
+      "where": "away",
+      "daysUntil": 4
+     },
+     "notes": []
+    },
+    "notes": [
+     "Rest edge PHI: 2 days off vs 0 for DAL (DAL on a back-to-back)",
+     "DAL on a back-to-back: played in Brooklyn last night, flew 83 miles and landed in Philadelphia around 1:00 am; estimate, check the news for delays",
+     "DAL playing its 3rd game in 4 nights"
+    ]
+   },
+   "401910132": {
+    "matchup": "ATL at DEN",
+    "tipET": "9:00 PM ET",
+    "away": {
+     "team": "ATL",
+     "site": "away",
+     "tipLocal": "7:00 pm",
+     "altitude": 5280,
+     "gamesIn4Nights": 2,
+     "gamesIn6Nights": 3,
+     "gamesIn7Nights": 3,
+     "restDays": 2,
+     "lastGame": {
+      "opp": "PHX",
+      "where": "away",
+      "result": "L 106-124",
+      "margin": -18,
+      "overtime": false
+     },
+     "lastGameDate": "2026-12-14",
+     "tzShiftSinceLast": 0.0,
+     "streak": {
+      "kind": "roadTrip",
+      "game": 3,
+      "of": 3
+     },
+     "nextGame": {
+      "date": "2026-12-19",
+      "opp": "ORL",
+      "where": "home",
+      "daysUntil": 2
+     },
+     "notes": [
+      "ATL last game of a 3-game road trip",
+      "ATL playing at altitude in Denver (5280 ft)"
+     ]
+    },
+    "home": {
+     "team": "DEN",
+     "site": "home",
+     "tipLocal": "7:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 2,
+     "gamesIn6Nights": 3,
+     "gamesIn7Nights": 3,
+     "restDays": 1,
+     "lastGameDate": "2026-12-15",
+     "tzShiftSinceLast": 1.0,
+     "streak": {
+      "kind": "homestand",
+      "game": 1,
+      "of": 2
+     },
+     "nextGame": {
+      "date": "2026-12-19",
+      "opp": "LAL",
+      "where": "home",
+      "daysUntil": 2
+     },
+     "notes": [
+      "DEN first game home after a 3-game road trip"
+     ]
+    },
+    "notes": [
+     "Rest edge ATL: 2 days off vs 1 for DEN",
+     "ATL last game of a 3-game road trip",
+     "ATL playing at altitude in Denver (5280 ft)",
+     "DEN first game home after a 3-game road trip"
     ]
    }
   }
