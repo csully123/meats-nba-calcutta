@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-15T04:57:17Z",
- "count": 88,
+ "backedUpAt": "2026-12-16T03:39:44Z",
+ "count": 89,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -2074,13 +2074,16 @@
    "status": "win"
   },
   "MyWo98Q3UeE9ypZwxZMJ": {
-   "_updated": "2026-12-15T01:17:59.724290Z",
+   "_updated": "2026-12-15T10:00:26.270934Z",
    "boost": null,
    "createdAt": "2026-12-15T01:17:59.640Z",
    "eventID": "m9D9lLuZIxhpciVeeNh1",
    "game": "NYK at HOU",
    "gameDate": "2026-12-14",
    "gameStart": "2026-12-15T01:30:00.000Z",
+   "legResults": [
+    "loss"
+   ],
    "legs": [
     {
      "alt": true,
@@ -2100,15 +2103,15 @@
      "team": "HOU"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -31.7,
+   "payout": 0,
    "placedAt": "2026-12-15T01:17:57.710Z",
    "player": "Kev",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-15T10:00:26Z",
    "stage": "regular",
    "stake": 31.7,
-   "status": "open"
+   "status": "loss"
   },
   "NpIoN9aeXf9BmZPZfNBY": {
    "_updated": "2026-11-11T08:24:19.388709Z",
@@ -3191,7 +3194,7 @@
    "status": "win"
   },
   "We4wHOVMio8uDKnN4XYR": {
-   "_updated": "2026-12-14T16:29:29.946594Z",
+   "_updated": "2026-12-15T10:00:26.412809Z",
    "boost": {
     "id": "week:2026-12-14",
     "label": "1.5x weekly",
@@ -3202,6 +3205,11 @@
    "game": "BKN at DET",
    "gameDate": "2026-12-14",
    "gameStart": "2026-12-15T00:00:00.000Z",
+   "legResults": [
+    "win",
+    "loss",
+    "win"
+   ],
    "legs": [
     {
      "alt": true,
@@ -3255,15 +3263,15 @@
      "team": "DET"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -20,
+   "payout": 0,
    "placedAt": "2026-12-14T16:29:27.941Z",
    "player": "Beekie",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-15T10:00:26Z",
    "stage": "regular",
    "stake": 20,
-   "status": "open"
+   "status": "loss"
   },
   "XCKnFxDU3vvhylispaW2": {
    "_updated": "2026-10-30T00:15:22.623336Z",
@@ -3548,6 +3556,77 @@
    "stage": "regular",
    "stake": 30,
    "status": "win"
+  },
+  "ZT5rhGAdJcbSsouWnVWJ": {
+   "_updated": "2026-12-15T23:22:10.948336Z",
+   "boost": null,
+   "createdAt": "2026-12-15T23:22:10.854Z",
+   "eventID": "8ZVlLYMpdvvIupWmKLBz",
+   "game": "SAS at CLE",
+   "gameDate": "2026-12-15",
+   "gameStart": "2026-12-16T01:00:00.000Z",
+   "legs": [
+    {
+     "alt": true,
+     "betType": "sp",
+     "book": "fanduel",
+     "entity": "away",
+     "line": -19.5,
+     "name": "Spread",
+     "oddID": "points-away-game-sp-away",
+     "odds": 540,
+     "opposing": "points-home-game-sp-home",
+     "period": "game",
+     "player": null,
+     "short": "SAS -19.5 (alt)",
+     "side": "away",
+     "stat": "points",
+     "team": "SAS"
+    },
+    {
+     "alt": false,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "JAMES_HARDEN_1_NBA",
+     "line": 17.5,
+     "name": "James Harden Points",
+     "oddID": "points-JAMES_HARDEN_1_NBA-game-ou-under",
+     "odds": -108,
+     "opposing": "points-JAMES_HARDEN_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "JAMES_HARDEN_1_NBA",
+     "short": "James Harden Points Under 17.5",
+     "side": "under",
+     "stat": "points",
+     "team": "CLE"
+    },
+    {
+     "alt": false,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "DONOVAN_MITCHELL_1_NBA",
+     "line": 25.5,
+     "name": "Donovan Mitchell Points",
+     "oddID": "points-DONOVAN_MITCHELL_1_NBA-game-ou-under",
+     "odds": -118,
+     "opposing": "points-DONOVAN_MITCHELL_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "DONOVAN_MITCHELL_1_NBA",
+     "short": "Donovan Mitchell Points Under 25.5",
+     "side": "under",
+     "stat": "points",
+     "team": "CLE"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2026-12-15T23:22:09.508Z",
+   "player": "Mio",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 5,
+   "status": "open"
   },
   "ZfvY2132yjQsYw2Bd0K1": {
    "_updated": "2026-12-02T10:46:27.307126Z",
@@ -4933,7 +5012,7 @@
    "status": "win"
   },
   "qcHZCOCDE6AopomuPFgK": {
-   "_updated": "2026-12-15T01:11:43.852127Z",
+   "_updated": "2026-12-15T10:00:26.582446Z",
    "boost": {
     "id": "week:2026-12-14",
     "label": "1.5x weekly",
@@ -4944,6 +5023,10 @@
    "game": "NYK at HOU",
    "gameDate": "2026-12-14",
    "gameStart": "2026-12-15T01:30:00.000Z",
+   "legResults": [
+    "win",
+    "win"
+   ],
    "legs": [
     {
      "alt": true,
@@ -4980,15 +5063,15 @@
      "team": "NYK"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": 22.45,
+   "payout": 47.45,
    "placedAt": "2026-12-15T01:11:42.490Z",
    "player": "Mio",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-15T10:00:26Z",
    "stage": "regular",
    "stake": 25,
-   "status": "open"
+   "status": "win"
   },
   "qpb1CaOlvjp9n4PVobdX": {
    "_updated": "2026-11-17T08:27:25.441305Z",
