@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:17:02+00:00",
+ "updated": "2026-12-16T13:43:03+00:00",
  "days": {
   "2026-12-16": {
    "401910117": {
@@ -55,7 +55,7 @@
      "streak": {
       "kind": "homestand",
       "game": 2,
-      "of": 4
+      "of": 5
      },
      "nextGame": {
       "date": "2026-12-18",
@@ -309,6 +309,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 0,
+     "lastGame": {
+      "opp": "SAS",
+      "where": "home",
+      "result": "L 113-117",
+      "margin": -4,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-15",
      "backToBack": true,
      "travel": {
@@ -427,7 +434,7 @@
      "streak": {
       "kind": "homestand",
       "game": 1,
-      "of": 4
+      "of": 5
      },
      "nextGame": {
       "date": "2026-12-18",
@@ -457,6 +464,13 @@
      "gamesIn6Nights": 4,
      "gamesIn7Nights": 4,
      "restDays": 0,
+     "lastGame": {
+      "opp": "CLE",
+      "where": "away",
+      "result": "W 117-113",
+      "margin": 4,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-15",
      "backToBack": true,
      "travel": {
@@ -552,7 +566,7 @@
      "streak": {
       "kind": "roadTrip",
       "game": 1,
-      "of": 3
+      "of": 4
      },
      "nextGame": {
       "date": "2026-12-18",
@@ -561,7 +575,7 @@
       "daysUntil": 2
      },
      "notes": [
-      "UTA game 1 of a 3-game road trip"
+      "UTA game 1 of a 4-game road trip"
      ]
     },
     "home": {
@@ -598,7 +612,7 @@
     },
     "notes": [
      "Even rest: both teams 1 day off",
-     "UTA game 1 of a 3-game road trip",
+     "UTA game 1 of a 4-game road trip",
      "CHI playing its 3rd game in 4 nights"
     ]
    },
@@ -727,7 +741,7 @@
      "streak": {
       "kind": "homestand",
       "game": 1,
-      "of": 4
+      "of": 5
      },
      "nextGame": {
       "date": "2026-12-18",
@@ -985,12 +999,19 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 3,
      "restDays": 1,
+     "lastGame": {
+      "opp": "DEN",
+      "where": "home",
+      "result": "L 111-120",
+      "margin": -9,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-15",
      "tzShiftSinceLast": 3.0,
      "streak": {
       "kind": "roadTrip",
       "game": 1,
-      "of": 3
+      "of": 4
      },
      "nextGame": {
       "date": "2026-12-19",
@@ -1000,7 +1021,7 @@
      },
      "notes": [
       "POR crossed 3 time zones eastward since its last game",
-      "POR game 1 of a 3-game road trip"
+      "POR game 1 of a 4-game road trip"
      ]
     },
     "home": {
@@ -1032,7 +1053,7 @@
     "notes": [
      "Rest edge POR: 1 day off vs 0 for IND (IND on a back-to-back)",
      "POR crossed 3 time zones eastward since its last game",
-     "POR game 1 of a 3-game road trip",
+     "POR game 1 of a 4-game road trip",
      "IND on a back-to-back with no travel (played at home last night)"
     ]
    },
@@ -1158,6 +1179,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 3,
      "restDays": 1,
+     "lastGame": {
+      "opp": "POR",
+      "where": "away",
+      "result": "W 120-111",
+      "margin": 9,
+      "overtime": false
+     },
      "lastGameDate": "2026-12-15",
      "tzShiftSinceLast": 1.0,
      "streak": {
