@@ -1,5 +1,5 @@
 {
- "backedUpAt": "2026-12-16T03:39:44Z",
+ "backedUpAt": "2026-12-16T18:52:10Z",
  "count": 89,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
@@ -3558,13 +3558,18 @@
    "status": "win"
   },
   "ZT5rhGAdJcbSsouWnVWJ": {
-   "_updated": "2026-12-15T23:22:10.948336Z",
+   "_updated": "2026-12-16T05:53:54.551677Z",
    "boost": null,
    "createdAt": "2026-12-15T23:22:10.854Z",
    "eventID": "8ZVlLYMpdvvIupWmKLBz",
    "game": "SAS at CLE",
    "gameDate": "2026-12-15",
    "gameStart": "2026-12-16T01:00:00.000Z",
+   "legResults": [
+    "loss",
+    "loss",
+    "win"
+   ],
    "legs": [
     {
      "alt": true,
@@ -3618,15 +3623,15 @@
      "team": "CLE"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -5,
+   "payout": 0,
    "placedAt": "2026-12-15T23:22:09.508Z",
    "player": "Mio",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-16T05:53:54Z",
    "stage": "regular",
    "stake": 5,
-   "status": "open"
+   "status": "loss"
   },
   "ZfvY2132yjQsYw2Bd0K1": {
    "_updated": "2026-12-02T10:46:27.307126Z",
