@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-16T18:52:10Z",
- "count": 89,
+ "backedUpAt": "2026-12-17T15:00:34Z",
+ "count": 90,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -1162,6 +1162,64 @@
    "settledAt": "2026-11-30T07:57:43Z",
    "stage": "regular",
    "stake": 28.1,
+   "status": "loss"
+  },
+  "CLSGX4MG9uIUiNDirB9U": {
+   "_updated": "2026-12-17T05:39:45.821003Z",
+   "boost": null,
+   "createdAt": "2026-12-16T19:52:24.020Z",
+   "eventID": "MKHRDmPWoMFLS7IIOEBv",
+   "game": "CLE at ORL",
+   "gameDate": "2026-12-16",
+   "gameStart": "2026-12-17T00:00:00.000Z",
+   "legResults": [
+    "loss",
+    "loss"
+   ],
+   "legs": [
+    {
+     "alt": true,
+     "betType": "sp",
+     "book": "fanduel",
+     "entity": "home",
+     "line": -3.5,
+     "name": "Spread",
+     "oddID": "points-home-game-sp-home",
+     "odds": -122,
+     "opposing": "points-away-game-sp-away",
+     "period": "game",
+     "player": null,
+     "short": "ORL -3.5 (alt)",
+     "side": "home",
+     "stat": "points",
+     "team": "ORL"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "away",
+     "line": 108.5,
+     "name": "Total",
+     "oddID": "points-away-game-ou-under",
+     "odds": -128,
+     "opposing": "points-away-game-ou-over",
+     "period": "game",
+     "player": null,
+     "short": "CLE Under 108.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "CLE"
+    }
+   ],
+   "net": -20,
+   "payout": 0,
+   "placedAt": "2026-12-16T19:52:23.319Z",
+   "player": "Mio",
+   "series": null,
+   "settledAt": "2026-12-17T05:39:45Z",
+   "stage": "regular",
+   "stake": 20,
    "status": "loss"
   },
   "EhDun7mY9NyggHX8znj4": {
