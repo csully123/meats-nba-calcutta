@@ -4125,6 +4125,103 @@
     "updated": "2026-12-16T13:54:20Z",
     "why": "This line was built for a Spurs team with more guards. De'Aaron Fox is out for weeks and Dylan Harper has missed two straight, and in the four games we have logged without both, Castle has gone for 47, 35, 29 and 43 points, rebounds and assists. Last night it was 23 points and 14 assists in 36 minutes. Toronto ranks 30th in opponent effective shooting. The back-to-back is a real cost, but if Wembanyama rests, Castle's share of the offense only grows."
    }
+  },
+  "2026-12-17": {
+   "parlay": {
+    "eventID": "K2o8Ac9hsSJ9WYzbIWoF",
+    "legs": [
+     {
+      "label": "Mavericks +7.5",
+      "line": 7.5,
+      "oddID": "points-away-game-sp-away",
+      "odds": -106
+     },
+     {
+      "label": "Flagg over 7.5 assists",
+      "line": 7.5,
+      "oddID": "assists-C_FLAGG_1_NBA-game-ou-over",
+      "odds": -138
+     }
+    ],
+    "price": 235,
+    "why": "The script is Flagg dragging a tired team into a close fourth quarter. He has put up eight or more assists in six of his last seven, including 10, 11 and 13 in the last three, and Irving's knee leaves the ball in his hands. He is also one 30-point game from LeBron's teenage record with LeBron in the building, so he will draw a crowd and pass out of it. Philadelphia has a minus 1.7 net rating, too thin to lay 7.5 with."
+   },
+   "personal": {
+    "Beekie": {
+     "eventID": "K2o8Ac9hsSJ9WYzbIWoF",
+     "legs": [
+      {
+       "label": "Edgecombe under 14.5 points (alt)",
+       "line": 14.5,
+       "oddID": "points-VJ_EDGECOMBE_1_NBA-game-ou-under",
+       "odds": -215
+      },
+      {
+       "label": "LeBron under 17.5 points (alt)",
+       "line": 17.5,
+       "oddID": "points-LEBRON_JAMES_1_NBA-game-ou-under",
+       "odds": -160
+      }
+     ],
+     "price": 138,
+     "why": "Two points unders, both bought safer, and no game total, since your totals are 9-14 while your props are 27-19. Edgecombe has scored 7, 9 and 5 in his last three and LeBron 12, 16 and 14, and Jaylen Brown may be back to take shots from both. The price lands in the +131 to +300 band, where all seven of your wins live."
+    },
+    "Kev": {
+     "eventID": "K2o8Ac9hsSJ9WYzbIWoF",
+     "legs": [
+      {
+       "label": "Flagg over 39.5 PRA (alt)",
+       "line": 39.5,
+       "oddID": "points+rebounds+assists-C_FLAGG_1_NBA-game-ou-over",
+       "odds": -184
+      }
+     ],
+     "price": -184,
+     "why": "A forward's over, as a single, with a safer number: that is your best lane. Your singles are 11-6 and your prop legs, all overs, are 8-5. Flagg has cleared 39.5 points, rebounds and assists in five straight, with 53 and 55 in the last two, and Irving's knee keeps the ball with him. The tired legs are why you buy down from 42.5."
+    },
+    "Mio": {
+     "eventID": "q2GRl2dc09gS1unAb8sF",
+     "legs": [
+      {
+       "label": "Pacers +7.5 (alt)",
+       "line": 7.5,
+       "oddID": "points-home-game-sp-home",
+       "odds": -245
+      },
+      {
+       "label": "Siakam over 24.5 PRA (alt)",
+       "line": 24.5,
+       "oddID": "points+rebounds+assists-PASCAL_SIAKAM_1_NBA-game-ou-over",
+       "odds": -400
+      }
+     ],
+     "price": -132,
+     "why": "Your formula to the letter: an underdog with extra points plus a forward's PRA over, both bought down. Your dog sides are 13-0. Siakam has cleared 24.5 in 13 of the 17 games we have logged without Haliburton, who is out tonight, and Portland has lost four straight. The price sits in the -199 to -131 range, where you are 18-3."
+    },
+    "Sulliver": {
+     "eventID": "K2o8Ac9hsSJ9WYzbIWoF",
+     "legs": [
+      {
+       "label": "Mavericks +7.5",
+       "line": 7.5,
+       "oddID": "points-away-game-sp-away",
+       "odds": -106
+      }
+     ],
+     "price": -106,
+     "why": "You like riding stars, but star overs have gone 2-7 for you, so back Cooper Flagg through the spread instead. Spreads are your one break-even market at 3-3, and near even money is the only price range where you have won. Flagg has 35 points in each of his last two, Dallas has won three straight, and Philadelphia has dropped four in a row."
+    }
+   },
+   "single": {
+    "eventID": "q2GRl2dc09gS1unAb8sF",
+    "label": "Pacers +1.5",
+    "line": 1.5,
+    "oddID": "points-home-game-sp-home",
+    "odds": -104,
+    "team": "IND",
+    "why": "This is a home underdog getting points from a team in free fall. Portland is 0-4 without Jrue Holiday, losing by an average of 16, and he is doubtful with Lillard and Sharpe already out. Indiana has won five of six and owns a 120.0 offensive rating over its last three, against 105.8 for the Blazers. Everyone sees the back-to-back and Haliburton's hamstring, but the Pacers did not travel, no starter topped 29 minutes, and they beat Detroit by 14 without him on Sunday."
+   },
+   "updated": "2026-12-17T13:48:06Z"
   }
  },
  "games": {
@@ -11629,6 +11726,79 @@
    },
    "updated": "2026-11-22T13:50:32Z"
   },
+  "IvxaRnwu2FlCmiOlgJgB": {
+   "angles": [
+    "DEN 25th in defensive rating",
+    "ATL last game of road trip, altitude",
+    "Both top-10 pace, lean over",
+    "Gordon traded, DEN frontcourt in flux",
+    "Jalen Johnson out, Okongwu usage up"
+   ],
+   "away": "ATL",
+   "blurb": "Atlanta (15-10) lost 124-106 in Phoenix on Monday and finishes a three-game trip at altitude. Denver (14-10) is home after winning 137-123 in Utah and 120-111 in Portland, then traded Aaron Gordon to the Clippers on Wednesday for Rui Hachimura, Derrick Jones Jr. and Kris Dunn, per ESPN. Nikola Jokic was ejected in Portland, and I found no league ruling yet. Denver scores like a contender, sixth in offensive rating, but defends at 25th. Atlanta is fourth in pace. Nuggets -4.5 and 233.5 imply about 119-114, and the factors lean toward points.",
+   "date": "2026-12-17",
+   "home": "DEN",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "A left ankle sprain takes away Atlanta's do-everything forward and opens shots for Okongwu and Flemings.",
+     "player": "Jalen Johnson",
+     "stats": "19.6 pts, 8.6 reb, 6.2 ast this season",
+     "status": "Out",
+     "team": "ATL"
+    },
+    {
+     "impact": "High",
+     "note": "A left calf strain has sidelined him since mid-November and removes a secondary scorer.",
+     "player": "CJ McCollum",
+     "stats": "14.2 pts, 4.0 ast this season",
+     "status": "Out",
+     "team": "ATL"
+    },
+    {
+     "impact": "Medium",
+     "note": "He is still working back from a fractured left foot, so the frontcourt is short.",
+     "player": "Mouhamed Gueye",
+     "status": "Out",
+     "team": "ATL"
+    },
+    {
+     "impact": "Low",
+     "note": "A left thumb sprain removes a reserve forward.",
+     "player": "Spencer Jones",
+     "stats": "17.7 min this season",
+     "status": "Out",
+     "team": "DEN"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Okongwu over 15.5 points",
+      "line": 15.5,
+      "oddID": "points-ONYEKA_OKONGWU_1_NBA-game-ou-over",
+      "odds": -108
+     },
+     {
+      "label": "Over 229.5 (alt)",
+      "line": 229.5,
+      "oddID": "points-all-game-ou-over",
+      "odds": -164
+     }
+    ],
+    "price": 210,
+    "why": "Denver's last three games landed on 259, 260 and 231, and its games average 233.7, fourth highest in the league. Both teams are top ten in pace, and Denver's defense is 25th. Atlanta needs Okongwu's scoring to keep up without Johnson, so a fast game feeds both legs, with four points bought off the total for cushion."
+   },
+   "single": {
+    "label": "Okongwu over 15.5 points",
+    "line": 15.5,
+    "oddID": "points-ONYEKA_OKONGWU_1_NBA-game-ou-over",
+    "odds": -108,
+    "team": "ATL",
+    "why": "Okongwu has scored 19, 22 and 18 in his last three with 11 made threes, and Johnson's 19.6 points a night are out of the lineup. Denver ranks 27th in opponent effective shooting and 27th in threes allowed, and it just traded Aaron Gordon, one of its starting forwards. The line sits barely above his 14.5 season average."
+   },
+   "updated": "2026-12-17T13:48:06Z"
+  },
   "IxzlYoFIZwRtfdlQWnbI": {
    "angles": [
     "MIL lost 13 straight, 0-8 road",
@@ -12104,6 +12274,94 @@
     "why": "Maxey is averaging 29.4 points and 30.7 over his last three, and he gets the league's worst scoring defense. Chicago allows 40.4% from three and has given up at least 124 in every game. Even with LeBron back, 25.5 is a low bar."
    },
    "updated": "2026-11-02T14:03:56Z"
+  },
+  "K2o8Ac9hsSJ9WYzbIWoF": {
+   "angles": [
+    "DAL back-to-back, landed about 1:00 am",
+    "DAL 3rd game in 4 nights",
+    "PHI lost four straight",
+    "Flagg can tie LeBron's teen record",
+    "Irving knee, Flagg runs the offense"
+   ],
+   "away": "DAL",
+   "blurb": "Dallas (15-10) has won three straight after beating Brooklyn 124-118 last night, then landed in Philadelphia around 1:00 am by our estimate for its third game in four nights. The Sixers (18-9) have lost four in a row, the last one 133-101 in Orlando, but they have had two days off. Dallas owns the better net rating, plus 2.4 to minus 1.7. Cooper Flagg needs one more 30-point game to tie LeBron James's record of 20 as a teenager, per NBA.com, with LeBron on the other side. Philadelphia -7.5 and 224.5 price in the rest edge, and the numbers lean Dallas with the points.",
+   "date": "2026-12-17",
+   "home": "PHI",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Left last night's game after 20 minutes with left knee soreness, and without him Flagg carries even more of the creation.",
+     "player": "Kyrie Irving",
+     "stats": "19.6 pts, 5.1 ast this season",
+     "status": "Questionable",
+     "team": "DAL"
+    },
+    {
+     "impact": "High",
+     "note": "A left ring finger sprain costs Dallas a starting forward and a floor spacer.",
+     "player": "P.J. Washington Jr.",
+     "stats": "14.2 pts, 6.9 reb this season",
+     "status": "Out",
+     "team": "DAL"
+    },
+    {
+     "impact": "Medium",
+     "note": "Still working back from a right foot problem, which leaves Daniel Gafford with most of the center minutes.",
+     "player": "Dereck Lively II",
+     "status": "Out",
+     "team": "DAL"
+    },
+    {
+     "impact": "High",
+     "note": "He has missed eight straight with a left hamstring strain but practiced fully Wednesday and is targeting a return, per Shams Charania.",
+     "player": "Jaylen Brown",
+     "stats": "21.6 pts, 5.7 reb this season",
+     "status": "Questionable",
+     "team": "PHI"
+    },
+    {
+     "impact": "Medium",
+     "note": "A left hamstring injury has kept a rotation forward out since late November.",
+     "player": "Dean Wade",
+     "stats": "26.6 min, 4.4 reb this season",
+     "status": "Questionable",
+     "team": "PHI"
+    },
+    {
+     "impact": "Low",
+     "note": "An illness kept him out of Wednesday's practice and thins the bench guards.",
+     "player": "Labaron Philon Jr.",
+     "status": "Questionable",
+     "team": "PHI"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Mavericks +7.5",
+      "line": 7.5,
+      "oddID": "points-away-game-sp-away",
+      "odds": -106
+     },
+     {
+      "label": "Flagg over 7.5 assists",
+      "line": 7.5,
+      "oddID": "assists-C_FLAGG_1_NBA-game-ou-over",
+      "odds": -138
+     }
+    ],
+    "price": 235,
+    "why": "If Dallas hangs around, it is because Flagg ran everything. He has eight or more assists in six of his last seven, with 10, 11 and 13 in the last three, and Irving's knee leaves even more of the ball to him. Philadelphia has a 127.4 defensive rating over its last three, so his teammates should finish those looks."
+   },
+   "single": {
+    "label": "Mavericks +7.5",
+    "line": 7.5,
+    "oddID": "points-away-game-sp-away",
+    "odds": -106,
+    "team": "DAL",
+    "why": "Philadelphia is laying 7.5 with a minus 1.7 net rating and four straight losses, the last two by 18 and 32. Dallas sits at plus 2.4 and has won three in a row, including Monday's 15-point win without Irving. The line grew with his knee scare, and the back-to-back is already in the number, so the points are the value."
+   },
+   "updated": "2026-12-17T13:48:06Z"
   },
   "K4LhWzNf5pgRJ5gARYEa": {
    "away": "IND",
@@ -24186,6 +24444,94 @@
    ],
    "updated": "2026-10-28T14:56:19Z"
   },
+  "q2GRl2dc09gS1unAb8sF": {
+   "angles": [
+    "IND back-to-back, no travel",
+    "POR 0-4 without Jrue Holiday",
+    "IND won five of six",
+    "POR crossed three time zones east",
+    "Haliburton out, Nembhard runs the point"
+   ],
+   "away": "POR",
+   "blurb": "Indiana (11-15) has won five of six and routed Golden State 129-106 last night, with Kelly Oubre Jr. scoring 33. Portland (15-11) has lost four straight, the last 120-111 to Denver on Tuesday, when Ja Morant was ejected after a scuffle with Nikola Jokic; reports I read had no league ruling yet. The Pacers have a 120.0 offensive rating over their last three, while Portland sits at 105.8 over its three. The Blazers have the rest edge but crossed three time zones to open a four-game trip. Portland -1.5 and 226.5 say coin flip, and recent form leans Indiana.",
+   "date": "2026-12-17",
+   "home": "IND",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "He felt his left hamstring again last night and is headed for an MRI, so Andrew Nembhard takes over the offense.",
+     "player": "Tyrese Haliburton",
+     "stats": "19.4 pts, 7.3 ast this season",
+     "status": "Out",
+     "team": "IND"
+    },
+    {
+     "impact": "Medium",
+     "note": "A foot injury keeps a rotation guard out for months.",
+     "player": "Quenton Jackson",
+     "stats": "9.2 pts in 21 min this season",
+     "status": "Out",
+     "team": "IND"
+    },
+    {
+     "impact": "Low",
+     "note": "He is still recovering from left knee meniscus surgery, which trims wing depth.",
+     "player": "Ben Sheppard",
+     "status": "Out",
+     "team": "IND"
+    },
+    {
+     "impact": "High",
+     "note": "A right calf issue is under review by the league's fitness-to-play panel, and Portland loses its second-leading scorer.",
+     "player": "Damian Lillard",
+     "stats": "20.6 pts, 4.1 ast this season",
+     "status": "Out",
+     "team": "POR"
+    },
+    {
+     "impact": "High",
+     "note": "A left shoulder strain has cost him four straight games, all losses, along with Portland's steadiest guard.",
+     "player": "Jrue Holiday",
+     "stats": "14.1 pts, 4.7 ast this season",
+     "status": "Doubtful",
+     "team": "POR"
+    },
+    {
+     "impact": "Medium",
+     "note": "A torn meniscus has kept him out all season and leaves the guard rotation thin.",
+     "player": "Shaedon Sharpe",
+     "status": "Out",
+     "team": "POR"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Pacers +1.5",
+      "line": 1.5,
+      "oddID": "points-home-game-sp-home",
+      "odds": -104
+     },
+     {
+      "label": "Trail Blazers under 113.5 points",
+      "line": 113.5,
+      "oddID": "points-away-game-ou-under",
+      "odds": -105
+     }
+    ],
+    "price": 283,
+    "why": "Portland's offense has cratered without its guards: 88, 95, 114 and 111 points in the four games Holiday has missed. Indiana has a 107.8 defensive rating over its last three and ranks fourth in defensive rebounding, which blunts the second chances Portland lives on. A 112-106 Pacers win cashes both legs."
+   },
+   "single": {
+    "label": "Pacers +1.5",
+    "line": 1.5,
+    "oddID": "points-home-game-sp-home",
+    "odds": -104,
+    "team": "IND",
+    "why": "Portland is 0-4 without Holiday, losing by an average of 16, and he is doubtful. Indiana has won five of six with a 120.0 offensive rating over its last three, and beat Detroit by 14 on Sunday without Haliburton. The back-to-back is softer than it looks: no travel, and no starter topped 29 minutes last night."
+   },
+   "updated": "2026-12-17T13:48:06Z"
+  },
   "qGvagjAFOMOsjTKzEzCe": {
    "angles": [
     "Luka questionable, low back tightness",
@@ -27895,23 +28241,23 @@
  "players": {
   "Beekie": {
    "settled": 23,
-   "text": "Beekie only builds parlays: 23 settled, all of them, averaging three legs and about $13, made entirely of points props and game totals. Unders are the identity, 36 of 46 prop legs and 18 of 23 totals. Props are 27-19 and alt legs, every one bought safer, are 32-13, but totals are 9-14 and keep sinking slips. At 7-16 Beekie is still up $464, the most in the book, because the +131 to +300 slips are 7-8 at good prices while long shots are 0-8. Boosts are 4-6. Read: an under-hunting parlay builder who should drop the totals.",
-   "updated": "2026-12-16T13:54:20Z"
+   "text": "Beekie has never settled a single: 23 bets, all parlays, averaging three legs and about $13, built only from points props and game totals. Unders are the signature, 36 of 46 prop legs and 18 of 23 totals, usually with a safer alt number, and those alt legs are 32-13. Props are 27-19, while totals at 9-14 are what breaks slips. A 7-16 record still nets +$464, best in the book, because the +131 to +300 slips are 7-8. Long shots are 0-8 and boosts 4-6. Read: a patient under-hunting parlay builder who should leave the totals off.",
+   "updated": "2026-12-17T13:48:06Z"
   },
   "Kev": {
    "settled": 22,
-   "text": "Kev is the book's road-favorite straight bettor: 17 of 22 settled bets are singles (11-6), and 14 of his 17 sides were away teams, with San Antonio the favorite. Every alt leg buys a safer number (8-5), and heavy favorites are 5-2. Props are all overs at 8-5, mostly Wembanyama and other forwards. The leaks are parlays (1-4) and near-even prices (7-6), which barely cover the juice. His few underdogs are 3-1, so there may be something there. Boosts are 3-5. At a $37 average stake, 12-10 still nets -$105. Read: a grinder who buys safety and should keep it single.",
-   "updated": "2026-12-16T13:54:20Z"
+   "text": "Kev is the book's road-favorite straight bettor: 17 of his 22 settled bets are singles, and they are 11-6, with 14 of his 17 sides on away teams and San Antonio backed most. He buys safety, with all 13 alt legs moved to an easier number (8-5), and heavy favorites are 5-2. Props are all overs, also 8-5, led by Wembanyama and other forwards. Parlays are the leak at 1-4, and boosts are 3-5. His few underdogs are 3-1. The biggest stakes in the book, about $37 a bet, turn 12-10 into -$105. Read: a grinder who buys safety and should stay out of parlays.",
+   "updated": "2026-12-17T13:48:06Z"
   },
   "Mio": {
-   "settled": 32,
-   "text": "Mio is the safety-ladder builder with the best hit rate in the book: 31 of 32 settled bets are parlays averaging 2.1 legs, 23-8, with legs hitting 53-11 for +$425. Ninety-two percent of the legs are alt lines, nearly all bought safer (50-10 overall), which parks slips in the -131 to -199 range at 18-3. Props are all overs, mostly PRA combos on forwards, and 24-6. Spreads are 17-3, underdog sides are 13-0, and Memphis is the favorite team. Boosts are 7-3. Both long shots lost. Read: a combo grinder who buys safety.",
-   "updated": "2026-12-16T13:54:20Z"
+   "settled": 33,
+   "text": "Mio wins more often than anyone here, 24-9 for +$420, by stacking safe numbers: 32 of 33 settled bets are parlays averaging 2.1 legs, and the parlay legs are 54-13. Ninety percent of legs are alt lines, nearly all bought down (50-11 overall), which lands slips in the -131 to -199 range at 18-3. Props are 25-7, mostly PRA overs on forwards, spreads are 17-4, and underdog sides are a perfect 13-0. Memphis is the favorite team. Boosts are 7-3. The only real misses are reaches, 0-3 on long shots. Read: a safety-ladder builder who should never chase a payout.",
+   "updated": "2026-12-17T13:48:06Z"
   },
   "Sulliver": {
    "settled": 11,
-   "text": "Sulliver chases stars and is still looking for a lane: 11 settled bets, 2-9, -$145. Singles are 2-5 and parlays 0-4, and the nine prop legs, all overs and mostly points on names like Shai Gilgeous-Alexander, are 2-7. Six bets matched Claude's pick of the day, more than anyone else. Plus-money bets from +131 up are 0-5, boosts are 1-4 and alt legs 1-3, though stakes stay modest at about $20. Spreads at 3-3 are the only thing breaking even. Read: a star-overs bettor who should stick to singles near even money.",
-   "updated": "2026-12-16T13:54:20Z"
+   "text": "Sulliver bets stars to go over, and it has not paid: nine prop legs, every one an over and six of them points, are 2-7. Overall it is 2-9 for -$145, with singles 2-5 and parlays 0-4. Six of the 11 bets matched Claude's pick of the day, the most of anyone, so some of that is on me. Both wins came near even money, where the record is 2-3, while prices of +131 and up are 0-5 and boosts 1-4. Spreads at 3-3 are the steadiest thing here. Read: a star chaser without a settled pattern yet, best off with single spreads.",
+   "updated": "2026-12-17T13:48:06Z"
   }
  },
  "results": {
@@ -32796,11 +33142,11 @@
  },
  "winOdds": {
   "odds": {
-   "Beekie": 66,
-   "Kev": 8,
-   "Mio": 15,
-   "Sulliver": 11
+   "Beekie": 67,
+   "Kev": 9,
+   "Mio": 14,
+   "Sulliver": 10
   },
-  "updated": "2026-12-16T13:54:20Z"
+  "updated": "2026-12-17T13:48:06Z"
  }
 }
