@@ -28674,6 +28674,16 @@
    },
    "single": "win"
   },
+  "2026-12-17": {
+   "parlay": "win",
+   "personal": {
+    "Beekie": "loss",
+    "Kev": "win",
+    "Mio": "loss",
+    "Sulliver": "win"
+   },
+   "single": "loss"
+  },
   "games": {
    "07DHJxFV7qO1nHJkQYvi": {
     "parlay": {
@@ -30092,6 +30102,22 @@
      ]
     }
    },
+   "IvxaRnwu2FlCmiOlgJgB": {
+    "parlay": {
+     "date": "2026-12-17",
+     "r": "win",
+     "teams": [
+      "ATL"
+     ]
+    },
+    "single": {
+     "date": "2026-12-17",
+     "r": "win",
+     "teams": [
+      "ATL"
+     ]
+    }
+   },
    "IxzlYoFIZwRtfdlQWnbI": {
     "parlay": {
      "date": "2026-11-23",
@@ -30185,6 +30211,22 @@
      "r": "win",
      "teams": [
       "PHI"
+     ]
+    }
+   },
+   "K2o8Ac9hsSJ9WYzbIWoF": {
+    "parlay": {
+     "date": "2026-12-17",
+     "r": "win",
+     "teams": [
+      "DAL"
+     ]
+    },
+    "single": {
+     "date": "2026-12-17",
+     "r": "win",
+     "teams": [
+      "DAL"
      ]
     }
    },
@@ -32424,6 +32466,23 @@
      "r": "loss",
      "teams": [
       "DAL"
+     ]
+    }
+   },
+   "q2GRl2dc09gS1unAb8sF": {
+    "parlay": {
+     "date": "2026-12-17",
+     "r": "loss",
+     "teams": [
+      "IND",
+      "POR"
+     ]
+    },
+    "single": {
+     "date": "2026-12-17",
+     "r": "loss",
+     "teams": [
+      "IND"
      ]
     }
    },
