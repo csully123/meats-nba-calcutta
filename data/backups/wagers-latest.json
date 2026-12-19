@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-18T14:55:20Z",
- "count": 90,
+ "backedUpAt": "2026-12-19T14:01:08Z",
+ "count": 92,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -1372,6 +1372,50 @@
    "stage": "regular",
    "stake": 5,
    "status": "loss"
+  },
+  "FBqwdoBiSujl0a17Ucks": {
+   "_updated": "2026-12-19T04:56:45.878504Z",
+   "boost": {
+    "id": "week:2026-12-14",
+    "label": "1.5x weekly",
+    "mult": 1.5
+   },
+   "createdAt": "2026-12-19T00:27:10.980Z",
+   "eventID": "H1D4eDt9m1i5VcJDd7fj",
+   "game": "CLE at DET",
+   "gameDate": "2026-12-18",
+   "gameStart": "2026-12-19T00:30:00.000Z",
+   "legResults": [
+    "win"
+   ],
+   "legs": [
+    {
+     "alt": false,
+     "betType": "sp",
+     "book": "fanduel",
+     "entity": "home",
+     "line": -1.5,
+     "name": "Spread",
+     "oddID": "points-home-game-sp-home",
+     "odds": -105,
+     "opposing": "points-away-game-sp-away",
+     "period": "game",
+     "player": null,
+     "short": "DET -1.5",
+     "side": "home",
+     "stat": "points",
+     "team": "DET"
+    }
+   ],
+   "net": 32.17,
+   "payout": 55.95,
+   "placedAt": "2026-12-19T00:27:09.360Z",
+   "player": "Kev",
+   "series": null,
+   "settledAt": "2026-12-19T04:56:45Z",
+   "stage": "regular",
+   "stake": 23.78,
+   "status": "win"
   },
   "FTXBgF1z4dUnPekyydhT": {
    "_updated": "2026-10-30T08:12:01.373489Z",
@@ -5314,6 +5358,82 @@
    "player": "Beekie",
    "series": null,
    "settledAt": "2026-12-14T04:34:34Z",
+   "stage": "regular",
+   "stake": 20,
+   "status": "win"
+  },
+  "sDRgoRKjQfazY50xfz9Y": {
+   "_updated": "2026-12-19T04:56:46.004775Z",
+   "boost": null,
+   "createdAt": "2026-12-18T22:25:45.680Z",
+   "eventID": "PZXszR5MqEf9mlOMKfZR",
+   "game": "NYK at WAS",
+   "gameDate": "2026-12-18",
+   "gameStart": "2026-12-19T00:00:00.000Z",
+   "legResults": [
+    "win",
+    "win",
+    "void"
+   ],
+   "legs": [
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "all",
+     "line": 223.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -166,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "short": "Game Under 223.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "JALEN_BRUNSON_1_NBA",
+     "line": 28.5,
+     "name": "Jalen Brunson Points",
+     "oddID": "points-JALEN_BRUNSON_1_NBA-game-ou-under",
+     "odds": -180,
+     "opposing": "points-JALEN_BRUNSON_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "JALEN_BRUNSON_1_NBA",
+     "short": "Jalen Brunson Points Under 28.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "NYK"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "ANTHONY_DAVIS_1_NBA",
+     "line": 25.5,
+     "name": "Anthony Davis Points",
+     "oddID": "points-ANTHONY_DAVIS_1_NBA-game-ou-under",
+     "odds": -220,
+     "opposing": "points-ANTHONY_DAVIS_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "ANTHONY_DAVIS_1_NBA",
+     "short": "Anthony Davis Points Under 25.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "WAS"
+    }
+   ],
+   "net": 29.85,
+   "payout": 49.85,
+   "placedAt": "2026-12-18T22:25:43.376Z",
+   "player": "Beekie",
+   "series": null,
+   "settledAt": "2026-12-19T04:56:45Z",
    "stage": "regular",
    "stake": 20,
    "status": "win"
