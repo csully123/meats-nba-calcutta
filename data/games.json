@@ -8947,13 +8947,13 @@
   "awayColor": "e31837",
   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
   "awayName": "Washington Wizards",
-  "awayScore": null,
+  "awayScore": 19,
   "date": "2026-12-20",
   "home": "BKN",
   "homeColor": "000000",
   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
   "homeName": "Brooklyn Nets",
-  "homeScore": null,
+  "homeScore": 15,
   "id": "401910149",
   "label": null,
   "multiplier": 1,
@@ -8963,7 +8963,7 @@
   "spreadUpdated": "2026-12-20T16:50:58Z",
   "stage": "regular",
   "start": "2026-12-20T20:00:00Z",
-  "status": "scheduled"
+  "status": "inprogress"
  },
  "401910150": {
   "away": "HOU",
@@ -9119,9 +9119,9 @@
   "label": null,
   "multiplier": 1,
   "series": null,
-  "spreadHome": -8.5,
+  "spreadHome": -9.5,
   "spreadSource": "ESPN",
-  "spreadUpdated": "2026-12-20T16:50:58Z",
+  "spreadUpdated": "2026-12-20T20:28:06Z",
   "stage": "regular",
   "start": "2026-12-21T01:00:00Z",
   "status": "scheduled"
@@ -9142,9 +9142,9 @@
   "label": null,
   "multiplier": 1,
   "series": null,
-  "spreadHome": 4.5,
+  "spreadHome": 3.5,
   "spreadSource": "ESPN",
-  "spreadUpdated": "2026-12-20T16:50:58Z",
+  "spreadUpdated": "2026-12-20T20:28:06Z",
   "stage": "regular",
   "start": "2026-12-21T01:00:00Z",
   "status": "scheduled"
