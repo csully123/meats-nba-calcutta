@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:49:18+00:00",
+ "updated": "2026-12-21T20:29:35+00:00",
  "days": {
   "2026-12-21": {
    "401910159": {
@@ -711,7 +711,7 @@
       "where": "away",
       "result": "W 132-124",
       "margin": 8,
-      "overtime": null
+      "overtime": false
      },
      "lastGameDate": "2026-12-20",
      "backToBack": true,
@@ -828,7 +828,7 @@
       "where": "home",
       "result": "L 124-132",
       "margin": -8,
-      "overtime": null
+      "overtime": false
      },
      "lastGameDate": "2026-12-20",
      "backToBack": true,
