@@ -4609,9 +4609,226 @@
     "why": "Sabonis has beaten 28.5 points, rebounds and assists in 17 of 25 games and averages 31.7, yet this is priced as a coin flip. He put up 44 and 38 in the last two. Orlando ranks first in defensive rebounding, but a lot of that was Goga Bitadze, who averaged nine boards as a starter and tore a pectoral on Saturday. Banchero and Wagner are out as well. The market is discounting the back-to-back and has not adjusted for the hole at center."
    },
    "updated": "2026-12-21T13:56:03Z"
+  },
+  "2026-12-22": {
+   "parlay": {
+    "eventID": "vtdHTXPBtYUbxfVB33Po",
+    "legs": [
+     {
+      "label": "Pistons +1.5",
+      "line": 1.5,
+      "oddID": "points-away-game-sp-away",
+      "odds": -110
+     },
+     {
+      "label": "Ausar Thompson over 8.5 reb",
+      "line": 8.5,
+      "oddID": "rebounds-AUSAR_THOMPSON_1_NBA-game-ou-over",
+      "odds": 102
+     }
+    ],
+    "price": 286,
+    "why": "Oklahoma City is down Holmgren, Jalen Williams, Caruso and Wallace, and Detroit brings the league's fourth-best defense, fifth in opponent eFG and first in fewest threes allowed. Detroit is also 9-5 on the road. With Duren out, Ausar Thompson moves to the middle of the rebounding and has 10.7 boards a game over his last three. A grinding Pistons cover with Thompson cleaning the glass is one script."
+   },
+   "personal": {
+    "Beekie": {
+     "eventID": "CtfUWNjsRE0SVk6UQtWs",
+     "legs": [
+      {
+       "label": "Trae Young under 19.5 pts (alt)",
+       "line": 19.5,
+       "oddID": "points-TRAE_YOUNG_1_NBA-game-ou-under",
+       "odds": -200
+      },
+      {
+       "label": "Dybantsa under 19.5 pts (alt)",
+       "line": 19.5,
+       "oddID": "points-AJ_DYBANTSA_1_NBA-game-ou-under",
+       "odds": -200
+      },
+      {
+       "label": "Kyshawn George under 17.5 pts (alt)",
+       "line": 17.5,
+       "oddID": "points-KYSHAWN_GEORGE_1_NBA-game-ou-under",
+       "odds": -200
+      }
+     ],
+     "price": 238,
+     "why": "Your three-leg points unders bought to safer numbers are your best stuff, so here it is with no total attached. Davis has a 31.5% usage rate and 26.3 points over his last three, which squeezes Washington's other scorers: Trae is at 17.3 this season, Dybantsa 16.8, George 17.1. All three alts sit above those averages."
+    },
+    "Kev": {
+     "eventID": "06lY0j7DpfiCuhaR6zCD",
+     "legs": [
+      {
+       "label": "Mavericks +6.5 (alt)",
+       "line": 6.5,
+       "oddID": "points-away-game-sp-away",
+       "odds": -170
+      }
+     ],
+     "price": -170,
+     "why": "Your best results are road sides as singles with a safer number, so take Dallas +6.5 at -170. Irving is out but Flagg is rolling, Dallas has the rest edge, and Golden State may rest Curry or Green on this back-to-back. Keep it a single; parlays are where you have been giving it back."
+    },
+    "Mio": {
+     "eventID": "vtdHTXPBtYUbxfVB33Po",
+     "legs": [
+      {
+       "label": "Pistons +7.5 (alt)",
+       "line": 7.5,
+       "oddID": "points-away-game-sp-away",
+       "odds": -240
+      },
+      {
+       "label": "Ausar Thompson over 19.5 PRA (alt)",
+       "line": 19.5,
+       "oddID": "points+rebounds+assists-AUSAR_THOMPSON_1_NBA-game-ou-over",
+       "odds": -430
+      }
+     ],
+     "price": -134,
+     "why": "This is your shape exactly: a dog spread and a PRA over, both bought down. Detroit's defense is fourth in rating against an OKC team missing Holmgren, Jalen Williams, Caruso and Wallace, and +7.5 gives plenty of cushion. With Duren out, Thompson is at 14 points, 10.7 rebounds and 5.3 assists over his last three."
+    },
+    "Sulliver": {
+     "eventID": "CtfUWNjsRE0SVk6UQtWs",
+     "legs": [
+      {
+       "label": "Immanuel Quickley over 18.5 pts",
+       "line": 18.5,
+       "oddID": "points-IMMANUEL_QUICKLEY_1_NBA-game-ou-over",
+       "odds": -120
+      }
+     ],
+     "price": -120,
+     "why": "You like star points overs, so take the one with the role behind it, as a single at -120 instead of plus money. With Barnes and Leonard out, Quickley runs Toronto and has scored 19 a game over his last three. Washington is 24th in defensive rating. Keep the price short while you build a record."
+    }
+   },
+   "single": {
+    "eventID": "06lY0j7DpfiCuhaR6zCD",
+    "label": "Cooper Flagg over 44.5 pts+reb+ast",
+    "line": 44.5,
+    "oddID": "points+rebounds+assists-C_FLAGG_1_NBA-game-ou-over",
+    "odds": -114,
+    "team": "DAL",
+    "why": "Kyrie Irving is out again and P.J. Washington too, so Dallas runs everything through Flagg, who has averaged 34 points, 9 rebounds and 11.3 assists in 38 minutes over his last three, including a 48-point game. Golden State's defense is only 15th in rating, Draymond Green is questionable, and SI expects the Warriors to rest someone on this back-to-back. Dallas also has the rest edge. The market line of 44.5 sits close to his season average, not his current role."
+   },
+   "updated": "2026-12-22T13:52:05Z"
   }
  },
  "games": {
+  "06lY0j7DpfiCuhaR6zCD": {
+   "angles": [
+    "Flagg 34 ppg over last three",
+    "Kyrie out, Flagg usage up",
+    "DAL rest edge, 2 days vs 1",
+    "Curry, Green questionable on back-to-back",
+    "GSW 10-2 at home"
+   ],
+   "away": "DAL",
+   "blurb": "Dallas (16-11) is 4-1 in its last five and just beat Chicago 128-107 behind 48 points from Cooper Flagg, per the Mavs' site. Golden State (15-13) won 116-101 in Milwaukee to end a five-game trip and is 10-2 at home. Dallas has two days of rest to the Warriors' one, and GSW crossed two time zones coming home. Curry and Draymond Green are questionable, and SI suggests the Warriors may rest one of them on this back-to-back. Both teams play at a 98.2 pace; GSW -3.5 and 227.5 lean Dallas plus the points.",
+   "date": "2026-12-22",
+   "home": "GSW",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Left knee management, third straight miss; Dallas is 3-4 without him and Flagg takes over the ball.",
+     "player": "Kyrie Irving",
+     "stats": "19.4 pts this season",
+     "status": "Out",
+     "team": "DAL"
+    },
+    {
+     "impact": "Medium",
+     "note": "Left finger sprain; costs Dallas a starting forward.",
+     "player": "P.J. Washington",
+     "status": "Out",
+     "team": "DAL"
+    },
+    {
+     "impact": "Medium",
+     "note": "Right foot surgery; Gafford carries the center minutes alone.",
+     "player": "Dereck Lively II",
+     "status": "Out",
+     "team": "DAL"
+    },
+    {
+     "impact": "Medium",
+     "note": "Right shoulder stinger; another wing body Dallas may lack.",
+     "player": "Naji Marshall",
+     "status": "Questionable",
+     "team": "DAL"
+    },
+    {
+     "impact": "High",
+     "note": "Right elbow management; if he sits, Golden State loses its offense and the line moves hard.",
+     "player": "Stephen Curry",
+     "stats": "28.9 pts, 4.1 ast this season",
+     "status": "Questionable",
+     "team": "GSW"
+    },
+    {
+     "impact": "High",
+     "note": "Left abdominal strain, missed two straight; he is the best matchup for Flagg.",
+     "player": "Draymond Green",
+     "status": "Questionable",
+     "team": "GSW"
+    },
+    {
+     "impact": "Medium",
+     "note": "Low back management; expected to sit one game of the back-to-back.",
+     "player": "Al Horford",
+     "status": "Questionable",
+     "team": "GSW"
+    },
+    {
+     "impact": "High",
+     "note": "Right ACL surgery; a starting wing out until at least mid-January.",
+     "player": "Jimmy Butler III",
+     "status": "Out",
+     "team": "GSW"
+    },
+    {
+     "impact": "Low",
+     "note": "Left patellar tendon surgery; a rotation wing.",
+     "player": "Moses Moody",
+     "status": "Out",
+     "team": "GSW"
+    },
+    {
+     "impact": "Low",
+     "note": "Left ankle sprain; a bench defender.",
+     "player": "Gary Payton II",
+     "status": "Questionable",
+     "team": "GSW"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Mavericks +3.5",
+      "line": 3.5,
+      "oddID": "points-away-game-sp-away",
+      "odds": -110
+     },
+     {
+      "label": "Flagg over 27.5 pts",
+      "line": 27.5,
+      "oddID": "points-C_FLAGG_1_NBA-game-ou-over",
+      "odds": -125
+     }
+    ],
+    "price": 244,
+    "why": "The script is Flagg carrying a rested Dallas team, with two days off, against a Warriors team home from a five-game trip and maybe resting Curry or Green. He has 34 points a game over his last three, and Dallas won the first meeting 116-94."
+   },
+   "single": {
+    "label": "Cooper Flagg over 44.5 pts+reb+ast",
+    "line": 44.5,
+    "oddID": "points+rebounds+assists-C_FLAGG_1_NBA-game-ou-over",
+    "odds": -114,
+    "team": "DAL",
+    "why": "Flagg is at 34 points, 9 rebounds and 11.3 assists over his last three in 38 minutes, with Irving and Washington out and the offense running through him. Draymond Green, his best defender, is questionable on a back-to-back."
+   },
+   "updated": "2026-12-22T13:52:05Z"
+  },
   "07DHJxFV7qO1nHJkQYvi": {
    "angles": [
     "MIL back-to-back, landed about 1:20 am",
@@ -10216,6 +10433,100 @@
     "why": "With Fox out the offense belongs to Castle, and he has 14, 8 and 10 assists in his last three. New Orleans plays at the fastest pace in the league and is 26th in defensive rating, so there will be extra trips and extra lobs to Wembanyama. The price is -148, but his 7.0 average was built while sharing the ball with Fox."
    },
    "updated": "2026-12-20T13:53:52Z"
+  },
+  "CtfUWNjsRE0SVk6UQtWs": {
+   "angles": [
+    "TOR 30th in opponent eFG",
+    "Barnes out, Quickley usage up",
+    "Poeltl questionable, Davis boards up",
+    "WAS 4-8 at home",
+    "Both on first leg of back-to-back"
+   ],
+   "away": "TOR",
+   "blurb": "Toronto (12-16) has won two straight, edging Houston 108-106 and Golden State 115-112, while Washington (10-19) fell 105-102 in Brooklyn. The Raptors are still without Scottie Barnes and Kawhi Leonard, and Jakob Poeltl is questionable after sitting last game. Toronto's defense is 30th in opponent effective field goal rate, a soft spot for Anthony Davis, who is averaging 26.3 points and 13.7 rebounds over his last three. Even rest, both on the first leg of a back-to-back. Washington -1.5 and 220.5 say coin flip; the lean is the Wizards' bigs and Quickley's usage, not a side.",
+   "date": "2026-12-22",
+   "home": "WAS",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Right knee strain, his third straight miss; Toronto loses its top scorer and primary creator.",
+     "player": "Scottie Barnes",
+     "stats": "28.1 pts, 6.8 reb, 5.6 ast this season",
+     "status": "Out",
+     "team": "TOR"
+    },
+    {
+     "impact": "High",
+     "note": "Left knee surgery, expected out until about late February; a second star wing gone.",
+     "player": "Kawhi Leonard",
+     "status": "Out",
+     "team": "TOR"
+    },
+    {
+     "impact": "High",
+     "note": "Right oblique strain; without him Toronto is thin at center against Davis and Sarr.",
+     "player": "Jakob Poeltl",
+     "stats": "10.6 pts, 7.2 reb this season",
+     "status": "Questionable",
+     "team": "TOR"
+    },
+    {
+     "impact": "Low",
+     "note": "Left ankle sprain; removes the backup center behind Poeltl.",
+     "player": "Trayce Jackson-Davis",
+     "status": "Out",
+     "team": "TOR"
+    },
+    {
+     "impact": "Medium",
+     "note": "Right knee bone bruise; a rotation guard who missed the last game.",
+     "player": "Tre Johnson",
+     "stats": "8.1 pts this season",
+     "status": "Questionable",
+     "team": "WAS"
+    },
+    {
+     "impact": "Low",
+     "note": "Right toe soreness; a bench wing.",
+     "player": "Will Riley",
+     "status": "Questionable",
+     "team": "WAS"
+    },
+    {
+     "impact": "Low",
+     "note": "Left hip impingement; costs Washington a reserve big.",
+     "player": "Tristan Vukcevic",
+     "status": "Out",
+     "team": "WAS"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Davis over 23.5 pts",
+      "line": 23.5,
+      "oddID": "points-ANTHONY_DAVIS_1_NBA-game-ou-over",
+      "odds": -112
+     },
+     {
+      "label": "Quickley over 18.5 pts",
+      "line": 18.5,
+      "oddID": "points-IMMANUEL_QUICKLEY_1_NBA-game-ou-over",
+      "odds": -120
+     }
+    ],
+    "price": 247,
+    "why": "Two stars eat in a game with no Barnes and a shaky Poeltl. Davis gets a defense that is 30th in opponent eFG, and Quickley has 19 points a game over his last three as Toronto's creator with Barnes sidelined."
+   },
+   "single": {
+    "label": "Anthony Davis over 10.5 rebounds",
+    "line": 10.5,
+    "oddID": "rebounds-ANTHONY_DAVIS_1_NBA-game-ou-over",
+    "odds": -128,
+    "team": "WAS",
+    "why": "Davis has 13.7 rebounds a night over his last three and 11.1 on the season, and Toronto may be without Poeltl, its only real center, with Jackson-Davis also out. A thin Raptors frontline makes the glass his."
+   },
+   "updated": "2026-12-22T13:52:05Z"
   },
   "D39jbhh5HLwHMGBL3KfA": {
    "angles": [
@@ -29972,6 +30283,111 @@
    },
    "updated": "2026-11-05T13:51:16Z"
   },
+  "vtdHTXPBtYUbxfVB33Po": {
+   "angles": [
+    "DET 4th in defensive rating",
+    "OKC allows most threes in league",
+    "DET 9-5 on the road",
+    "Duren out, Thompson boards up",
+    "Shai carrying a gutted roster"
+   ],
+   "away": "DET",
+   "blurb": "Detroit (16-12) lost 118-115 in Boston after beating Cleveland, and Oklahoma City (15-13) bounced back with a 120-110 win in Atlanta. Both are banged up: no Cade Cunningham or Jalen Duren for the Pistons, and the Thunder are missing Holmgren, Jalen Williams, Caruso and Wallace around Shai. Detroit's defense is fourth in rating and allows the fewest threes in the league, while OKC allows the most. Both play on the first leg of a back-to-back with even rest. OKC -1.5 at 218.5 is a pick'em, and the defensive edge leans Detroit.",
+   "date": "2026-12-22",
+   "home": "OKC",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Right knee tendinopathy, 12 straight games missed; Detroit loses its lead playmaker and scorer.",
+     "player": "Cade Cunningham",
+     "status": "Out",
+     "team": "DET"
+    },
+    {
+     "impact": "High",
+     "note": "Right hamstring management, third straight miss; Detroit loses its starting center and top rebounder.",
+     "player": "Jalen Duren",
+     "status": "Out",
+     "team": "DET"
+    },
+    {
+     "impact": "Low",
+     "note": "Right knee arthroscopy; a bench forward.",
+     "player": "Taurean Prince",
+     "status": "Out",
+     "team": "DET"
+    },
+    {
+     "impact": "High",
+     "note": "Right knee recovery; OKC loses its rim protector and a frontcourt scorer.",
+     "player": "Chet Holmgren",
+     "status": "Out",
+     "team": "OKC"
+    },
+    {
+     "impact": "High",
+     "note": "Left ankle surgery; the No. 2 scorer and creator is gone, so the load falls on Shai and McCain.",
+     "player": "Jalen Williams",
+     "status": "Out",
+     "team": "OKC"
+    },
+    {
+     "impact": "Medium",
+     "note": "Left ankle sprain, third straight miss; costs OKC its best perimeter defender off the bench.",
+     "player": "Alex Caruso",
+     "status": "Out",
+     "team": "OKC"
+    },
+    {
+     "impact": "Medium",
+     "note": "Left shoulder surgery; removes another rotation guard and defender.",
+     "player": "Cason Wallace",
+     "status": "Out",
+     "team": "OKC"
+    },
+    {
+     "impact": "Medium",
+     "note": "Torn left ACL and MCL, out for the season; more backcourt depth lost.",
+     "player": "Ajay Mitchell",
+     "status": "Out",
+     "team": "OKC"
+    },
+    {
+     "impact": "Low",
+     "note": "Low back spasms; a reserve big who sat last game.",
+     "player": "Jaylin Williams",
+     "status": "Questionable",
+     "team": "OKC"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Pistons +1.5",
+      "line": 1.5,
+      "oddID": "points-away-game-sp-away",
+      "odds": -110
+     },
+     {
+      "label": "Ausar Thompson over 8.5 reb",
+      "line": 8.5,
+      "oddID": "rebounds-AUSAR_THOMPSON_1_NBA-game-ou-over",
+      "odds": 102
+     }
+    ],
+    "price": 286,
+    "why": "Detroit's defense, fourth in rating and fifth in opponent eFG, keeps a depleted Thunder roster in the low 100s. With Duren out, Thompson has 10.7 rebounds a game over his last three and should own the glass against a frontline with no Holmgren."
+   },
+   "single": {
+    "label": "Daniss Jenkins over 2.5 threes",
+    "line": 2.5,
+    "oddID": "threePointersMade-DANISS_JENKINS_1_NBA-game-ou-over",
+    "odds": 126,
+    "team": "DET",
+    "why": "With Cunningham out, Jenkins runs the offense and is averaging 2.5 threes on the season and 3.0 over his last three. Oklahoma City allows 15.9 made threes a game, the most in the league, so the volume is there at plus money."
+   },
+   "updated": "2026-12-22T13:52:05Z"
+  },
   "w8DjNizuYKA7EApHc85R": {
    "angles": [
     "MIN 2nd defense vs UTA 27th offense",
@@ -31916,23 +32332,23 @@
  "players": {
   "Beekie": {
    "settled": 24,
-   "text": "Beekie bets on nothing happening, and it pays: 38 of 48 props and 19 of 24 totals are unders. All 24 settled bets are parlays, three legs each on average, for about $13 a ticket. The props are all points and they are 28-19, almost always at a safer alt number. The totals are the weak leg at 10-14. The record is 8-16 but the net is +$494, best of the four, because tickets between +131 and +300 are 8-8. Anything longer is 0-8. Boosts go on parlays only and are 4-6. Read: a disciplined under builder who should cut the total and the long shots.",
-   "updated": "2026-12-21T13:56:03Z"
+   "text": "Beekie is an unders parlay builder: 24 settled bets, every one a parlay, averaging three legs, all points props and totals, with 38 of 48 props on the under. Only 8-16 overall but +493.95 net, because the hits pay. Alt legs bought to a safer number go 34-13 and props hit 28-19, while totals are the weak link at 10-14. Underdog-priced tickets are 8-8; long shots over +300 are 0-8, and all 10 boosts went on parlays (4-6, average +324). Small stakes around $13, bets placed early, never copies Claude. Read: a contrarian unders builder who should trim the totals.",
+   "updated": "2026-12-22T13:52:05Z"
   },
   "Kev": {
    "settled": 23,
-   "text": "Kev is the straight bettor of the group: 18 of 23 settled bets are singles, and they are 12-6. His ticket is a road favorite, with 14 of 18 sides on away teams and 14 on favorites, and San Antonio is the team he trusts most. He alters a line only to make it safer, all 13 times, for an 8-5 record. Props are always overs, also 8-5, and five of the 13 were Wembanyama. Parlays are 1-4, and the biggest average stake in the group, about $37, is why 13-10 still leaves him down $73. Read: a road-favorite grinder whose only leak is the parlay.",
-   "updated": "2026-12-21T13:56:03Z"
+   "text": "Kev is a road-favorite grinder: 14 of his 18 sided bets are on the away team, and his singles are where the money is (12-6). Parlays are the leak at 1-4, and that is why a 13-10 record still sits at -72.7. He buys safer alt numbers on 42% of legs (8-5), loves Wembanyama props (5 legs, all overs, lots of blocks and PRA), and spends most boosts on spreads, going 4-5. Heavy favorites are 5-2. Stakes average about $37, and he has copied Claude twice. Read: a grinder who buys safety, best when he stays single.",
+   "updated": "2026-12-22T13:52:05Z"
   },
   "Mio": {
    "settled": 34,
-   "text": "Mio buys safety and stacks it. All but one of 34 bets are parlays, usually two legs, and those legs are 54-15, which is how you get to 24-10 and up about $400. Ninety percent of the legs are alt lines, nearly all moved to the safer side. PRA overs are the signature prop, forwards the favorite position, and Memphis the favorite team. Underdog sides are a perfect 13-0, while favorites are 9-6. Tickets from -131 to -199 are 18-3, and anything at +131 or longer is 0-5. Boosts are 7-3. Read: a safety-ladder builder who only gets hurt when he reaches.",
-   "updated": "2026-12-21T13:56:03Z"
+   "text": "Mio is a grinder who buys safety two legs at a time: 33 of 34 bets are parlays averaging 2.1 legs, 90% of legs on alt lines, and the record is 24-10 for +399.55. Tickets priced -131 to -199 are 18-3, legs hit 54-15, and PRA combo overs (19 legs, props 25-7) plus spreads (17-5) do the work. Underdog sides are a perfect 13-0, Memphis is the favorite team (7 bets), and boosts are 7-3. Long shots are 0-3, the only real miss. Stakes run up to $100. Read: the sharpest book in the group, a safety-first parlay grinder.",
+   "updated": "2026-12-22T13:52:05Z"
   },
   "Sulliver": {
    "settled": 11,
-   "text": "Sulliver bets on stars to go off, and they have not: all nine props are overs, six of them on points, and the legs are 2-7. The overall mark is 2-9, down $145, with singles 2-5 and parlays 0-4. Six of 11 bets matched Claude's pick of the day exactly, so I own part of that. Spreads have been the best market at 3-3, and underdogs are 2-1 against 1-3 for favorites. Anything at +131 or longer is 0-5, and boosts are 1-4. Read: a star chaser on a small sample whose better bets have been plain spreads.",
-   "updated": "2026-12-21T13:56:03Z"
+   "text": "Sulliver is still finding his edge: 2-9 over 11 settled bets, -145.05. Six of the 11 copied Claude's pick of the day, which is the biggest tell. On his own he goes for star points overs (Shai twice, Giannis, Kyrie, Wemby), and those props are 2-7, with parlays 0-4. Plus-money tickets are 0-5 so far, while near-even bets are 2-3. Boosts went 1-4 at an average +246. He bets early, about 8 hours before tip. Read: a star-points chaser, small sample, who should shorten the price.",
+   "updated": "2026-12-22T13:52:05Z"
   }
  },
  "results": {
@@ -37501,6 +37917,6 @@
    "Mio": 14,
    "Sulliver": 9
   },
-  "updated": "2026-12-21T13:56:03Z"
+  "updated": "2026-12-22T13:52:05Z"
  }
 }
