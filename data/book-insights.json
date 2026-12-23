@@ -32815,6 +32815,14 @@
    },
    "single": "loss"
   },
+  "2026-12-22": {
+   "parlay": "loss",
+   "personal": {
+    "Beekie": "loss",
+    "Mio": "win",
+    "Sulliver": "win"
+   }
+  },
   "games": {
    "07DHJxFV7qO1nHJkQYvi": {
     "parlay": {
@@ -33845,6 +33853,23 @@
      "r": "win",
      "teams": [
       "SAS"
+     ]
+    }
+   },
+   "CtfUWNjsRE0SVk6UQtWs": {
+    "parlay": {
+     "date": "2026-12-22",
+     "r": "loss",
+     "teams": [
+      "WAS",
+      "TOR"
+     ]
+    },
+    "single": {
+     "date": "2026-12-22",
+     "r": "win",
+     "teams": [
+      "WAS"
      ]
     }
    },
@@ -37540,6 +37565,22 @@
      "r": "win",
      "teams": [
       "GSW"
+     ]
+    }
+   },
+   "vtdHTXPBtYUbxfVB33Po": {
+    "parlay": {
+     "date": "2026-12-22",
+     "r": "loss",
+     "teams": [
+      "DET"
+     ]
+    },
+    "single": {
+     "date": "2026-12-22",
+     "r": "win",
+     "teams": [
+      "DET"
      ]
     }
    },
