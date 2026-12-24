@@ -34180,11 +34180,39 @@
    "parlay": "loss",
    "personal": {
     "Beekie": "loss",
+    "Kev": "win",
     "Mio": "win",
     "Sulliver": "win"
-   }
+   },
+   "single": "loss"
+  },
+  "2026-12-23": {
+   "parlay": "loss",
+   "personal": {
+    "Beekie": "loss",
+    "Kev": "loss",
+    "Mio": "win",
+    "Sulliver": "loss"
+   },
+   "single": "win"
   },
   "games": {
+   "06lY0j7DpfiCuhaR6zCD": {
+    "parlay": {
+     "date": "2026-12-22",
+     "r": "win",
+     "teams": [
+      "DAL"
+     ]
+    },
+    "single": {
+     "date": "2026-12-22",
+     "r": "loss",
+     "teams": [
+      "DAL"
+     ]
+    }
+   },
    "07DHJxFV7qO1nHJkQYvi": {
     "parlay": {
      "date": "2026-11-11",
@@ -34785,6 +34813,22 @@
      "r": "win",
      "teams": [
       "SAS"
+     ]
+    }
+   },
+   "8b5UYbZQWc2QuUavPR40": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "MIN"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "MIN"
      ]
     }
    },
@@ -35766,6 +35810,22 @@
      ]
     }
    },
+   "IRcpdzGXeqaPlHzHLkA4": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "PHX"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "PHX"
+     ]
+    }
+   },
    "IX6U4gihSmI2iEvPQ7n1": {
     "parlay": {
      "date": "2026-12-02",
@@ -35975,6 +36035,22 @@
      ]
     }
    },
+   "KNsXKZpJhvSsNNQK9LqG": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "win",
+     "teams": [
+      "DAL"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "win",
+     "teams": [
+      "DAL"
+     ]
+    }
+   },
    "KWRbLmckOSbc0Q70zaeQ": {
     "parlay": {
      "date": "2026-12-10",
@@ -36020,6 +36096,22 @@
      "r": "win",
      "teams": [
       "SAC"
+     ]
+    }
+   },
+   "LZdQtAbSzjQnvbttNKw4": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "LAL"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "LAL"
      ]
     }
    },
@@ -36137,6 +36229,22 @@
      ]
     }
    },
+   "Mp7vme3ZBithqJs6Y5Mj": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "ATL"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "win",
+     "teams": [
+      "ATL"
+     ]
+    }
+   },
    "MvGsNSCCRYg6PX7a46Bz": {
     "parlay": {
      "date": "2026-12-06",
@@ -36214,6 +36322,22 @@
      "r": "win",
      "teams": [
       "HOU"
+     ]
+    }
+   },
+   "Nn2kUYwiE0DTJlegOuQ7": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "MIA"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "MIA"
      ]
     }
    },
@@ -36376,6 +36500,22 @@
      ]
     }
    },
+   "PrF7M3euDOiaRNI5hEA4": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "win",
+     "teams": [
+      "HOU"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "win",
+     "teams": [
+      "HOU"
+     ]
+    }
+   },
    "PyCBi9pamikbgikY3RTI": {
     "parlay": {
      "date": "2026-11-13",
@@ -36532,6 +36672,23 @@
      "r": "win",
      "teams": [
       "HOU"
+     ]
+    }
+   },
+   "SV9RXL0OENIRSaa0lAwq": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "POR",
+      "BOS"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "POR"
      ]
     }
    },
@@ -36802,6 +36959,23 @@
      ]
     }
    },
+   "UozgVYn0RrWtboreUzjL": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "win",
+     "teams": [
+      "CLE",
+      "WAS"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "win",
+     "teams": [
+      "CLE"
+     ]
+    }
+   },
    "V0Af9liyWWv6PicrChYa": {
     "parlay": {
      "date": "2026-11-11",
@@ -37034,6 +37208,20 @@
      "teams": [
       "SAC"
      ]
+    }
+   },
+   "XfdnrdRzl2vmoUS6RvHF": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "MEM"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": []
     }
    },
    "XzdoB0yqfKeFro9WNRV7": {
@@ -37847,6 +38035,22 @@
      ]
     }
    },
+   "huZDMhhOqj4iRHgApZET": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "win",
+     "teams": [
+      "SAS"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "win",
+     "teams": [
+      "SAS"
+     ]
+    }
+   },
    "i4fQMqg10x9mTgxGB9a2": {
     "parlay": {
      "date": "2026-11-11",
@@ -38115,6 +38319,22 @@
      "r": "win",
      "teams": [
       "DAL"
+     ]
+    }
+   },
+   "kX5ELGHFyG7L5MNGxulX": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "NYK"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "win",
+     "teams": [
+      "NYK"
      ]
     }
    },
@@ -38422,6 +38642,22 @@
      ]
     }
    },
+   "oPMLiuzHc6v93hXysPz0": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "OKC"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "OKC"
+     ]
+    }
+   },
    "ogZq1ereZiElcRbMLZjx": {
     "parlay": {
      "date": "2026-11-04",
@@ -38581,6 +38817,22 @@
      "date": "2026-11-12",
      "r": "loss",
      "teams": []
+    }
+   },
+   "rLS9fQ532m2paLtlwcj2": {
+    "parlay": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "ORL"
+     ]
+    },
+    "single": {
+     "date": "2026-12-23",
+     "r": "loss",
+     "teams": [
+      "ORL"
+     ]
     }
    },
    "rjxbD1V9ROfL3lFcGdte": {
