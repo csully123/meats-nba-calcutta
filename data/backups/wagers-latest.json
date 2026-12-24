@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-23T15:42:10Z",
- "count": 99,
+ "backedUpAt": "2026-12-24T15:38:01Z",
+ "count": 100,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -559,13 +559,18 @@
    "status": "win"
   },
   "5AKTALV7HjxQZdMJ2l5o": {
-   "_updated": "2026-12-22T15:10:37.738013Z",
+   "_updated": "2026-12-24T05:54:20.878787Z",
    "boost": null,
    "createdAt": "2026-12-22T15:10:37.597Z",
    "eventID": "06lY0j7DpfiCuhaR6zCD",
    "game": "DAL at GSW",
    "gameDate": "2026-12-22",
    "gameStart": "2026-12-23T03:30:00.000Z",
+   "legResults": [
+    "loss",
+    "void",
+    "win"
+   ],
    "legs": [
     {
      "alt": true,
@@ -619,15 +624,15 @@
      "team": "DAL"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -20,
+   "payout": 0,
    "placedAt": "2026-12-22T15:10:36.267Z",
    "player": "Mio",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-24T05:54:20Z",
    "stage": "regular",
    "stake": 20,
-   "status": "open"
+   "status": "loss"
   },
   "5xPtMZltdhbO739Ba1yp": {
    "_updated": "2026-12-05T07:29:19.892751Z",
@@ -5383,6 +5388,82 @@
    "settledAt": "2026-12-12T05:48:34Z",
    "stage": "cupfinal",
    "stake": 49.35,
+   "status": "loss"
+  },
+  "qQb0SBCjtKbo4XQBe0XT": {
+   "_updated": "2026-12-24T05:54:21.041349Z",
+   "boost": null,
+   "createdAt": "2026-12-23T16:31:08.501Z",
+   "eventID": "UozgVYn0RrWtboreUzjL",
+   "game": "CLE at WAS",
+   "gameDate": "2026-12-23",
+   "gameStart": "2026-12-24T00:00:00.000Z",
+   "legResults": [
+    "loss",
+    "win",
+    "void"
+   ],
+   "legs": [
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "all",
+     "line": 232.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -174,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "short": "Game Under 232.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "DONOVAN_MITCHELL_1_NBA",
+     "line": 28.5,
+     "name": "Donovan Mitchell Points",
+     "oddID": "points-DONOVAN_MITCHELL_1_NBA-game-ou-under",
+     "odds": -180,
+     "opposing": "points-DONOVAN_MITCHELL_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "DONOVAN_MITCHELL_1_NBA",
+     "short": "Donovan Mitchell Points Under 28.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "CLE"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "ANTHONY_DAVIS_1_NBA",
+     "line": 25.5,
+     "name": "Anthony Davis Points",
+     "oddID": "points-ANTHONY_DAVIS_1_NBA-game-ou-under",
+     "odds": -200,
+     "opposing": "points-ANTHONY_DAVIS_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "ANTHONY_DAVIS_1_NBA",
+     "short": "Anthony Davis Points Under 25.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "WAS"
+    }
+   ],
+   "net": -23,
+   "payout": 0,
+   "placedAt": "2026-12-23T16:31:05.898Z",
+   "player": "Beekie",
+   "series": null,
+   "settledAt": "2026-12-24T05:54:20Z",
+   "stage": "regular",
+   "stake": 23,
    "status": "loss"
   },
   "qRXThnZS8owLCjepqtvS": {
