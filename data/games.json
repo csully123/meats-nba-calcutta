@@ -130,13 +130,13 @@
   "awayColor": "000000",
   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
   "awayName": "San Antonio Spurs",
-  "awayScore": null,
+  "awayScore": 93,
   "date": "2026-12-25",
   "home": "NYK",
   "homeColor": "1d428a",
   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
   "homeName": "New York Knicks",
-  "homeScore": null,
+  "homeScore": 91,
   "id": "401909097",
   "label": null,
   "multiplier": 1,
@@ -146,20 +146,20 @@
   "spreadUpdated": "2026-12-24T22:06:28Z",
   "stage": "regular",
   "start": "2026-12-25T17:00:00Z",
-  "status": "scheduled"
+  "status": "final"
  },
  "401909098": {
   "away": "MIA",
   "awayColor": "98002e",
   "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
   "awayName": "Miami Heat",
-  "awayScore": null,
+  "awayScore": 85,
   "date": "2026-12-25",
   "home": "BOS",
   "homeColor": "008348",
   "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
   "homeName": "Boston Celtics",
-  "homeScore": null,
+  "homeScore": 131,
   "id": "401909098",
   "label": null,
   "multiplier": 1,
@@ -169,7 +169,7 @@
   "spreadUpdated": "2026-12-22T09:51:28Z",
   "stage": "regular",
   "start": "2026-12-25T19:30:00Z",
-  "status": "scheduled"
+  "status": "inprogress"
  },
  "401909099": {
   "away": "PHI",
