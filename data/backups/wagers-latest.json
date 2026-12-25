@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-24T15:38:01Z",
- "count": 100,
+ "backedUpAt": "2026-12-25T15:38:24Z",
+ "count": 106,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -518,6 +518,43 @@
    "stake": 10,
    "status": "loss"
   },
+  "48e0Uxi1l9QmfS8yL88i": {
+   "_updated": "2026-12-25T15:36:02.499017Z",
+   "boost": null,
+   "createdAt": "2026-12-25T15:36:02.444Z",
+   "eventID": "4CTIQY2R6xun4PpbpEpR",
+   "game": "DEN at GSW",
+   "gameDate": "2026-12-25",
+   "gameStart": "2026-12-26T03:30:00.000Z",
+   "legs": [
+    {
+     "alt": false,
+     "betType": "ml",
+     "book": "fanduel",
+     "entity": "away",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-away-game-ml-away",
+     "odds": -198,
+     "opposing": "points-home-game-ml-home",
+     "period": "game",
+     "player": null,
+     "short": "DEN ML",
+     "side": "away",
+     "stat": "points",
+     "team": "DEN"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2026-12-25T15:36:02.423Z",
+   "player": "Mio",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 20,
+   "status": "open"
+  },
   "4h8COUZPDkm3ASVMzR4k": {
    "_updated": "2026-10-30T00:15:21.902719Z",
    "boost": null,
@@ -633,6 +670,43 @@
    "stage": "regular",
    "stake": 20,
    "status": "loss"
+  },
+  "5Op552pBPOiwCw1EiyB1": {
+   "_updated": "2026-12-25T15:36:00.875738Z",
+   "boost": null,
+   "createdAt": "2026-12-25T15:36:00.766Z",
+   "eventID": "ZqWqIWpjYEFcEYQJVb3u",
+   "game": "PHI at LAL",
+   "gameDate": "2026-12-25",
+   "gameStart": "2026-12-25T22:00:00.000Z",
+   "legs": [
+    {
+     "alt": false,
+     "betType": "ml",
+     "book": "fanduel",
+     "entity": "home",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-home-game-ml-home",
+     "odds": -106,
+     "opposing": "points-away-game-ml-away",
+     "period": "game",
+     "player": null,
+     "short": "LAL ML",
+     "side": "home",
+     "stat": "points",
+     "team": "LAL"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2026-12-25T15:36:00.369Z",
+   "player": "Mio",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 20,
+   "status": "open"
   },
   "5xPtMZltdhbO739Ba1yp": {
    "_updated": "2026-12-05T07:29:19.892751Z",
@@ -1003,6 +1077,43 @@
    "stage": "regular",
    "stake": 17,
    "status": "loss"
+  },
+  "Ak3WJFguzGbztJMphoU3": {
+   "_updated": "2026-12-25T15:36:02.362731Z",
+   "boost": null,
+   "createdAt": "2026-12-25T15:36:01.835Z",
+   "eventID": "HDGSeSjVrZ6E3Xw8UoG4",
+   "game": "OKC at MIN",
+   "gameDate": "2026-12-25",
+   "gameStart": "2026-12-26T01:00:00.000Z",
+   "legs": [
+    {
+     "alt": false,
+     "betType": "ml",
+     "book": "fanduel",
+     "entity": "home",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-home-game-ml-home",
+     "odds": -180,
+     "opposing": "points-away-game-ml-away",
+     "period": "game",
+     "player": null,
+     "short": "MIN ML",
+     "side": "home",
+     "stat": "points",
+     "team": "MIN"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2026-12-25T15:36:01.808Z",
+   "player": "Mio",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 20,
+   "status": "open"
   },
   "BKvYu8SFxWa50myUvgyh": {
    "_updated": "2026-11-20T08:28:26.833771Z",
@@ -1814,6 +1925,47 @@
    "stage": "regular",
    "stake": 71.29,
    "status": "loss"
+  },
+  "J6z6zSwMs8MmrljUHTyk": {
+   "_updated": "2026-12-25T15:36:01.304480Z",
+   "boost": {
+    "id": "christmas",
+    "label": "1.5x Christmas",
+    "mult": 1.5
+   },
+   "createdAt": "2026-12-25T15:36:01.259Z",
+   "eventID": "GjPKk2Kh70oe3QsQqEok",
+   "game": "MIA at BOS",
+   "gameDate": "2026-12-25",
+   "gameStart": "2026-12-25T19:30:00.000Z",
+   "legs": [
+    {
+     "alt": false,
+     "betType": "ml",
+     "book": "fanduel",
+     "entity": "away",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-away-game-ml-away",
+     "odds": 190,
+     "opposing": "points-home-game-ml-home",
+     "period": "game",
+     "player": null,
+     "short": "MIA ML",
+     "side": "away",
+     "stat": "points",
+     "team": "MIA"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2026-12-25T15:36:01.238Z",
+   "player": "Mio",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 20,
+   "status": "open"
   },
   "J9k87g3xl2d9G7qHXpYG": {
    "_updated": "2026-11-08T08:12:24.900241Z",
@@ -5328,6 +5480,81 @@
    "stake": 20,
    "status": "win"
   },
+  "ogP26458qFVzbdeQYoIo": {
+   "_updated": "2026-12-24T17:12:09.173942Z",
+   "boost": {
+    "id": "christmas",
+    "label": "1.5x Christmas",
+    "mult": 1.5
+   },
+   "createdAt": "2026-12-24T17:12:09.093Z",
+   "eventID": "4CTIQY2R6xun4PpbpEpR",
+   "game": "DEN at GSW",
+   "gameDate": "2026-12-25",
+   "gameStart": "2026-12-26T03:30:00.000Z",
+   "legs": [
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "all",
+     "line": 240.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -166,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "short": "Game Under 240.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "STEPHEN_CURRY_1_NBA",
+     "line": 30.5,
+     "name": "Stephen Curry Points",
+     "oddID": "points-STEPHEN_CURRY_1_NBA-game-ou-under",
+     "odds": -200,
+     "opposing": "points-STEPHEN_CURRY_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "STEPHEN_CURRY_1_NBA",
+     "short": "Stephen Curry Points Under 30.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "GSW"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "NIKOLA_JOKIC_1_NBA",
+     "line": 27.5,
+     "name": "Nikola Joki\u0107 Points",
+     "oddID": "points-NIKOLA_JOKIC_1_NBA-game-ou-under",
+     "odds": -190,
+     "opposing": "points-NIKOLA_JOKIC_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "NIKOLA_JOKIC_1_NBA",
+     "short": "Nikola Joki\u0107 Points Under 27.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "DEN"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2026-12-24T17:12:07.731Z",
+   "player": "Beekie",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 20,
+   "status": "open"
+  },
   "puFtCq3PoRJexitmYneF": {
    "_updated": "2026-12-12T05:48:34.602425Z",
    "boost": {
@@ -5647,6 +5874,43 @@
    "stage": "regular",
    "stake": 25.04,
    "status": "loss"
+  },
+  "r99Q0Fv4dv0mxJ1bI0Pj": {
+   "_updated": "2026-12-25T15:36:01.016419Z",
+   "boost": null,
+   "createdAt": "2026-12-25T15:36:00.928Z",
+   "eventID": "S6QZym7NArEYy7Y7pFpN",
+   "game": "SAS at NYK",
+   "gameDate": "2026-12-25",
+   "gameStart": "2026-12-25T17:00:00.000Z",
+   "legs": [
+    {
+     "alt": false,
+     "betType": "ml",
+     "book": "fanduel",
+     "entity": "away",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-away-game-ml-away",
+     "odds": -196,
+     "opposing": "points-home-game-ml-home",
+     "period": "game",
+     "player": null,
+     "short": "SAS ML",
+     "side": "away",
+     "stat": "points",
+     "team": "SAS"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2026-12-25T15:36:00.901Z",
+   "player": "Mio",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 20,
+   "status": "open"
   },
   "rSK7zEoZgZzRy0osCHTx": {
    "_updated": "2026-11-11T08:24:19.555354Z",
