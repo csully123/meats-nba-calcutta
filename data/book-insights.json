@@ -4815,6 +4815,109 @@
     "why": "The best number on the board is the one the schedule moved and the market did not. Detroit won at Oklahoma City last night, landed in Atlanta around 2:54 am, and plays its third game in four nights without Cade Cunningham or Jalen Duren. Atlanta has had two days off and defends at the 4th-best rating in the league (111.0). At -1.5, the market prices this like a neutral game. Take the rested home team."
    },
    "updated": "2026-12-23T13:58:25Z"
+  },
+  "2026-12-25": {
+   "parlay": {
+    "eventID": "HDGSeSjVrZ6E3Xw8UoG4",
+    "legs": [
+     {
+      "label": "Timberwolves -5.5",
+      "line": -5.5,
+      "oddID": "points-home-game-sp-home",
+      "odds": -105
+     },
+     {
+      "label": "LaMelo Ball over 3.5 threes",
+      "line": 3.5,
+      "oddID": "threePointersMade-LAMELO_BALL_1_NBA-game-ou-over",
+      "odds": -146
+     }
+    ],
+    "price": 229,
+    "why": "Oklahoma City is playing its third game in four nights without Holmgren, Jalen Williams, Mitchell or Wallace, and its defense already allows a league-high 15.8 made threes. Minnesota leads the league in three-point percentage and ranks third in defensive rating, and with Edwards, Hyland and Shannon out, Ball's 33.7 percent usage means he takes the open looks. The script is the Wolves stretching the floor on tired legs and pulling away late."
+   },
+   "personal": {
+    "Beekie": {
+     "eventID": "S6QZym7NArEYy7Y7pFpN",
+     "legs": [
+      {
+       "label": "Under 219.5 (alt)",
+       "line": 219.5,
+       "oddID": "points-all-game-ou-under",
+       "odds": -194
+      },
+      {
+       "label": "Brunson under 27.5 points (alt)",
+       "line": 27.5,
+       "oddID": "points-JALEN_BRUNSON_1_NBA-game-ou-under",
+       "odds": -170
+      },
+      {
+       "label": "Towns under 21.5 points (alt)",
+       "line": 21.5,
+       "oddID": "points-KARLANTHONY_TOWNS_1_NBA-game-ou-under",
+       "odds": -190
+      }
+     ],
+     "price": 267,
+     "why": "Your kind of build: three unders, each bought to a safer number, landing in the plus-price band where you win. The Knicks are 29th in pace and face the league's stingiest defense by opponent effective field goal rate, Brunson is shooting through a sore wrist, and Towns has Wembanyama on him. A slow noon game is under weather."
+    },
+    "Kev": {
+     "eventID": "S6QZym7NArEYy7Y7pFpN",
+     "legs": [
+      {
+       "label": "Wembanyama over 27.5 points (alt)",
+       "line": 27.5,
+       "oddID": "points-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+       "odds": -180
+      }
+     ],
+     "price": -180,
+     "why": "You are at your best on singles and props, and Wembanyama is your guy. Here is the safer number you like to buy: he averages 32.2 points on a 42.6 percent usage rate, Fox is out so the Spurs lean on him even more, and the Knicks' backup centers are thin if Towns gets in foul trouble. Keep it a single; your parlays are where the losses live."
+    },
+    "Mio": {
+     "eventID": "GjPKk2Kh70oe3QsQqEok",
+     "legs": [
+      {
+       "label": "Celtics -2.5 (alt)",
+       "line": -2.5,
+       "oddID": "points-home-game-sp-home",
+       "odds": -194
+      },
+      {
+       "label": "Tatum over 39.5 PRA (alt)",
+       "line": 39.5,
+       "oddID": "points+rebounds+assists-JAYSON_TATUM_1_NBA-game-ou-over",
+       "odds": -245
+      }
+     ],
+     "price": 113,
+     "why": "Two legs, both bought down, a PRA combo and a Boston side: that is your winning formula. The Celtics have won 10 straight and are first in defensive rating, Miami is on its fourth game in six nights, and Tatum is putting up 27.7 points, 7.7 rebounds and 6.6 assists, so 39.5 sits well under his average of 42."
+    },
+    "Sulliver": {
+     "eventID": "4CTIQY2R6xun4PpbpEpR",
+     "legs": [
+      {
+       "label": "Jamal Murray over 2.5 threes",
+       "line": 2.5,
+       "oddID": "threePointersMade-JAMAL_MURRAY_1_NBA-game-ou-over",
+       "odds": -110
+      }
+     ],
+     "price": -110,
+     "why": "You like overs on star guards, so keep that idea but take it as a single at near-even money, where your bets have done best. Murray averages 3.3 threes and hit 4.0 a game over his last three, and Golden State allows 13.9 threes a night while playing its third game in four nights. Skip the parlay and the boost here."
+    }
+   },
+   "single": {
+    "eventID": "ZqWqIWpjYEFcEYQJVb3u",
+    "label": "Lakers moneyline",
+    "line": null,
+    "oddID": "points-home-game-ml-home",
+    "odds": -108,
+    "team": "LAL",
+    "why": "Philadelphia is the wrong team to be laying anything with: 3-7 in its last 10, no Embiid, 27th in opponent effective field goal rate and 29th in paint defense, and it just crossed three time zones to open a five-game trip. The market moved five full points for Luka's absence, but the Lakers are still second in effective field goal rate at home with Reaves running the offense and Kessler owning the paint. LeBron's revenge story is the noise the line is already pricing."
+   },
+   "updated": "2026-12-25T13:56:13Z"
   }
  },
  "games": {
@@ -6146,6 +6249,104 @@
     "why": "Orlando is 1-6 at home and has not covered once there, per SI, while Chicago is 13-6 against the spread as an underdog. The Magic's 23rd-ranked offense and 27th-ranked pace make a nine-point win hard to build, and coming home after a road sweep is a classic flat spot."
    },
    "updated": "2026-12-10T13:54:14Z"
+  },
+  "4CTIQY2R6xun4PpbpEpR": {
+   "angles": [
+    "Curry questionable, elbow swelling",
+    "GSW 3rd game in 4 nights",
+    "DEN won last two by 22 and 38",
+    "GSW 27th in turnover rate",
+    "Murray 4.0 threes last three"
+   ],
+   "away": "DEN",
+   "blurb": "Denver is 16-12 and has won two straight on its road trip, 126-88 over the Clippers and 132-110 over the Lakers; Golden State is 15-15 after a 114-109 loss to the Clippers. The Nuggets are fourth in effective field goal rate and sixth in pace, and the Warriors are 27th in turnover rate. Curry is questionable with a swollen right elbow, per NBC Sports Bay Area, and Golden State is 4-9 without him per OddsTrader. The Warriors are on their third game in four nights, Denver closes its trip. Nuggets -4.5 and 234.5 lean Denver, more so if Curry sits.",
+   "date": "2026-12-25",
+   "home": "GSW",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Right elbow management; without him Golden State loses its offense and is 4-9 this season.",
+     "player": "Stephen Curry",
+     "stats": "29.8 pts, 5.1 threes this season",
+     "status": "Questionable",
+     "team": "GSW"
+    },
+    {
+     "impact": "Medium",
+     "note": "Left abdominal management; expected to play and anchor the defense on Jokic.",
+     "player": "Draymond Green",
+     "stats": "4.2 pts, 6.0 ast this season",
+     "status": "Probable",
+     "team": "GSW"
+    },
+    {
+     "impact": "Medium",
+     "note": "Left knee management removes a bench guard and perimeter defender.",
+     "player": "De'Anthony Melton",
+     "stats": "9.2 pts this season",
+     "status": "Out",
+     "team": "GSW"
+    },
+    {
+     "impact": "Medium",
+     "note": "Away from the team; Golden State is thin at center.",
+     "player": "Kristaps Porzingis",
+     "stats": "Starting-caliber big",
+     "status": "Out",
+     "team": "GSW"
+    },
+    {
+     "impact": "Low",
+     "note": "Right ACL recovery; already out of the rotation all season.",
+     "player": "Jimmy Butler III",
+     "stats": "Has not debuted this season",
+     "status": "Out",
+     "team": "GSW"
+    },
+    {
+     "impact": "Low",
+     "note": "Left patellar tendon surgery recovery.",
+     "player": "Moses Moody",
+     "stats": "Rotation wing",
+     "status": "Out",
+     "team": "GSW"
+    },
+    {
+     "impact": "Medium",
+     "note": "Personal reasons; Denver loses a bench scorer.",
+     "player": "DeMar DeRozan",
+     "stats": "9.6 pts this season",
+     "status": "Out",
+     "team": "DEN"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Nuggets -4.5",
+      "line": -4.5,
+      "oddID": "points-away-game-sp-away",
+      "odds": -118
+     },
+     {
+      "label": "Jokic over 9.5 assists",
+      "line": 9.5,
+      "oddID": "assists-NIKOLA_JOKIC_1_NBA-game-ou-over",
+      "odds": 100
+     }
+    ],
+    "price": 269,
+    "why": "Golden State turns it over at the 27th-highest rate and is on its third game in four nights, so Denver should control the tempo. The script is Jokic carving up a tired defense as a passer, at 9.0 assists a game this season and 9.7 over his last three."
+   },
+   "single": {
+    "label": "Jamal Murray over 2.5 threes",
+    "line": 2.5,
+    "oddID": "threePointersMade-JAMAL_MURRAY_1_NBA-game-ou-over",
+    "odds": -110,
+    "team": "DEN",
+    "why": "Murray averages 3.3 threes and has made 4.0 a game over his last three, and Golden State allows 13.9 threes a night, 22nd in the league. A tired Warriors team on its third game in four nights is the right spot for his volume."
+   },
+   "updated": "2026-12-25T13:56:13Z"
   },
   "4Ek2VGogcmGQKH2v12f4": {
    "angles": [
@@ -12382,6 +12583,56 @@
    },
    "updated": "2026-11-08T13:52:45Z"
   },
+  "GjPKk2Kh70oe3QsQqEok": {
+   "angles": [
+    "BOS 10 straight wins",
+    "BOS 1st in defensive rating",
+    "MIA 27th in opponent three-point pct",
+    "MIA 4th game in 6 nights",
+    "Spoelstra 9-0 on Christmas"
+   ],
+   "away": "MIA",
+   "blurb": "Boston is 22-8 and rolling on 10 straight wins, the last a 107-104 overtime escape against Portland; Miami is 20-10 but just got hammered 143-110 at home by Chicago. The Celtics are first in defensive rating and in opponent three-point percentage, while Miami plays the league's fastest pace and allows opponents 37.6 percent from three, 27th. Boston is fourth in three-point rate, so its shooters get a soft target. Miami is on its fourth game in six nights, though Spoelstra is 9-0 on Christmas per OddsTrader. Celtics -6.5 and 227.5 lean Boston behind its jumpers.",
+   "date": "2026-12-25",
+   "home": "BOS",
+   "injuries": [
+    {
+     "impact": "Low",
+     "note": "Wisdom teeth extraction; minor loss of frontcourt depth.",
+     "player": "Amari Williams",
+     "stats": "Reserve big",
+     "status": "Out",
+     "team": "BOS"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Celtics -6.5",
+      "line": -6.5,
+      "oddID": "points-home-game-sp-home",
+      "odds": -108
+     },
+     {
+      "label": "Paul George over 2.5 threes",
+      "line": 2.5,
+      "oddID": "threePointersMade-PAUL_GEORGE_1_NBA-game-ou-over",
+      "odds": -166
+     }
+    ],
+    "price": 209,
+    "why": "Boston wins this one from deep: it is fourth in three-point rate and third in accuracy, and Miami ranks 27th defending the arc. George averages 3.0 threes and hit 4.7 per game over his last three, and a Celtics barrage is exactly how they pull away from a tired Heat team."
+   },
+   "single": {
+    "label": "Tatum over 28.5 points",
+    "line": 28.5,
+    "oddID": "points-JAYSON_TATUM_1_NBA-game-ou-over",
+    "odds": -106,
+    "team": "BOS",
+    "why": "Tatum is averaging 27.7 points with a 39 percent usage rate and has scored 32 per game over his last three. Miami allows the sixth-worst three-point percentage in the league and plays at the fastest pace, which adds possessions for a high-volume shooter."
+   },
+   "updated": "2026-12-25T13:56:13Z"
+  },
   "GjXCvh8mMGBUweiItPMp": {
    "angles": [
     "WAS last game of 4-game trip",
@@ -13209,6 +13460,128 @@
     "why": "Philadelphia is laying 7.5 without Embiid on the front end of a back-to-back, and its defense has given up 121.7 per 100 over the last three. Indiana has won two straight and held opponents to 110 or fewer in 7 of 13 games, so this number is a point or two too big."
    },
    "updated": "2026-11-15T13:54:10Z"
+  },
+  "HDGSeSjVrZ6E3Xw8UoG4": {
+   "angles": [
+    "OKC 3rd game in 4 nights",
+    "OKC missing Holmgren and Jalen Williams",
+    "MIN 1st in three-point pct",
+    "OKC 30th in threes allowed",
+    "Edwards out, LaMelo usage up"
+   ],
+   "away": "OKC",
+   "blurb": "Minnesota is 21-10 and won 104-96 in Milwaukee last time out; the Thunder are 16-14 and beat New Orleans 108-98 on the second night of a road trip. Oklahoma City is down five rotation players, including Holmgren and Jalen Williams, and plays its third game in four nights. The Wolves are third in defensive rating and first in three-point percentage, while OKC allows the most made threes in the league. It is Minnesota's first home Christmas game, per StupidDope, and the line has swung nine points since August per OddsTrader. Wolves -5.5 and 223.5 lean Minnesota and its shooters.",
+   "date": "2026-12-25",
+   "home": "MIN",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Right knee recovery; the Thunder lose their rim protector and stretch big.",
+     "player": "Chet Holmgren",
+     "stats": "Starting big",
+     "status": "Out",
+     "team": "OKC"
+    },
+    {
+     "impact": "High",
+     "note": "Left ankle surgery leaves Gilgeous-Alexander with little creation help.",
+     "player": "Jalen Williams",
+     "stats": "Second star wing",
+     "status": "Out",
+     "team": "OKC"
+    },
+    {
+     "impact": "High",
+     "note": "Torn ACL and MCL, out for the season; OKC's second-leading scorer is gone.",
+     "player": "Ajay Mitchell",
+     "stats": "18.0 pts this season",
+     "status": "Out",
+     "team": "OKC"
+    },
+    {
+     "impact": "Medium",
+     "note": "Left shoulder surgery costs OKC a key perimeter defender.",
+     "player": "Cason Wallace",
+     "stats": "Rotation guard",
+     "status": "Out",
+     "team": "OKC"
+    },
+    {
+     "impact": "Low",
+     "note": "Illness thins the frontcourt further.",
+     "player": "Jaylin Williams",
+     "stats": "2.5 pts, 3.8 reb this season",
+     "status": "Out",
+     "team": "OKC"
+    },
+    {
+     "impact": "High",
+     "note": "Right knee arthroscopy; Minnesota is 18-9 without him, with LaMelo Ball carrying the offense.",
+     "player": "Anthony Edwards",
+     "stats": "29.3 pts in 3 games",
+     "status": "Out",
+     "team": "MIN"
+    },
+    {
+     "impact": "Medium",
+     "note": "Right ankle sprain removes a bench scorer, pushing more shots to Ball and Dosunmu.",
+     "player": "Bones Hyland",
+     "stats": "13.2 pts this season",
+     "status": "Out",
+     "team": "MIN"
+    },
+    {
+     "impact": "Medium",
+     "note": "Left wrist contusion takes away another wing scorer.",
+     "player": "Terrence Shannon Jr.",
+     "stats": "13.9 pts this season",
+     "status": "Out",
+     "team": "MIN"
+    },
+    {
+     "impact": "Medium",
+     "note": "Right foot and heel management; his absence would shorten the forward rotation.",
+     "player": "Jonathan Kuminga",
+     "stats": "14.5 pts, 5.7 reb this season",
+     "status": "Questionable",
+     "team": "MIN"
+    },
+    {
+     "impact": "Low",
+     "note": "Still working back from Achilles surgery; would be a bonus shooter if active.",
+     "player": "Donte DiVincenzo",
+     "stats": "Guard returning from Achilles repair",
+     "status": "Questionable",
+     "team": "MIN"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Timberwolves -5.5",
+      "line": -5.5,
+      "oddID": "points-home-game-sp-home",
+      "odds": -105
+     },
+     {
+      "label": "LaMelo Ball over 3.5 threes",
+      "line": 3.5,
+      "oddID": "threePointersMade-LAMELO_BALL_1_NBA-game-ou-over",
+      "odds": -146
+     }
+    ],
+    "price": 229,
+    "why": "OKC is on its third game in four nights with five rotation players out, and it gives up a league-high 15.8 made threes. Minnesota leads the NBA in three-point percentage, so the script is the Wolves pulling away from deep with Ball, who averages 3.4 threes, firing first."
+   },
+   "single": {
+    "label": "LaMelo Ball over 22.5 points",
+    "line": 22.5,
+    "oddID": "points-LAMELO_BALL_1_NBA-game-ou-over",
+    "odds": -125,
+    "team": "MIN",
+    "why": "With Edwards, Hyland and Shannon all out, Ball carries a 33.7 percent usage rate and has scored 26 per game over his last three. He gets a tired, short-handed Thunder defense that allows the most made threes in the league."
+   },
+   "updated": "2026-12-25T13:56:13Z"
   },
   "HVFBS1tAJQq9a4QdTQQ9": {
    "angles": [
@@ -17862,6 +18235,88 @@
    },
    "updated": "2026-12-12T13:45:50Z"
   },
+  "S6QZym7NArEYy7Y7pFpN": {
+   "angles": [
+    "SAS 1st in net rating",
+    "NYK lost 3 straight, 3-7 last 10",
+    "Both bottom-10 pace, total 213.5",
+    "SAS 4th game in 6 nights",
+    "Knicks guard depth thin, McBride and Shamet out"
+   ],
+   "away": "SAS",
+   "blurb": "The Spurs are 26-6 and 9-1 in their last 10, most recently grinding out a 94-90 win in Brooklyn; the Knicks are 15-15 and have dropped three straight, including a 127-114 home loss to Utah. San Antonio is first in net rating (+10.2) and holds opponents to the league's lowest effective field goal rate, against a Knicks offense that is 29th in free-throw rate and, per The Ringer, among the worst at finishing at the rim. It is the Finals rematch, with the Spurs on their fourth game in six nights. Spurs -5.5 and 213.5 point to a slow, defensive game that leans San Antonio.",
+   "date": "2026-12-25",
+   "home": "NYK",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Right hamstring strain; the Spurs lose their veteran starting point guard and lean harder on Castle and Harper.",
+     "player": "De'Aaron Fox",
+     "stats": "12.2 pts, 5.7 ast this season",
+     "status": "Out",
+     "team": "SAS"
+    },
+    {
+     "impact": "Medium",
+     "note": "Right hamstring strain takes a physical bench wing out of the rotation.",
+     "player": "Keldon Johnson",
+     "stats": "8.2 pts, 5.2 reb this season",
+     "status": "Out",
+     "team": "SAS"
+    },
+    {
+     "impact": "Medium",
+     "note": "Right calf strain removes the Knicks' best bench shooter.",
+     "player": "Landry Shamet",
+     "stats": "11.8 pts in 28.6 min this season",
+     "status": "Out",
+     "team": "NYK"
+    },
+    {
+     "impact": "Medium",
+     "note": "Left athletic pubalgia leaves New York short a backup guard and point-of-attack defender.",
+     "player": "Miles McBride",
+     "stats": "6.8 pts this season",
+     "status": "Out",
+     "team": "NYK"
+    },
+    {
+     "impact": "Low",
+     "note": "Right plantar fasciitis; another bench scorer the thin Knicks backcourt may not have.",
+     "player": "Jordan Clarkson",
+     "stats": "Bench guard",
+     "status": "Questionable",
+     "team": "NYK"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Under 213.5",
+      "line": 213.5,
+      "oddID": "points-all-game-ou-under",
+      "odds": -110
+     },
+     {
+      "label": "Wembanyama over 11.5 rebounds",
+      "line": 11.5,
+      "oddID": "rebounds-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+      "odds": -136
+     }
+    ],
+    "price": 231,
+    "why": "Both teams sit in the bottom half in pace and the Knicks are 28th in average game total, so this should be a half-court rock fight. More misses means more boards for Wembanyama, who averages 12.7 rebounds and 13.7 over his last three."
+   },
+   "single": {
+    "label": "Spurs -5.5",
+    "line": -5.5,
+    "oddID": "points-away-game-sp-away",
+    "odds": -104,
+    "team": "SAS",
+    "why": "The Knicks have lost three straight and their defense has allowed 119.9 per 100 over that stretch, while San Antonio owns the league's best net rating and lowest opponent effective field goal rate. With McBride and Shamet out, New York has no bench creation to survive Wembanyama's minutes."
+   },
+   "updated": "2026-12-25T13:56:13Z"
+  },
   "SHvnat0tA70LqQ9tHYvT": {
    "angles": [
     "LAC 0-7 on the road",
@@ -22235,6 +22690,80 @@
     "why": "Mitchell averages 8.8 assists (2nd in the NBA) and 10.0 over his last three, in a game featuring two top-6 pace teams. If Giannis sits, more of the offense runs through Mitchell's hands; if he plays, the shooters around him get open looks against a Pacers defense 26th in opponent three-point percentage."
    },
    "updated": "2026-12-07T13:47:36Z"
+  },
+  "ZqWqIWpjYEFcEYQJVb3u": {
+   "angles": [
+    "Luka out, Reaves usage up",
+    "LeBron revenge game vs Lakers",
+    "PHI 3-7 last 10, no Embiid",
+    "PHI 27th in opponent eFG",
+    "PHI crossed 3 time zones, trip opener"
+   ],
+   "away": "PHI",
+   "blurb": "The Lakers are 23-7 but lost Luka Doncic to a quad contusion in Wednesday's 132-110 loss to Denver, per ESPN, and he is out. The 76ers are 19-11 yet 3-7 in their last 10, coming off a 124-97 home loss to Houston, and they play without Embiid. LeBron James returns to face the team that let him walk, per The Ringer. The Lakers are second in effective field goal rate and third in offensive rating, while Philadelphia is 27th in opponent effective field goal rate and starts a five-game trip after crossing three time zones. A pick'em at 219.5 leans to the Lakers at home.",
+   "date": "2026-12-25",
+   "home": "LAL",
+   "injuries": [
+    {
+     "impact": "High",
+     "note": "Right quad contusion; the Lakers lose the league's leading scorer and a 46 percent usage engine.",
+     "player": "Luka Doncic",
+     "stats": "36.3 pts, 7.8 ast this season",
+     "status": "Out",
+     "team": "LAL"
+    },
+    {
+     "impact": "High",
+     "note": "Left ankle sprain and bone bruise; Bona and Barlow split center minutes, weakening a paint defense already 29th.",
+     "player": "Joel Embiid",
+     "stats": "20.3 pts, 8.8 reb this season",
+     "status": "Out",
+     "team": "PHI"
+    },
+    {
+     "impact": "High",
+     "note": "Low back and sciatica management after sitting Wednesday; expected to play in his return to Los Angeles.",
+     "player": "LeBron James",
+     "stats": "18.0 pts, 6.6 ast this season",
+     "status": "Probable",
+     "team": "PHI"
+    },
+    {
+     "impact": "Low",
+     "note": "Right hamstring tightness; needed as a center with Embiid out.",
+     "player": "Adem Bona",
+     "stats": "3.2 pts, 4.5 reb this season",
+     "status": "Probable",
+     "team": "PHI"
+    }
+   ],
+   "parlay": {
+    "legs": [
+     {
+      "label": "Lakers moneyline",
+      "line": null,
+      "oddID": "points-home-game-ml-home",
+      "odds": -108
+     },
+     {
+      "label": "Walker Kessler over 11.5 rebounds",
+      "line": 11.5,
+      "oddID": "rebounds-WALKER_KESSLER_1_NBA-game-ou-over",
+      "odds": -118
+     }
+    ],
+    "price": 256,
+    "why": "With Embiid out, Kessler faces Bona and Barlow, and Philadelphia is 29th in offensive rebound rate, so the defensive glass is his. The script is the Lakers controlling the paint and the boards on the way to a home win, with Kessler at 11.2 rebounds a night and 12.3 over his last three."
+   },
+   "single": {
+    "label": "Lakers moneyline",
+    "line": null,
+    "oddID": "points-home-game-ml-home",
+    "odds": -108,
+    "team": "LAL",
+    "why": "The market moved five points for Luka, but Philadelphia is 3-7 in its last 10, has no Embiid and ranks 27th in opponent effective field goal rate. The Lakers are a top-three offense at home against a team that just flew across three time zones."
+   },
+   "updated": "2026-12-25T13:56:13Z"
   },
   "ZwreqgOw8hyXBglasOGp": {
    "angles": [
@@ -33692,24 +34221,24 @@
  },
  "players": {
   "Beekie": {
-   "settled": 27,
-   "text": "Beekie is the unders parlay builder: all 27 settled bets are three-leg parlays of points props and totals, with 44 of 54 props and 22 of 27 totals on the under. The record is 10-17, but the net is +567.70 because the hits pay. Alt legs bought to a safer number are 41-14 and props hit 32-20, while totals lag at 13-14. Tickets priced +131 to +300 are 10-9; long shots over +300 are 0-8. All 11 boosts went on parlays (5-6, average +317). Stakes average $14, bets go in nearly seven hours early, and none copy Claude. Read: a contrarian unders builder who should drop the totals.",
-   "updated": "2026-12-24T13:49:16Z"
+   "settled": 28,
+   "text": "Beekie only builds parlays, 28 of them at three legs each, and every leg is a points prop or a game total, nearly all unders: 46 of 56 props and 23 of 28 totals. Beekie buys a safer alt number on 71 percent of legs, and those alt legs went 42-15. The 10-18 record looks bad, but every win came at +131 to +300 (10-10 there), which is why the net is +544.7. The leaks are long shots (0-8 above +300) and game totals (13-15). All 11 boosts went on parlays at about +317, 5-6. Small stakes, placed early, never a Claude copy. Read: an under-and-alt parlay architect.",
+   "updated": "2026-12-25T13:56:32Z"
   },
   "Kev": {
    "settled": 25,
-   "text": "Kev is a singles guy who should stay one: his singles are 13-6, his parlays 1-5, and that gap is why a 14-11 record still sits at -97.70. He backs road teams (14 of 19 sided bets), buys a safer alt number on 47% of legs (10-6), and his heavy favorites are 6-2. Props are all overs (10-5), with five on Wembanyama and a taste for blocks. Most of his 10 boosts went on spreads, and they are 4-6. He averages about $37 a bet, puts six bets in within an hour of tip, and has copied Claude twice. Read: a road-favorite grinder who buys safety.",
-   "updated": "2026-12-24T13:49:16Z"
+   "text": "Kev is a singles grinder whose parlays keep leaking: 13-6 on singles but 1-5 on parlays, even though those parlay legs went 8-7. Props are his best market at 10-5, all overs, with Wembanyama his favorite name (five props) and the Spurs his most-backed team. He buys a safer alt number on nearly half his legs and those went 10-6, and he is 6-2 on heavy favorites. The ten boosts, mostly on spreads, went 4-6, and that plus the parlays is why a 14-11 record sits at -97.7. He usually bets about four hours before tip. Read: a chalk-and-props singles bettor who should stop parlaying.",
+   "updated": "2026-12-25T13:56:32Z"
   },
   "Mio": {
-   "settled": 35,
-   "text": "Mio is the safety-first parlay grinder and the most consistent book in the group: 34 of 35 bets are parlays averaging 2.1 legs, 89% of legs are alt lines, and the record is 25-10 for +425.16. Tickets priced -131 to -199 are 18-3, and legs hit 56-15. PRA combo overs (19 legs) lead props that hit 26-7, spreads go 17-5, and underdog sides are a perfect 13-0. Memphis is the go-to team (7 bets), and boosts are 8-3 at an average -134. Long shots, 0-3, are the only real miss. Stakes run up to $100. Read: a grinder who buys safety two legs at a time.",
-   "updated": "2026-12-24T13:49:16Z"
+   "settled": 36,
+   "text": "Mio has the most reliable machine in the pool: 35 of 36 bets are parlays averaging just 2.1 legs, and those legs hit 57-16. Nearly every leg is an alt line bought to a safer number (52-14), so the slips land in the -131 to -199 range, where the record is 18-3. Props are mostly points-rebounds-assists combos, 31 of 36 overs, and underdog sides are 13-0. Memphis and Boston are the go-to teams. Boosts went 8-3 at an average of -134. The only leak is reaching: 0-6 at plus-money prices above +130. Read: a two-leg safety buyer who prints.",
+   "updated": "2026-12-25T13:56:32Z"
   },
   "Sulliver": {
    "settled": 11,
-   "text": "Sulliver is a star-points chaser still looking for traction: 2-9 over 11 settled bets, -145.05. Six of the 11 copied Claude's pick of the day, the most in the group. On his own he backs star points overs (Shai twice, Giannis, Kyrie, Wemby), and his props are 2-7, while parlays are 0-4. Plus-money tickets are 0-5 and near-even bets 2-3. Boosts went 1-4 at an average +246. He bets early, about eight hours before tip. Read: a star-points chaser on a small sample who should shorten the price.",
-   "updated": "2026-12-24T13:49:16Z"
+   "text": "Sulliver leans on Claude more than anyone: 6 of his 11 settled bets copied the pick of the day. On his own he likes overs on star guards, mostly points, and props have gone 2-7. Parlays are 0-4 with legs hitting 3 of 10, and plus-money bets are 0-5, while near-even singles (2-3) and spreads (3-3) are where he has held up. The five boosts went 1-4 at an average of +246. He bets early, about eight hours before tip. At 2-9 and -145.05 the fix is simple: fewer legs, shorter prices. Read: a star-overs bettor still looking for a lane.",
+   "updated": "2026-12-25T13:56:32Z"
   }
  },
  "results": {
@@ -39582,11 +40111,11 @@
  },
  "winOdds": {
   "odds": {
-   "Beekie": 64,
-   "Kev": 9,
-   "Mio": 17,
-   "Sulliver": 10
+   "Beekie": 61,
+   "Kev": 10,
+   "Mio": 18,
+   "Sulliver": 11
   },
-  "updated": "2026-12-24T13:49:16Z"
+  "updated": "2026-12-25T13:56:32Z"
  }
 }
