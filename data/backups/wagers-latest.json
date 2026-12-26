@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-25T15:38:24Z",
- "count": 106,
+ "backedUpAt": "2026-12-26T14:50:58Z",
+ "count": 107,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -672,13 +672,16 @@
    "status": "loss"
   },
   "5Op552pBPOiwCw1EiyB1": {
-   "_updated": "2026-12-25T15:36:00.875738Z",
+   "_updated": "2026-12-26T05:40:25.211768Z",
    "boost": null,
    "createdAt": "2026-12-25T15:36:00.766Z",
    "eventID": "ZqWqIWpjYEFcEYQJVb3u",
    "game": "PHI at LAL",
    "gameDate": "2026-12-25",
    "gameStart": "2026-12-25T22:00:00.000Z",
+   "legResults": [
+    "loss"
+   ],
    "legs": [
     {
      "alt": false,
@@ -698,15 +701,15 @@
      "team": "LAL"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -20,
+   "payout": 0,
    "placedAt": "2026-12-25T15:36:00.369Z",
    "player": "Mio",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-26T05:40:25Z",
    "stage": "regular",
    "stake": 20,
-   "status": "open"
+   "status": "loss"
   },
   "5xPtMZltdhbO739Ba1yp": {
    "_updated": "2026-12-05T07:29:19.892751Z",
@@ -1079,13 +1082,16 @@
    "status": "loss"
   },
   "Ak3WJFguzGbztJMphoU3": {
-   "_updated": "2026-12-25T15:36:02.362731Z",
+   "_updated": "2026-12-26T05:40:25.384509Z",
    "boost": null,
    "createdAt": "2026-12-25T15:36:01.835Z",
    "eventID": "HDGSeSjVrZ6E3Xw8UoG4",
    "game": "OKC at MIN",
    "gameDate": "2026-12-25",
    "gameStart": "2026-12-26T01:00:00.000Z",
+   "legResults": [
+    "loss"
+   ],
    "legs": [
     {
      "alt": false,
@@ -1105,15 +1111,15 @@
      "team": "MIN"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -20,
+   "payout": 0,
    "placedAt": "2026-12-25T15:36:01.808Z",
    "player": "Mio",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-26T05:40:25Z",
    "stage": "regular",
    "stake": 20,
-   "status": "open"
+   "status": "loss"
   },
   "BKvYu8SFxWa50myUvgyh": {
    "_updated": "2026-11-20T08:28:26.833771Z",
@@ -1927,7 +1933,7 @@
    "status": "loss"
   },
   "J6z6zSwMs8MmrljUHTyk": {
-   "_updated": "2026-12-25T15:36:01.304480Z",
+   "_updated": "2026-12-26T05:40:25.551789Z",
    "boost": {
     "id": "christmas",
     "label": "1.5x Christmas",
@@ -1938,6 +1944,9 @@
    "game": "MIA at BOS",
    "gameDate": "2026-12-25",
    "gameStart": "2026-12-25T19:30:00.000Z",
+   "legResults": [
+    "loss"
+   ],
    "legs": [
     {
      "alt": false,
@@ -1957,15 +1966,15 @@
      "team": "MIA"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": -20,
+   "payout": 0,
    "placedAt": "2026-12-25T15:36:01.238Z",
    "player": "Mio",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-26T05:40:25Z",
    "stage": "regular",
    "stake": 20,
-   "status": "open"
+   "status": "loss"
   },
   "J9k87g3xl2d9G7qHXpYG": {
    "_updated": "2026-11-08T08:12:24.900241Z",
@@ -2753,6 +2762,86 @@
    "stage": "cupfinal",
    "stake": 37.01,
    "status": "loss"
+  },
+  "R6VWbYZMZAD3pATOJDmy": {
+   "_updated": "2026-12-26T05:40:25.711299Z",
+   "boost": {
+    "id": "christmas",
+    "label": "1.5x Christmas",
+    "mult": 1.5
+   },
+   "createdAt": "2026-12-25T16:08:03.098Z",
+   "eventID": "S6QZym7NArEYy7Y7pFpN",
+   "game": "SAS at NYK",
+   "gameDate": "2026-12-25",
+   "gameStart": "2026-12-25T17:00:00.000Z",
+   "legResults": [
+    "win",
+    "win",
+    "win"
+   ],
+   "legs": [
+    {
+     "alt": false,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "VICTOR_WEMBANYAMA_1_NBA",
+     "line": 3.5,
+     "name": "Victor Wembanyama Blocks",
+     "oddID": "blocks-VICTOR_WEMBANYAMA_1_NBA-game-ou-under",
+     "odds": -144,
+     "opposing": "blocks-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "VICTOR_WEMBANYAMA_1_NBA",
+     "short": "Victor Wembanyama Blocks Under 3.5",
+     "side": "under",
+     "stat": "blocks",
+     "team": "SAS"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "VICTOR_WEMBANYAMA_1_NBA",
+     "line": 39.5,
+     "name": "Victor Wembanyama Pts + Reb + Ast",
+     "oddID": "points+rebounds+assists-VICTOR_WEMBANYAMA_1_NBA-game-ou-over",
+     "odds": -290,
+     "opposing": "points+rebounds+assists-VICTOR_WEMBANYAMA_1_NBA-game-ou-under",
+     "period": "game",
+     "player": "VICTOR_WEMBANYAMA_1_NBA",
+     "short": "Victor Wembanyama Pts + Reb + Ast Over 39.5 (alt)",
+     "side": "over",
+     "stat": "points+rebounds+assists",
+     "team": "SAS"
+    },
+    {
+     "alt": false,
+     "betType": "ml",
+     "book": "fanduel",
+     "entity": "away",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-away-game-ml-away",
+     "odds": -196,
+     "opposing": "points-home-game-ml-home",
+     "period": "game",
+     "player": null,
+     "short": "SAS ML",
+     "side": "away",
+     "stat": "points",
+     "team": "SAS"
+    }
+   ],
+   "net": 86.83,
+   "payout": 112.4,
+   "placedAt": "2026-12-25T16:08:01.571Z",
+   "player": "Kev",
+   "series": null,
+   "settledAt": "2026-12-26T05:40:25Z",
+   "stage": "regular",
+   "stake": 25.57,
+   "status": "win"
   },
   "RUSEHgEK98Kh1pR4DtJB": {
    "_updated": "2026-12-23T05:50:13.830613Z",
@@ -5876,13 +5965,16 @@
    "status": "loss"
   },
   "r99Q0Fv4dv0mxJ1bI0Pj": {
-   "_updated": "2026-12-25T15:36:01.016419Z",
+   "_updated": "2026-12-26T05:40:25.870040Z",
    "boost": null,
    "createdAt": "2026-12-25T15:36:00.928Z",
    "eventID": "S6QZym7NArEYy7Y7pFpN",
    "game": "SAS at NYK",
    "gameDate": "2026-12-25",
    "gameStart": "2026-12-25T17:00:00.000Z",
+   "legResults": [
+    "win"
+   ],
    "legs": [
     {
      "alt": false,
@@ -5902,15 +5994,15 @@
      "team": "SAS"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": 10.2,
+   "payout": 30.2,
    "placedAt": "2026-12-25T15:36:00.901Z",
    "player": "Mio",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-26T05:40:25Z",
    "stage": "regular",
    "stake": 20,
-   "status": "open"
+   "status": "win"
   },
   "rSK7zEoZgZzRy0osCHTx": {
    "_updated": "2026-11-11T08:24:19.555354Z",
