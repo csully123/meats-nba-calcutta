@@ -1,5 +1,5 @@
 {
- "backedUpAt": "2026-12-26T14:50:58Z",
+ "backedUpAt": "2026-12-27T15:15:48Z",
  "count": 107,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
@@ -519,13 +519,16 @@
    "status": "loss"
   },
   "48e0Uxi1l9QmfS8yL88i": {
-   "_updated": "2026-12-25T15:36:02.499017Z",
+   "_updated": "2026-12-27T05:30:16.871354Z",
    "boost": null,
    "createdAt": "2026-12-25T15:36:02.444Z",
    "eventID": "4CTIQY2R6xun4PpbpEpR",
    "game": "DEN at GSW",
    "gameDate": "2026-12-25",
    "gameStart": "2026-12-26T03:30:00.000Z",
+   "legResults": [
+    "win"
+   ],
    "legs": [
     {
      "alt": false,
@@ -545,15 +548,15 @@
      "team": "DEN"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": 10.1,
+   "payout": 30.1,
    "placedAt": "2026-12-25T15:36:02.423Z",
    "player": "Mio",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-27T05:30:16Z",
    "stage": "regular",
    "stake": 20,
-   "status": "open"
+   "status": "win"
   },
   "4h8COUZPDkm3ASVMzR4k": {
    "_updated": "2026-10-30T00:15:21.902719Z",
@@ -5570,7 +5573,7 @@
    "status": "win"
   },
   "ogP26458qFVzbdeQYoIo": {
-   "_updated": "2026-12-24T17:12:09.173942Z",
+   "_updated": "2026-12-27T05:30:16.996846Z",
    "boost": {
     "id": "christmas",
     "label": "1.5x Christmas",
@@ -5581,6 +5584,11 @@
    "game": "DEN at GSW",
    "gameDate": "2026-12-25",
    "gameStart": "2026-12-26T03:30:00.000Z",
+   "legResults": [
+    "win",
+    "win",
+    "win"
+   ],
    "legs": [
     {
      "alt": true,
@@ -5634,15 +5642,15 @@
      "team": "DEN"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": 80.06,
+   "payout": 100.06,
    "placedAt": "2026-12-24T17:12:07.731Z",
    "player": "Beekie",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-27T05:30:16Z",
    "stage": "regular",
    "stake": 20,
-   "status": "open"
+   "status": "win"
   },
   "puFtCq3PoRJexitmYneF": {
    "_updated": "2026-12-12T05:48:34.602425Z",
