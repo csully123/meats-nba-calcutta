@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-28T18:54:17Z",
- "count": 107,
+ "backedUpAt": "2026-12-29T16:26:52Z",
+ "count": 108,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -1567,6 +1567,68 @@
    "settledAt": "2026-11-05T08:27:05Z",
    "stage": "regular",
    "stake": 5,
+   "status": "loss"
+  },
+  "F7tmv6kCyLOdF1B4E22Q": {
+   "_updated": "2026-12-29T06:56:48.870206Z",
+   "boost": {
+    "id": "week:2026-12-28",
+    "label": "1.5x weekly",
+    "mult": 1.5
+   },
+   "createdAt": "2026-12-28T23:58:47.024Z",
+   "eventID": "BBxm80EWpEoBy3zQZe7e",
+   "game": "MIN at DEN",
+   "gameDate": "2026-12-28",
+   "gameStart": "2026-12-29T03:30:00.000Z",
+   "legResults": [
+    "loss",
+    "win"
+   ],
+   "legs": [
+    {
+     "alt": false,
+     "betType": "ml",
+     "book": "fanduel",
+     "entity": "home",
+     "line": null,
+     "name": "Moneyline",
+     "oddID": "points-home-game-ml-home",
+     "odds": -220,
+     "opposing": "points-away-game-ml-away",
+     "period": "game",
+     "player": null,
+     "short": "DEN ML",
+     "side": "home",
+     "stat": "points",
+     "team": "DEN"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "all",
+     "line": 242.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -370,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "short": "Game Under 242.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    }
+   ],
+   "net": -20,
+   "payout": 0,
+   "placedAt": "2026-12-28T23:58:46.580Z",
+   "player": "Mio",
+   "series": null,
+   "settledAt": "2026-12-29T06:56:48Z",
+   "stage": "regular",
+   "stake": 20,
    "status": "loss"
   },
   "FBqwdoBiSujl0a17Ucks": {
