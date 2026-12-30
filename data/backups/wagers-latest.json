@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-29T16:26:52Z",
- "count": 108,
+ "backedUpAt": "2026-12-30T15:58:47Z",
+ "count": 109,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -4872,6 +4872,81 @@
    "stage": "regular",
    "stake": 20.26,
    "status": "win"
+  },
+  "h1kNkhX5lo7oNxnr9c5I": {
+   "_updated": "2026-12-30T13:51:54.716532Z",
+   "boost": {
+    "id": "week:2026-12-28",
+    "label": "1.5x weekly",
+    "mult": 1.5
+   },
+   "createdAt": "2026-12-30T13:51:54.642Z",
+   "eventID": "rwZQTBPzv5v2gPew0mUf",
+   "game": "BOS at CHI",
+   "gameDate": "2026-12-30",
+   "gameStart": "2026-12-31T01:00:00.000Z",
+   "legs": [
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "all",
+     "line": 230.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -166,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "short": "Game Under 230.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "JAYSON_TATUM_1_NBA",
+     "line": 30.5,
+     "name": "Jayson Tatum Points",
+     "oddID": "points-JAYSON_TATUM_1_NBA-game-ou-under",
+     "odds": -185,
+     "opposing": "points-JAYSON_TATUM_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "JAYSON_TATUM_1_NBA",
+     "short": "Jayson Tatum Points Under 30.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "BOS"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "NORMAN_POWELL_1_NBA",
+     "line": 22.5,
+     "name": "Norman Powell Points",
+     "oddID": "points-NORMAN_POWELL_1_NBA-game-ou-under",
+     "odds": -230,
+     "opposing": "points-NORMAN_POWELL_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "NORMAN_POWELL_1_NBA",
+     "short": "Norman Powell Points Under 22.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "CHI"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2026-12-30T13:51:52.867Z",
+   "player": "Beekie",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 20,
+   "status": "open"
   },
   "hRrSmZyCKCK6AlvVjGEk": {
    "_updated": "2026-10-27T16:58:32.597814Z",
