@@ -1,5 +1,5 @@
 {
- "backedUpAt": "2026-12-30T15:58:47Z",
+ "backedUpAt": "2026-12-31T16:18:06Z",
  "count": 109,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
@@ -4874,7 +4874,7 @@
    "status": "win"
   },
   "h1kNkhX5lo7oNxnr9c5I": {
-   "_updated": "2026-12-30T13:51:54.716532Z",
+   "_updated": "2026-12-31T06:01:55.789818Z",
    "boost": {
     "id": "week:2026-12-28",
     "label": "1.5x weekly",
@@ -4885,6 +4885,11 @@
    "game": "BOS at CHI",
    "gameDate": "2026-12-30",
    "gameStart": "2026-12-31T01:00:00.000Z",
+   "legResults": [
+    "win",
+    "win",
+    "win"
+   ],
    "legs": [
     {
      "alt": true,
@@ -4938,15 +4943,15 @@
      "team": "CHI"
     }
    ],
-   "net": null,
-   "payout": null,
+   "net": 76.25,
+   "payout": 96.25,
    "placedAt": "2026-12-30T13:51:52.867Z",
    "player": "Beekie",
    "series": null,
-   "settledAt": null,
+   "settledAt": "2026-12-31T06:01:55Z",
    "stage": "regular",
    "stake": 20,
-   "status": "open"
+   "status": "win"
   },
   "hRrSmZyCKCK6AlvVjGEk": {
    "_updated": "2026-10-27T16:58:32.597814Z",
