@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2026-12-31T16:18:06Z",
- "count": 109,
+ "backedUpAt": "2027-01-01T16:34:36Z",
+ "count": 110,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -3284,6 +3284,50 @@
    "settledAt": "2026-11-10T08:25:15Z",
    "stage": "regular",
    "stake": 50,
+   "status": "win"
+  },
+  "TFOKYaQS5fLUFMZP76Cx": {
+   "_updated": "2027-01-01T06:35:25.257343Z",
+   "boost": {
+    "id": "week:2026-12-28",
+    "label": "1.5x weekly",
+    "mult": 1.5
+   },
+   "createdAt": "2026-12-31T21:14:20.470Z",
+   "eventID": "Flxbrjs5eWPOYUPsGBjp",
+   "game": "BKN at SAC",
+   "gameDate": "2026-12-31",
+   "gameStart": "2026-12-31T23:00:00.000Z",
+   "legResults": [
+    "win"
+   ],
+   "legs": [
+    {
+     "alt": true,
+     "betType": "sp",
+     "book": "fanduel",
+     "entity": "away",
+     "line": -4.5,
+     "name": "Spread",
+     "oddID": "points-away-game-sp-away",
+     "odds": -122,
+     "opposing": "points-home-game-sp-home",
+     "period": "game",
+     "player": null,
+     "short": "BKN -4.5 (alt)",
+     "side": "away",
+     "stat": "points",
+     "team": "BKN"
+    }
+   ],
+   "net": 46.95,
+   "payout": 94.23,
+   "placedAt": "2026-12-31T21:14:19.867Z",
+   "player": "Kev",
+   "series": null,
+   "settledAt": "2027-01-01T06:35:25Z",
+   "stage": "regular",
+   "stake": 47.28,
    "status": "win"
   },
   "U3TJHnVg7En3DN7BZgGL": {
