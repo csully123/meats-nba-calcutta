@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:03:29+00:00",
+ "updated": "2027-01-02T04:18:41+00:00",
  "games": {
   "2027-01-01|SAS at WAS": {
    "espnId": "401910235",
@@ -238,7 +238,7 @@
    "espnId": "401910236",
    "status": "final",
    "period": 4,
-   "clock": "0.0",
+   "clock": "12:00",
    "detail": "Final",
    "home": "DET",
    "away": "ORL",
@@ -501,7 +501,7 @@
    "espnId": "401910237",
    "status": "final",
    "period": 4,
-   "clock": "0.0",
+   "clock": "12:00",
    "detail": "Final",
    "home": "TOR",
    "away": "LAC",
@@ -570,7 +570,7 @@
     },
     "Yanic Konan Niederhauser": {
      "pts": 9,
-     "reb": 8,
+     "reb": 7,
      "ast": 0,
      "threes": 0,
      "stl": 0,
@@ -605,7 +605,7 @@
      "threes": 0,
      "stl": 0,
      "blk": 0,
-     "to": 3,
+     "to": 2,
      "min": 29
     },
     "Cam Christie": {
@@ -643,7 +643,7 @@
      "reb": 5,
      "ast": 2,
      "threes": 2,
-     "stl": 8,
+     "stl": 9,
      "blk": 0,
      "to": 0,
      "min": 29
@@ -673,7 +673,7 @@
      "reb": 4,
      "ast": 0,
      "threes": 5,
-     "stl": 1,
+     "stl": 0,
      "blk": 0,
      "to": 1,
      "min": 32
@@ -720,10 +720,10 @@
     },
     "Jamal Shead": {
      "pts": 2,
-     "reb": 1,
+     "reb": 2,
      "ast": 7,
      "threes": 0,
-     "stl": 3,
+     "stl": 2,
      "blk": 0,
      "to": 1,
      "min": 19
@@ -741,9 +741,9 @@
     "Alijah Martin": {
      "pts": 9,
      "reb": 3,
-     "ast": 2,
+     "ast": 3,
      "threes": 2,
-     "stl": 1,
+     "stl": 0,
      "blk": 1,
      "to": 0,
      "min": 20
@@ -752,24 +752,24 @@
   },
   "2027-01-01|PHI at MIL": {
    "espnId": "401910238",
-   "status": "inprogress",
+   "status": "final",
    "period": 4,
-   "clock": "7:03",
-   "detail": "7:03 - 4th",
+   "clock": "12:00",
+   "detail": "Final",
    "home": "MIL",
    "away": "PHI",
-   "homeScore": 87,
-   "awayScore": 96,
+   "homeScore": 101,
+   "awayScore": 113,
    "players": {
     "LeBron James": {
-     "pts": 15,
-     "reb": 8,
-     "ast": 9,
+     "pts": 17,
+     "reb": 11,
+     "ast": 11,
      "threes": 1,
      "stl": 0,
      "blk": 0,
      "to": 5,
-     "min": 30
+     "min": 37
     },
     "Dean Wade": {
      "pts": 0,
@@ -779,37 +779,37 @@
      "stl": 0,
      "blk": 0,
      "to": 0,
-     "min": 24
+     "min": 30
     },
     "Joel Embiid": {
-     "pts": 22,
-     "reb": 5,
+     "pts": 26,
+     "reb": 8,
      "ast": 1,
      "threes": 0,
      "stl": 0,
      "blk": 0,
      "to": 0,
-     "min": 27
+     "min": 34
     },
     "Jaylen Brown": {
-     "pts": 28,
-     "reb": 3,
+     "pts": 30,
+     "reb": 4,
      "ast": 3,
      "threes": 4,
      "stl": 1,
      "blk": 0,
      "to": 2,
-     "min": 33
+     "min": 39
     },
     "Tyrese Maxey": {
-     "pts": 21,
-     "reb": 3,
-     "ast": 4,
+     "pts": 28,
+     "reb": 4,
+     "ast": 5,
      "threes": 3,
      "stl": 2,
      "blk": 1,
      "to": 0,
-     "min": 28
+     "min": 35
     },
     "Justin Edwards": {
      "pts": 2,
@@ -819,17 +819,17 @@
      "stl": 0,
      "blk": 0,
      "to": 1,
-     "min": 8
+     "min": 9
     },
     "Dominick Barlow": {
-     "pts": 8,
+     "pts": 10,
      "reb": 0,
      "ast": 0,
      "threes": 0,
      "stl": 1,
      "blk": 0,
      "to": 0,
-     "min": 17
+     "min": 19
     },
     "Adem Bona": {
      "pts": 0,
@@ -863,33 +863,33 @@
     },
     "Nate Ament": {
      "pts": 11,
-     "reb": 2,
+     "reb": 3,
      "ast": 1,
      "threes": 0,
      "stl": 0,
      "blk": 0,
      "to": 1,
-     "min": 21
+     "min": 28
     },
     "Kel'el Ware": {
-     "pts": 13,
-     "reb": 8,
+     "pts": 17,
+     "reb": 11,
      "ast": 1,
      "threes": 1,
      "stl": 1,
      "blk": 1,
      "to": 0,
-     "min": 22
+     "min": 29
     },
     "Tyler Herro": {
-     "pts": 27,
-     "reb": 3,
+     "pts": 35,
+     "reb": 4,
      "ast": 1,
-     "threes": 5,
+     "threes": 6,
      "stl": 0,
      "blk": 0,
-     "to": 2,
-     "min": 30
+     "to": 3,
+     "min": 37
     },
     "AJ Green": {
      "pts": 12,
@@ -899,17 +899,17 @@
      "stl": 1,
      "blk": 0,
      "to": 1,
-     "min": 31
+     "min": 36
     },
     "Brayden Burries": {
      "pts": 8,
-     "reb": 6,
+     "reb": 9,
      "ast": 2,
      "threes": 0,
      "stl": 2,
      "blk": 0,
      "to": 1,
-     "min": 30
+     "min": 36
     },
     "Pete Nance": {
      "pts": 2,
@@ -922,14 +922,14 @@
      "min": 9
     },
     "Ousmane Dieng": {
-     "pts": 5,
-     "reb": 2,
-     "ast": 2,
+     "pts": 7,
+     "reb": 4,
+     "ast": 3,
      "threes": 1,
      "stl": 0,
      "blk": 1,
      "to": 2,
-     "min": 20
+     "min": 24
     },
     "Jericho Sims": {
      "pts": 0,
@@ -965,74 +965,74 @@
   },
   "2027-01-01|DAL at HOU": {
    "espnId": "401910239",
-   "status": "inprogress",
-   "period": 3,
-   "clock": "7:15",
-   "detail": "7:15 - 3rd",
+   "status": "final",
+   "period": 4,
+   "clock": "0.0",
+   "detail": "Final",
    "home": "HOU",
    "away": "DAL",
-   "homeScore": 62,
-   "awayScore": 74,
+   "homeScore": 104,
+   "awayScore": 114,
    "players": {
     "Naji Marshall": {
-     "pts": 6,
-     "reb": 1,
+     "pts": 14,
+     "reb": 3,
      "ast": 2,
      "threes": 0,
      "stl": 0,
      "blk": 0,
      "to": 3,
-     "min": 17
+     "min": 27
     },
     "Morez Johnson Jr.": {
-     "pts": 4,
-     "reb": 7,
-     "ast": 3,
+     "pts": 8,
+     "reb": 8,
+     "ast": 4,
      "threes": 0,
-     "stl": 2,
+     "stl": 3,
      "blk": 1,
      "to": 0,
-     "min": 19
+     "min": 28
     },
     "Zaccharie Risacher": {
-     "pts": 10,
-     "reb": 4,
-     "ast": 1,
+     "pts": 15,
+     "reb": 7,
+     "ast": 2,
      "threes": 0,
      "stl": 2,
      "blk": 0,
      "to": 0,
-     "min": 22
+     "min": 34
     },
     "Moussa Cisse": {
-     "pts": 4,
-     "reb": 9,
-     "ast": 0,
+     "pts": 8,
+     "reb": 12,
+     "ast": 1,
      "threes": 0,
-     "stl": 2,
+     "stl": 3,
      "blk": 1,
      "to": 1,
-     "min": 19
+     "min": 27
     },
     "Walter Clayton Jr.": {
-     "pts": 8,
-     "reb": 1,
-     "ast": 6,
+     "pts": 9,
+     "reb": 2,
+     "ast": 8,
      "threes": 2,
      "stl": 1,
      "blk": 0,
      "to": 2,
-     "min": 16
+     "min": 23
     },
     "Santi Aldama": {
-     "pts": 15,
-     "reb": 5,
-     "ast": 4,
-     "threes": 1,
-     "stl": 0,
+     "pts": 23,
+     "reb": 7,
+     "ast": 5,
+     "threes": 2,
+     "stl": 1,
      "blk": 0,
      "to": 1,
-     "min": 16
+     "min": 34
     },
     "Tarik Biberovic": {
      "pts": 0,
@@ -1045,192 +1045,202 @@
      "min": 3
     },
     "Sergio de Larrea": {
-     "pts": 9,
-     "reb": 1,
-     "ast": 1,
-     "threes": 1,
-     "stl": 0,
-     "blk": 1,
-     "to": 1,
-     "min": 11
-    },
-    "Marcus Sasser": {
-     "pts": 15,
-     "reb": 0,
-     "ast": 0,
-     "threes": 1,
-     "stl": 4,
-     "blk": 0,
-     "to": 0,
-     "min": 13
-    },
-    "Max Christie": {
-     "pts": 3,
-     "reb": 1,
-     "ast": 0,
-     "threes": 1,
-     "stl": 0,
-     "blk": 0,
-     "to": 0,
-     "min": 7
-    },
-    "Kevin Durant": {
-     "pts": 15,
-     "reb": 3,
-     "ast": 6,
-     "threes": 2,
-     "stl": 0,
-     "blk": 1,
-     "to": 5,
-     "min": 22
-    },
-    "Jabari Smith Jr.": {
-     "pts": 10,
-     "reb": 3,
-     "ast": 1,
+     "pts": 12,
+     "reb": 2,
+     "ast": 3,
      "threes": 1,
      "stl": 1,
-     "blk": 0,
-     "to": 1,
-     "min": 21
-    },
-    "Alperen Sengun": {
-     "pts": 14,
-     "reb": 4,
-     "ast": 2,
-     "threes": 0,
-     "stl": 0,
      "blk": 1,
      "to": 2,
      "min": 22
     },
-    "Fred VanVleet": {
-     "pts": 2,
+    "Marcus Sasser": {
+     "pts": 20,
      "reb": 1,
-     "ast": 4,
-     "threes": 0,
-     "stl": 1,
-     "blk": 0,
-     "to": 0,
-     "min": 22
-    },
-    "Amen Thompson": {
-     "pts": 12,
-     "reb": 2,
-     "ast": 1,
-     "threes": 0,
-     "stl": 1,
+     "ast": 0,
+     "threes": 1,
+     "stl": 5,
      "blk": 0,
      "to": 1,
-     "min": 23
+     "min": 28
     },
-    "Tari Eason": {
-     "pts": 3,
+    "Max Christie": {
+     "pts": 5,
      "reb": 2,
-     "ast": 1,
+     "ast": 0,
      "threes": 1,
      "stl": 0,
      "blk": 0,
      "to": 1,
-     "min": 12
+     "min": 14
     },
-    "Steven Adams": {
-     "pts": 2,
+    "Kevin Durant": {
+     "pts": 18,
      "reb": 4,
-     "ast": 0,
+     "ast": 6,
+     "threes": 3,
+     "stl": 0,
+     "blk": 1,
+     "to": 7,
+     "min": 35
+    },
+    "Jabari Smith Jr.": {
+     "pts": 18,
+     "reb": 4,
+     "ast": 4,
+     "threes": 3,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "min": 37
+    },
+    "Alperen Sengun": {
+     "pts": 21,
+     "reb": 7,
+     "ast": 3,
      "threes": 0,
      "stl": 0,
-     "blk": 0,
-     "to": 0,
-     "min": 8
+     "blk": 1,
+     "to": 4,
+     "min": 34
     },
-    "Bogdan Bogdanovic": {
+    "Fred VanVleet": {
      "pts": 2,
-     "reb": 0,
-     "ast": 1,
+     "reb": 1,
+     "ast": 5,
      "threes": 0,
      "stl": 1,
      "blk": 0,
      "to": 0,
-     "min": 5
+     "min": 34
+    },
+    "Amen Thompson": {
+     "pts": 16,
+     "reb": 8,
+     "ast": 7,
+     "threes": 0,
+     "stl": 1,
+     "blk": 1,
+     "to": 3,
+     "min": 39
+    },
+    "Tari Eason": {
+     "pts": 15,
+     "reb": 6,
+     "ast": 2,
+     "threes": 3,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 27
+    },
+    "Steven Adams": {
+     "pts": 4,
+     "reb": 6,
+     "ast": 0,
+     "threes": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 10
+    },
+    "Bogdan Bogdanovic": {
+     "pts": 5,
+     "reb": 1,
+     "ast": 1,
+     "threes": 1,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 11
     },
     "Reed Sheppard": {
-     "pts": 2,
+     "pts": 5,
      "reb": 0,
      "ast": 1,
-     "threes": 0,
+     "threes": 1,
      "stl": 0,
      "blk": 1,
-     "to": 1,
-     "min": 8
+     "to": 2,
+     "min": 12
     }
    }
   },
   "2027-01-01|BOS at UTA": {
    "espnId": "401910240",
    "status": "inprogress",
-   "period": 1,
-   "clock": "1:18",
-   "detail": "1:18 - 1st",
+   "period": 3,
+   "clock": "3:20",
+   "detail": "3:20 - 3rd",
    "home": "UTA",
    "away": "BOS",
-   "homeScore": 25,
-   "awayScore": 29,
+   "homeScore": 83,
+   "awayScore": 90,
    "players": {
     "Paul George": {
-     "pts": 11,
-     "reb": 2,
-     "ast": 1,
-     "threes": 1,
-     "stl": 0,
+     "pts": 29,
+     "reb": 7,
+     "ast": 3,
+     "threes": 4,
+     "stl": 1,
      "blk": 0,
-     "to": 0,
-     "min": 10
+     "to": 2,
+     "min": 27
     },
     "Neemias Queta": {
-     "pts": 0,
-     "reb": 3,
-     "ast": 0,
-     "threes": 0,
-     "stl": 0,
-     "blk": 0,
-     "to": 0,
-     "min": 6
-    },
-    "Derrick White": {
      "pts": 2,
      "reb": 3,
      "ast": 1,
      "threes": 0,
      "stl": 0,
      "blk": 1,
-     "to": 1,
-     "min": 5
+     "to": 0,
+     "min": 14
+    },
+    "Derrick White": {
+     "pts": 17,
+     "reb": 7,
+     "ast": 4,
+     "threes": 1,
+     "stl": 0,
+     "blk": 1,
+     "to": 3,
+     "min": 23
     },
     "Baylor Scheierman": {
      "pts": 2,
-     "reb": 1,
+     "reb": 3,
      "ast": 2,
      "threes": 0,
      "stl": 0,
      "blk": 0,
-     "to": 0,
-     "min": 5
+     "to": 1,
+     "min": 16
     },
     "Jordan Walsh": {
-     "pts": 8,
-     "reb": 1,
+     "pts": 12,
+     "reb": 3,
      "ast": 0,
      "threes": 2,
-     "stl": 0,
+     "stl": 1,
      "blk": 0,
      "to": 0,
-     "min": 5
+     "min": 16
     },
     "Sam Hauser": {
      "pts": 0,
-     "reb": 0,
-     "ast": 0,
+     "reb": 1,
+     "ast": 3,
+     "threes": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "min": 17
+    },
+    "Chris Cenac Jr.": {
+     "pts": 0,
+     "reb": 1,
+     "ast": 2,
      "threes": 0,
      "stl": 0,
      "blk": 0,
@@ -1238,124 +1248,144 @@
      "min": 5
     },
     "Luka Garza": {
-     "pts": 4,
-     "reb": 2,
-     "ast": 1,
-     "threes": 1,
+     "pts": 11,
+     "reb": 3,
+     "ast": 2,
+     "threes": 2,
      "stl": 0,
      "blk": 0,
      "to": 0,
-     "min": 5
+     "min": 13
     },
     "Payton Pritchard": {
-     "pts": 0,
+     "pts": 5,
      "reb": 1,
-     "ast": 1,
-     "threes": 0,
+     "ast": 2,
+     "threes": 1,
+     "stl": 0,
+     "blk": 1,
+     "to": 2,
+     "min": 15
+    },
+    "Ron Harper Jr.": {
+     "pts": 5,
+     "reb": 0,
+     "ast": 0,
+     "threes": 1,
      "stl": 0,
      "blk": 0,
      "to": 0,
      "min": 5
     },
     "Hugo Gonzalez": {
-     "pts": 2,
-     "reb": 2,
+     "pts": 5,
+     "reb": 4,
      "ast": 0,
-     "threes": 0,
-     "stl": 0,
-     "blk": 0,
-     "to": 1,
-     "min": 5
-    },
-    "Lauri Markkanen": {
-     "pts": 12,
-     "reb": 1,
-     "ast": 1,
-     "threes": 3,
+     "threes": 1,
      "stl": 0,
      "blk": 0,
      "to": 1,
      "min": 11
     },
-    "Jaren Jackson Jr.": {
-     "pts": 0,
-     "reb": 0,
-     "ast": 0,
-     "threes": 0,
-     "stl": 0,
+    "Lauri Markkanen": {
+     "pts": 12,
+     "reb": 2,
+     "ast": 1,
+     "threes": 3,
+     "stl": 1,
      "blk": 0,
+     "to": 1,
+     "min": 25
+    },
+    "Jaren Jackson Jr.": {
+     "pts": 10,
+     "reb": 1,
+     "ast": 2,
+     "threes": 0,
+     "stl": 1,
+     "blk": 1,
      "to": 0,
-     "min": 5
+     "min": 16
     },
     "Svi Mykhailiuk": {
-     "pts": 6,
-     "reb": 1,
-     "ast": 0,
-     "threes": 2,
-     "stl": 0,
+     "pts": 11,
+     "reb": 3,
+     "ast": 3,
+     "threes": 3,
+     "stl": 1,
      "blk": 0,
-     "to": 0,
-     "min": 10
+     "to": 2,
+     "min": 23
     },
     "Josh Okogie": {
-     "pts": 3,
+     "pts": 8,
      "reb": 4,
-     "ast": 1,
+     "ast": 2,
+     "threes": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "min": 17
+    },
+    "Keyonte George": {
+     "pts": 14,
+     "reb": 3,
+     "ast": 5,
+     "threes": 3,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "min": 24
+    },
+    "Kyle Filipowski": {
+     "pts": 5,
+     "reb": 1,
+     "ast": 0,
      "threes": 1,
      "stl": 0,
      "blk": 0,
      "to": 0,
      "min": 5
     },
-    "Keyonte George": {
-     "pts": 0,
-     "reb": 1,
-     "ast": 2,
-     "threes": 0,
-     "stl": 0,
-     "blk": 0,
-     "to": 0,
-     "min": 5
-    },
     "Brice Sensabaugh": {
-     "pts": 0,
-     "reb": 2,
-     "ast": 2,
-     "threes": 0,
-     "stl": 0,
+     "pts": 5,
+     "reb": 4,
+     "ast": 3,
+     "threes": 1,
+     "stl": 1,
      "blk": 0,
-     "to": 0,
-     "min": 5
+     "to": 1,
+     "min": 17
     },
     "Mo Bamba": {
-     "pts": 4,
-     "reb": 3,
+     "pts": 10,
+     "reb": 5,
      "ast": 0,
      "threes": 0,
      "stl": 0,
      "blk": 0,
-     "to": 0,
-     "min": 5
+     "to": 1,
+     "min": 16
     },
     "Cam Thomas": {
-     "pts": 0,
-     "reb": 0,
-     "ast": 0,
-     "threes": 0,
+     "pts": 7,
+     "reb": 2,
+     "ast": 2,
+     "threes": 1,
      "stl": 0,
-     "blk": 0,
+     "blk": 1,
      "to": 0,
-     "min": 1
+     "min": 10
     },
     "Isaiah Collier": {
-     "pts": 0,
+     "pts": 1,
      "reb": 0,
-     "ast": 3,
+     "ast": 4,
      "threes": 0,
      "stl": 1,
      "blk": 0,
      "to": 0,
-     "min": 5
+     "min": 8
     }
    }
   }
