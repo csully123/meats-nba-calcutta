@@ -1,6 +1,6 @@
 {
- "backedUpAt": "2027-01-01T16:34:36Z",
- "count": 110,
+ "backedUpAt": "2027-01-02T15:16:11Z",
+ "count": 112,
  "wagers": {
   "0DMEKNttNFZJhyWOJRg8": {
    "_updated": "2026-11-05T08:27:06.083944Z",
@@ -1793,6 +1793,77 @@
    "stage": "regular",
    "stake": 10,
    "status": "loss"
+  },
+  "G8fnIuPdVXSfnrjFmdG7": {
+   "_updated": "2027-01-02T14:31:55.300875Z",
+   "boost": null,
+   "createdAt": "2027-01-02T14:31:55.224Z",
+   "eventID": "AIAAWYiRNLHlWizjX6gc",
+   "game": "MIN at IND",
+   "gameDate": "2027-01-02",
+   "gameStart": "2027-01-03T00:00:00.000Z",
+   "legs": [
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "all",
+     "line": 231.5,
+     "name": "Total",
+     "oddID": "points-all-game-ou-under",
+     "odds": -170,
+     "opposing": "points-all-game-ou-over",
+     "period": "game",
+     "player": null,
+     "short": "Game Under 231.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": ""
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "LAMELO_BALL_1_NBA",
+     "line": 23.5,
+     "name": "LaMelo Ball Points",
+     "oddID": "points-LAMELO_BALL_1_NBA-game-ou-under",
+     "odds": -185,
+     "opposing": "points-LAMELO_BALL_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "LAMELO_BALL_1_NBA",
+     "short": "LaMelo Ball Points Under 23.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "MIN"
+    },
+    {
+     "alt": true,
+     "betType": "ou",
+     "book": "fanduel",
+     "entity": "PASCAL_SIAKAM_1_NBA",
+     "line": 23.5,
+     "name": "Pascal Siakam Points",
+     "oddID": "points-PASCAL_SIAKAM_1_NBA-game-ou-under",
+     "odds": -200,
+     "opposing": "points-PASCAL_SIAKAM_1_NBA-game-ou-over",
+     "period": "game",
+     "player": "PASCAL_SIAKAM_1_NBA",
+     "short": "Pascal Siakam Points Under 23.5 (alt)",
+     "side": "under",
+     "stat": "points",
+     "team": "IND"
+    }
+   ],
+   "net": null,
+   "payout": null,
+   "placedAt": "2027-01-02T14:31:53.207Z",
+   "player": "Beekie",
+   "series": null,
+   "settledAt": null,
+   "stage": "regular",
+   "stake": 27,
+   "status": "open"
   },
   "GaS0pa7qH1vNcLG4UtlX": {
    "_updated": "2026-10-30T08:12:01.610254Z",
@@ -4476,6 +4547,46 @@
    "stage": "regular",
    "stake": 5,
    "status": "loss"
+  },
+  "aRDY5q6jAXQS40ettCss": {
+   "_updated": "2027-01-02T05:53:48.566672Z",
+   "boost": null,
+   "createdAt": "2027-01-02T00:25:10.332Z",
+   "eventID": "6pYuuT14z5OhSeoxM9rL",
+   "game": "ORL at DET",
+   "gameDate": "2027-01-01",
+   "gameStart": "2027-01-02T00:30:00.000Z",
+   "legResults": [
+    "win"
+   ],
+   "legs": [
+    {
+     "alt": false,
+     "betType": "sp",
+     "book": "fanduel",
+     "entity": "home",
+     "line": -6.5,
+     "name": "Spread",
+     "oddID": "points-home-game-sp-home",
+     "odds": -112,
+     "opposing": "points-away-game-sp-away",
+     "period": "game",
+     "player": null,
+     "short": "DET -6.5",
+     "side": "home",
+     "stat": "points",
+     "team": "DET"
+    }
+   ],
+   "net": 52.69,
+   "payout": 111.71,
+   "placedAt": "2027-01-02T00:25:07.691Z",
+   "player": "Kev",
+   "series": null,
+   "settledAt": "2027-01-02T05:53:48Z",
+   "stage": "regular",
+   "stake": 59.02,
+   "status": "win"
   },
   "avbApxYOum2zYlQoK5Ym": {
    "_updated": "2026-11-19T08:32:22.453551Z",
