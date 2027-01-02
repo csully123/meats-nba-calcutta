@@ -40105,6 +40105,16 @@
    },
    "single": "win"
   },
+  "2027-01-01": {
+   "parlay": "loss",
+   "personal": {
+    "Beekie": "loss",
+    "Kev": "loss",
+    "Mio": "win",
+    "Sulliver": "loss"
+   },
+   "single": "win"
+  },
   "games": {
    "06lY0j7DpfiCuhaR6zCD": {
     "parlay": {
@@ -40600,6 +40610,22 @@
      "date": "2026-11-17",
      "r": "win",
      "teams": []
+    }
+   },
+   "6pYuuT14z5OhSeoxM9rL": {
+    "parlay": {
+     "date": "2027-01-01",
+     "r": "loss",
+     "teams": [
+      "DET"
+     ]
+    },
+    "single": {
+     "date": "2027-01-01",
+     "r": "win",
+     "teams": [
+      "DET"
+     ]
     }
    },
    "6v4QXAcTjzsHfKwxWWsk": {
@@ -41132,6 +41158,23 @@
      ]
     }
    },
+   "ApSs3o3DCPwsqcptdaQR": {
+    "parlay": {
+     "date": "2027-01-01",
+     "r": "loss",
+     "teams": [
+      "WAS",
+      "SAS"
+     ]
+    },
+    "single": {
+     "date": "2027-01-01",
+     "r": "win",
+     "teams": [
+      "WAS"
+     ]
+    }
+   },
    "AuwRN2khOMEqaYCw19mE": {
     "parlay": {
      "date": "2026-12-13",
@@ -41647,6 +41690,22 @@
      "r": "win",
      "teams": [
       "PHI"
+     ]
+    }
+   },
+   "GFKzBTn4PD9uJKgN2sVY": {
+    "parlay": {
+     "date": "2027-01-01",
+     "r": "win",
+     "teams": [
+      "TOR"
+     ]
+    },
+    "single": {
+     "date": "2027-01-01",
+     "r": "win",
+     "teams": [
+      "TOR"
      ]
     }
    },
@@ -44470,6 +44529,23 @@
      ]
     }
    },
+   "ffcRAMvsKGmo4mLjKPl1": {
+    "parlay": {
+     "date": "2027-01-01",
+     "r": "win",
+     "teams": [
+      "PHI",
+      "MIL"
+     ]
+    },
+    "single": {
+     "date": "2027-01-01",
+     "r": "win",
+     "teams": [
+      "PHI"
+     ]
+    }
+   },
    "fnm009kDBW4gvRMHowxb": {
     "parlay": {
      "date": "2026-12-12",
@@ -44855,6 +44931,23 @@
      "r": "win",
      "teams": [
       "LAL"
+     ]
+    }
+   },
+   "jdr8bqadqHwcdISivxPF": {
+    "parlay": {
+     "date": "2027-01-01",
+     "r": "loss",
+     "teams": [
+      "BOS",
+      "UTA"
+     ]
+    },
+    "single": {
+     "date": "2027-01-01",
+     "r": "loss",
+     "teams": [
+      "BOS"
      ]
     }
    },
@@ -45810,6 +45903,23 @@
      "r": "loss",
      "teams": [
       "PHX"
+     ]
+    }
+   },
+   "udgbkKUBkKgASNqOBOZP": {
+    "parlay": {
+     "date": "2027-01-01",
+     "r": "loss",
+     "teams": [
+      "HOU",
+      "DAL"
+     ]
+    },
+    "single": {
+     "date": "2027-01-01",
+     "r": "win",
+     "teams": [
+      "DAL"
      ]
     }
    },
