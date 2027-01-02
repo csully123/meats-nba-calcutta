@@ -1,524 +1,6 @@
 {
- "updated": "2027-01-01T19:06:08+00:00",
+ "updated": "2027-01-02T13:44:13+00:00",
  "days": {
-  "2027-01-01": {
-   "401910235": {
-    "matchup": "SAS at WAS",
-    "tipET": "5:00 PM ET",
-    "away": {
-     "team": "SAS",
-     "site": "away",
-     "tipLocal": "5:00 pm",
-     "altitude": null,
-     "gamesIn4Nights": 3,
-     "gamesIn6Nights": 4,
-     "gamesIn7Nights": 4,
-     "restDays": 0,
-     "lastGame": {
-      "opp": "CHA",
-      "where": "away",
-      "result": "W 115-93",
-      "margin": 22,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-31",
-     "backToBack": true,
-     "travel": {
-      "from": "Charlotte",
-      "to": "Washington",
-      "miles": 330,
-      "estLanding": "7:01 pm",
-      "estHotel": "7:46 pm",
-      "tzShift": 0.0
-     },
-     "tzShiftSinceLast": 0.0,
-     "streak": {
-      "kind": "roadTrip",
-      "game": 3,
-      "of": 4
-     },
-     "nextGame": {
-      "date": "2027-01-03",
-      "opp": "MIN",
-      "where": "away",
-      "daysUntil": 2
-     },
-     "notes": [
-      "SAS on a back-to-back: played in Charlotte last night, flew 330 miles and landed in Washington around 7:01 pm; estimate, check the news for delays",
-      "SAS starters got a light night in a 22-point win yesterday",
-      "SAS playing its 3rd game in 4 nights",
-      "SAS playing its 4th game in 6 nights",
-      "SAS game 3 of a 4-game road trip"
-     ]
-    },
-    "home": {
-     "team": "WAS",
-     "site": "home",
-     "tipLocal": "5:00 pm",
-     "altitude": null,
-     "gamesIn4Nights": 2,
-     "gamesIn6Nights": 3,
-     "gamesIn7Nights": 4,
-     "restDays": 1,
-     "lastGame": {
-      "opp": "TOR",
-      "where": "away",
-      "result": "L 100-113",
-      "margin": -13,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-30",
-     "tzShiftSinceLast": 0.0,
-     "streak": {
-      "kind": "homestand",
-      "game": 1,
-      "of": 5
-     },
-     "nextGame": {
-      "date": "2027-01-03",
-      "opp": "LAC",
-      "where": "home",
-      "daysUntil": 2
-     },
-     "notes": []
-    },
-    "notes": [
-     "Rest edge WAS: 1 day off vs 0 for SAS (SAS on a back-to-back)",
-     "SAS on a back-to-back: played in Charlotte last night, flew 330 miles and landed in Washington around 7:01 pm; estimate, check the news for delays",
-     "SAS starters got a light night in a 22-point win yesterday",
-     "SAS playing its 3rd game in 4 nights",
-     "SAS playing its 4th game in 6 nights",
-     "SAS game 3 of a 4-game road trip"
-    ]
-   },
-   "401910236": {
-    "matchup": "ORL at DET",
-    "tipET": "7:30 PM ET",
-    "away": {
-     "team": "ORL",
-     "site": "away",
-     "tipLocal": "7:30 pm",
-     "altitude": null,
-     "gamesIn4Nights": 3,
-     "gamesIn6Nights": 4,
-     "gamesIn7Nights": 5,
-     "restDays": 0,
-     "lastGame": {
-      "opp": "IND",
-      "where": "away",
-      "result": "W 135-110",
-      "margin": 25,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-31",
-     "backToBack": true,
-     "travel": {
-      "from": "Indianapolis",
-      "to": "Detroit",
-      "miles": 240,
-      "estLanding": "8:50 pm",
-      "estHotel": "9:35 pm",
-      "tzShift": 0.0
-     },
-     "tzShiftSinceLast": 0.0,
-     "streak": {
-      "kind": "roadTrip",
-      "game": 3,
-      "of": 3
-     },
-     "nextGame": {
-      "date": "2027-01-03",
-      "opp": "MEM",
-      "where": "home",
-      "daysUntil": 2
-     },
-     "notes": [
-      "ORL on a back-to-back: played in Indianapolis last night, flew 240 miles and landed in Detroit around 8:50 pm; estimate, check the news for delays",
-      "ORL starters got a light night in a 25-point win yesterday",
-      "ORL playing its 3rd game in 4 nights",
-      "ORL playing its 4th game in 6 nights",
-      "ORL last game of a 3-game road trip"
-     ]
-    },
-    "home": {
-     "team": "DET",
-     "site": "home",
-     "tipLocal": "7:30 pm",
-     "altitude": null,
-     "gamesIn4Nights": 2,
-     "gamesIn6Nights": 3,
-     "gamesIn7Nights": 4,
-     "restDays": 1,
-     "lastGame": {
-      "opp": "NOP",
-      "where": "home",
-      "result": "W 115-97",
-      "margin": 18,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-30",
-     "streak": {
-      "kind": "homestand",
-      "game": 3,
-      "of": 3
-     },
-     "nextGame": {
-      "date": "2027-01-03",
-      "opp": "DEN",
-      "where": "away",
-      "daysUntil": 2
-     },
-     "notes": []
-    },
-    "notes": [
-     "Rest edge DET: 1 day off vs 0 for ORL (ORL on a back-to-back)",
-     "ORL on a back-to-back: played in Indianapolis last night, flew 240 miles and landed in Detroit around 8:50 pm; estimate, check the news for delays",
-     "ORL starters got a light night in a 25-point win yesterday",
-     "ORL playing its 3rd game in 4 nights",
-     "ORL playing its 4th game in 6 nights",
-     "ORL last game of a 3-game road trip"
-    ]
-   },
-   "401910237": {
-    "matchup": "LAC at TOR",
-    "tipET": "7:30 PM ET",
-    "away": {
-     "team": "LAC",
-     "site": "away",
-     "tipLocal": "7:30 pm",
-     "altitude": null,
-     "gamesIn4Nights": 3,
-     "gamesIn6Nights": 4,
-     "gamesIn7Nights": 5,
-     "restDays": 0,
-     "lastGame": {
-      "opp": "CLE",
-      "where": "away",
-      "result": "L 123-135",
-      "margin": -12,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-31",
-     "backToBack": true,
-     "travel": {
-      "from": "Cleveland",
-      "to": "Toronto",
-      "miles": 189,
-      "estLanding": "8:43 pm",
-      "estHotel": "9:28 pm",
-      "tzShift": 0.0
-     },
-     "tzShiftSinceLast": 0.0,
-     "streak": {
-      "kind": "roadTrip",
-      "game": 3,
-      "of": 6
-     },
-     "nextGame": {
-      "date": "2027-01-03",
-      "opp": "WAS",
-      "where": "away",
-      "daysUntil": 2
-     },
-     "notes": [
-      "LAC on a back-to-back: played in Cleveland last night, flew 189 miles and landed in Toronto around 8:43 pm; estimate, check the news for delays",
-      "LAC playing its 3rd game in 4 nights",
-      "LAC playing its 4th game in 6 nights",
-      "LAC game 3 of a 6-game road trip"
-     ]
-    },
-    "home": {
-     "team": "TOR",
-     "site": "home",
-     "tipLocal": "7:30 pm",
-     "altitude": null,
-     "gamesIn4Nights": 2,
-     "gamesIn6Nights": 3,
-     "gamesIn7Nights": 4,
-     "restDays": 1,
-     "lastGame": {
-      "opp": "WAS",
-      "where": "home",
-      "result": "W 113-100",
-      "margin": 13,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-30",
-     "streak": {
-      "kind": "homestand",
-      "game": 3,
-      "of": 4
-     },
-     "nextGame": {
-      "date": "2027-01-03",
-      "opp": "LAL",
-      "where": "home",
-      "daysUntil": 2
-     },
-     "notes": []
-    },
-    "notes": [
-     "Rest edge TOR: 1 day off vs 0 for LAC (LAC on a back-to-back)",
-     "LAC on a back-to-back: played in Cleveland last night, flew 189 miles and landed in Toronto around 8:43 pm; estimate, check the news for delays",
-     "LAC playing its 3rd game in 4 nights",
-     "LAC playing its 4th game in 6 nights",
-     "LAC game 3 of a 6-game road trip"
-    ]
-   },
-   "401910238": {
-    "matchup": "PHI at MIL",
-    "tipET": "8:00 PM ET",
-    "away": {
-     "team": "PHI",
-     "site": "away",
-     "tipLocal": "7:00 pm",
-     "altitude": null,
-     "gamesIn4Nights": 3,
-     "gamesIn6Nights": 4,
-     "gamesIn7Nights": 4,
-     "restDays": 1,
-     "lastGame": {
-      "opp": "PHX",
-      "where": "away",
-      "result": "L 117-123",
-      "margin": -6,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-30",
-     "tzShiftSinceLast": 1.0,
-     "streak": {
-      "kind": "roadTrip",
-      "game": 5,
-      "of": 5
-     },
-     "nextGame": {
-      "date": "2027-01-04",
-      "opp": "ATL",
-      "where": "home",
-      "daysUntil": 3
-     },
-     "notes": [
-      "PHI playing its 3rd game in 4 nights",
-      "PHI playing its 4th game in 6 nights",
-      "PHI last game of a 5-game road trip"
-     ]
-    },
-    "home": {
-     "team": "MIL",
-     "site": "home",
-     "tipLocal": "7:00 pm",
-     "altitude": null,
-     "gamesIn4Nights": 3,
-     "gamesIn6Nights": 4,
-     "gamesIn7Nights": 4,
-     "restDays": 0,
-     "lastGame": {
-      "opp": "ATL",
-      "where": "away",
-      "result": "L 111-128",
-      "margin": -17,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-31",
-     "backToBack": true,
-     "travel": {
-      "from": "Atlanta",
-      "to": "Milwaukee",
-      "miles": 669,
-      "estLanding": "8:43 pm",
-      "estHotel": "9:28 pm",
-      "tzShift": -1.0
-     },
-     "tzShiftSinceLast": -1.0,
-     "streak": {
-      "kind": "homestand",
-      "game": 1,
-      "of": 2
-     },
-     "nextGame": {
-      "date": "2027-01-03",
-      "opp": "CHA",
-      "where": "home",
-      "daysUntil": 2
-     },
-     "notes": [
-      "MIL on a back-to-back: played in Atlanta last night, flew 669 miles and landed in Milwaukee around 8:43 pm, 1 time zone west; estimate, check the news for delays",
-      "MIL playing its 3rd game in 4 nights",
-      "MIL playing its 4th game in 6 nights",
-      "MIL first game home after a 3-game road trip"
-     ]
-    },
-    "notes": [
-     "Rest edge PHI: 1 day off vs 0 for MIL (MIL on a back-to-back)",
-     "PHI playing its 3rd game in 4 nights",
-     "PHI playing its 4th game in 6 nights",
-     "PHI last game of a 5-game road trip",
-     "MIL on a back-to-back: played in Atlanta last night, flew 669 miles and landed in Milwaukee around 8:43 pm, 1 time zone west; estimate, check the news for delays",
-     "MIL playing its 3rd game in 4 nights",
-     "MIL playing its 4th game in 6 nights",
-     "MIL first game home after a 3-game road trip"
-    ]
-   },
-   "401910239": {
-    "matchup": "DAL at HOU",
-    "tipET": "8:30 PM ET",
-    "away": {
-     "team": "DAL",
-     "site": "away",
-     "tipLocal": "7:30 pm",
-     "altitude": null,
-     "gamesIn4Nights": 2,
-     "gamesIn6Nights": 2,
-     "gamesIn7Nights": 3,
-     "restDays": 2,
-     "lastGame": {
-      "opp": "MIA",
-      "where": "home",
-      "result": "W 115-99",
-      "margin": 16,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-29",
-     "tzShiftSinceLast": 0.0,
-     "streak": {
-      "kind": "roadTrip",
-      "game": 1,
-      "of": 3
-     },
-     "nextGame": {
-      "date": "2027-01-02",
-      "opp": "ATL",
-      "where": "away",
-      "daysUntil": 1
-     },
-     "notes": [
-      "DAL game 1 of a 3-game road trip",
-      "DAL first leg of a back-to-back (plays in Atlanta tomorrow)"
-     ]
-    },
-    "home": {
-     "team": "HOU",
-     "site": "home",
-     "tipLocal": "7:30 pm",
-     "altitude": null,
-     "gamesIn4Nights": 3,
-     "gamesIn6Nights": 4,
-     "gamesIn7Nights": 4,
-     "restDays": 1,
-     "lastGame": {
-      "opp": "GSW",
-      "where": "away",
-      "result": "L 105-106",
-      "margin": -1,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-30",
-     "tzShiftSinceLast": 2.0,
-     "streak": {
-      "kind": "homestand",
-      "game": 1,
-      "of": 4
-     },
-     "nextGame": {
-      "date": "2027-01-03",
-      "opp": "CLE",
-      "where": "home",
-      "daysUntil": 2
-     },
-     "notes": [
-      "HOU crossed 2 time zones eastward since its last game",
-      "HOU playing its 3rd game in 4 nights",
-      "HOU playing its 4th game in 6 nights"
-     ]
-    },
-    "notes": [
-     "Rest edge DAL: 2 days off vs 1 for HOU",
-     "DAL game 1 of a 3-game road trip",
-     "DAL first leg of a back-to-back (plays in Atlanta tomorrow)",
-     "HOU crossed 2 time zones eastward since its last game",
-     "HOU playing its 3rd game in 4 nights",
-     "HOU playing its 4th game in 6 nights"
-    ]
-   },
-   "401910240": {
-    "matchup": "BOS at UTA",
-    "tipET": "9:30 PM ET",
-    "away": {
-     "team": "BOS",
-     "site": "away",
-     "tipLocal": "7:30 pm",
-     "altitude": 4226,
-     "gamesIn4Nights": 2,
-     "gamesIn6Nights": 3,
-     "gamesIn7Nights": 3,
-     "restDays": 1,
-     "lastGame": {
-      "opp": "CHI",
-      "where": "away",
-      "result": "W 115-100",
-      "margin": 15,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-30",
-     "tzShiftSinceLast": -1.0,
-     "streak": {
-      "kind": "roadTrip",
-      "game": 2,
-      "of": 5
-     },
-     "nextGame": {
-      "date": "2027-01-02",
-      "opp": "POR",
-      "where": "away",
-      "daysUntil": 1
-     },
-     "notes": [
-      "BOS game 2 of a 5-game road trip",
-      "BOS playing at altitude in Salt Lake City (4226 ft)",
-      "BOS first leg of a back-to-back (plays in Portland tomorrow)"
-     ]
-    },
-    "home": {
-     "team": "UTA",
-     "site": "home",
-     "tipLocal": "7:30 pm",
-     "altitude": null,
-     "gamesIn4Nights": 2,
-     "gamesIn6Nights": 3,
-     "gamesIn7Nights": 4,
-     "restDays": 1,
-     "lastGame": {
-      "opp": "NYK",
-      "where": "home",
-      "result": "L 111-115",
-      "margin": -4,
-      "overtime": false
-     },
-     "lastGameDate": "2026-12-30",
-     "streak": {
-      "kind": "homestand",
-      "game": 2,
-      "of": 2
-     },
-     "nextGame": {
-      "date": "2027-01-02",
-      "opp": "OKC",
-      "where": "away",
-      "daysUntil": 1
-     },
-     "notes": [
-      "UTA first leg of a back-to-back (plays in Oklahoma City tomorrow)"
-     ]
-    },
-    "notes": [
-     "Even rest: both teams 1 day off",
-     "BOS game 2 of a 5-game road trip",
-     "BOS playing at altitude in Salt Lake City (4226 ft)",
-     "BOS first leg of a back-to-back (plays in Portland tomorrow)",
-     "UTA first leg of a back-to-back (plays in Oklahoma City tomorrow)"
-    ]
-   }
-  },
   "2027-01-02": {
    "401910241": {
     "matchup": "CLE at CHA",
@@ -832,6 +314,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 3,
      "restDays": 0,
+     "lastGame": {
+      "opp": "HOU",
+      "where": "away",
+      "result": "W 114-104",
+      "margin": 10,
+      "overtime": false
+     },
      "lastGameDate": "2027-01-01",
      "backToBack": true,
      "travel": {
@@ -980,6 +469,13 @@
      "gamesIn6Nights": 3,
      "gamesIn7Nights": 4,
      "restDays": 0,
+     "lastGame": {
+      "opp": "BOS",
+      "where": "home",
+      "result": "L 107-121",
+      "margin": -14,
+      "overtime": false
+     },
      "lastGameDate": "2027-01-01",
      "backToBack": true,
      "travel": {
@@ -1102,7 +598,7 @@
      "streak": {
       "kind": "homestand",
       "game": 2,
-      "of": 4
+      "of": 5
      },
      "nextGame": {
       "date": "2027-01-06",
@@ -1205,6 +701,13 @@
      "gamesIn6Nights": 4,
      "gamesIn7Nights": 4,
      "restDays": 0,
+     "lastGame": {
+      "opp": "UTA",
+      "where": "away",
+      "result": "W 121-107",
+      "margin": 14,
+      "overtime": false
+     },
      "lastGameDate": "2027-01-01",
      "backToBack": true,
      "travel": {
@@ -1219,7 +722,7 @@
      "streak": {
       "kind": "roadTrip",
       "game": 3,
-      "of": 5
+      "of": 6
      },
      "nextGame": {
       "date": "2027-01-04",
@@ -1231,7 +734,7 @@
       "BOS on a back-to-back: played in Salt Lake City last night, flew 634 miles and landed in Portland around 1:09 am, 1 time zone west; estimate, check the news for delays",
       "BOS playing its 3rd game in 4 nights",
       "BOS playing its 4th game in 6 nights",
-      "BOS game 3 of a 5-game road trip"
+      "BOS game 3 of a 6-game road trip"
      ]
     },
     "home": {
@@ -1271,8 +774,640 @@
      "BOS on a back-to-back: played in Salt Lake City last night, flew 634 miles and landed in Portland around 1:09 am, 1 time zone west; estimate, check the news for delays",
      "BOS playing its 3rd game in 4 nights",
      "BOS playing its 4th game in 6 nights",
-     "BOS game 3 of a 5-game road trip",
+     "BOS game 3 of a 6-game road trip",
      "POR well rested: 3 days off"
+    ]
+   }
+  },
+  "2027-01-03": {
+   "401910251": {
+    "matchup": "DET at DEN",
+    "tipET": "5:00 PM ET",
+    "away": {
+     "team": "DET",
+     "site": "away",
+     "tipLocal": "3:00 pm",
+     "altitude": 5280,
+     "gamesIn4Nights": 2,
+     "gamesIn6Nights": 3,
+     "gamesIn7Nights": 3,
+     "restDays": 1,
+     "lastGame": {
+      "opp": "ORL",
+      "where": "home",
+      "result": "W 119-104",
+      "margin": 15,
+      "overtime": false
+     },
+     "lastGameDate": "2027-01-01",
+     "tzShiftSinceLast": -2.0,
+     "streak": {
+      "kind": "roadTrip",
+      "game": 1,
+      "of": 4
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "SAC",
+      "where": "away",
+      "daysUntil": 2
+     },
+     "notes": [
+      "DET crossed 2 time zones westward since its last game",
+      "DET game 1 of a 4-game road trip",
+      "DET playing at altitude in Denver (5280 ft)"
+     ]
+    },
+    "home": {
+     "team": "DEN",
+     "site": "home",
+     "tipLocal": "3:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 3,
+     "gamesIn6Nights": 3,
+     "gamesIn7Nights": 4,
+     "restDays": 0,
+     "lastGameDate": "2027-01-02",
+     "backToBack": true,
+     "streak": {
+      "kind": "homestand",
+      "game": 2,
+      "of": 3
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "PHX",
+      "where": "home",
+      "daysUntil": 2
+     },
+     "notes": [
+      "DEN on a back-to-back with no travel (played at home last night)",
+      "DEN playing its 3rd game in 4 nights"
+     ]
+    },
+    "notes": [
+     "Rest edge DET: 1 day off vs 0 for DEN (DEN on a back-to-back)",
+     "DET crossed 2 time zones westward since its last game",
+     "DET game 1 of a 4-game road trip",
+     "DET playing at altitude in Denver (5280 ft)",
+     "DEN on a back-to-back with no travel (played at home last night)",
+     "DEN playing its 3rd game in 4 nights"
+    ]
+   },
+   "401910252": {
+    "matchup": "CHA at MIL",
+    "tipET": "5:30 PM ET",
+    "away": {
+     "team": "CHA",
+     "site": "away",
+     "tipLocal": "4:30 pm",
+     "altitude": null,
+     "gamesIn4Nights": 3,
+     "gamesIn6Nights": 4,
+     "gamesIn7Nights": 4,
+     "restDays": 0,
+     "lastGameDate": "2027-01-02",
+     "backToBack": true,
+     "travel": {
+      "from": "Charlotte",
+      "to": "Milwaukee",
+      "miles": 660,
+      "estLanding": "6:42 pm",
+      "estHotel": "7:27 pm",
+      "tzShift": -1.0
+     },
+     "tzShiftSinceLast": -1.0,
+     "streak": {
+      "kind": "roadTrip",
+      "game": 1,
+      "of": 1
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "ATL",
+      "where": "home",
+      "daysUntil": 2
+     },
+     "notes": [
+      "CHA on a back-to-back: played at home last night, flew 660 miles and landed in Milwaukee around 6:42 pm, 1 time zone west; estimate, check the news for delays",
+      "CHA playing its 3rd game in 4 nights",
+      "CHA playing its 4th game in 6 nights"
+     ]
+    },
+    "home": {
+     "team": "MIL",
+     "site": "home",
+     "tipLocal": "4:30 pm",
+     "altitude": null,
+     "gamesIn4Nights": 3,
+     "gamesIn6Nights": 4,
+     "gamesIn7Nights": 4,
+     "restDays": 1,
+     "lastGame": {
+      "opp": "PHI",
+      "where": "home",
+      "result": "L 101-113",
+      "margin": -12,
+      "overtime": false
+     },
+     "lastGameDate": "2027-01-01",
+     "streak": {
+      "kind": "homestand",
+      "game": 2,
+      "of": 2
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "CHI",
+      "where": "away",
+      "daysUntil": 2
+     },
+     "notes": [
+      "MIL playing its 3rd game in 4 nights",
+      "MIL playing its 4th game in 6 nights"
+     ]
+    },
+    "notes": [
+     "Rest edge MIL: 1 day off vs 0 for CHA (CHA on a back-to-back)",
+     "CHA on a back-to-back: played at home last night, flew 660 miles and landed in Milwaukee around 6:42 pm, 1 time zone west; estimate, check the news for delays",
+     "CHA playing its 3rd game in 4 nights",
+     "CHA playing its 4th game in 6 nights",
+     "MIL playing its 3rd game in 4 nights",
+     "MIL playing its 4th game in 6 nights"
+    ]
+   },
+   "401910253": {
+    "matchup": "MEM at ORL",
+    "tipET": "6:00 PM ET",
+    "away": {
+     "team": "MEM",
+     "site": "away",
+     "tipLocal": "6:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 1,
+     "gamesIn6Nights": 2,
+     "gamesIn7Nights": 2,
+     "restDays": 4,
+     "lastGame": {
+      "opp": "SAS",
+      "where": "home",
+      "result": "L 104-123",
+      "margin": -19,
+      "overtime": false
+     },
+     "lastGameDate": "2026-12-29",
+     "tzShiftSinceLast": 1.0,
+     "streak": {
+      "kind": "roadTrip",
+      "game": 1,
+      "of": 4
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "MIA",
+      "where": "away",
+      "daysUntil": 2
+     },
+     "notes": [
+      "MEM well rested: 4 days off",
+      "MEM game 1 of a 4-game road trip"
+     ]
+    },
+    "home": {
+     "team": "ORL",
+     "site": "home",
+     "tipLocal": "6:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 3,
+     "gamesIn6Nights": 4,
+     "gamesIn7Nights": 4,
+     "restDays": 1,
+     "lastGame": {
+      "opp": "DET",
+      "where": "away",
+      "result": "L 104-119",
+      "margin": -15,
+      "overtime": false
+     },
+     "lastGameDate": "2027-01-01",
+     "tzShiftSinceLast": 0.0,
+     "streak": {
+      "kind": "homestand",
+      "game": 1,
+      "of": 3
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "LAC",
+      "where": "home",
+      "daysUntil": 2
+     },
+     "notes": [
+      "ORL playing its 3rd game in 4 nights",
+      "ORL playing its 4th game in 6 nights",
+      "ORL first game home after a 3-game road trip"
+     ]
+    },
+    "notes": [
+     "Rest edge MEM: 4 days off vs 1 for ORL",
+     "MEM well rested: 4 days off",
+     "MEM game 1 of a 4-game road trip",
+     "ORL playing its 3rd game in 4 nights",
+     "ORL playing its 4th game in 6 nights",
+     "ORL first game home after a 3-game road trip"
+    ]
+   },
+   "401910254": {
+    "matchup": "LAL at TOR",
+    "tipET": "7:00 PM ET",
+    "away": {
+     "team": "LAL",
+     "site": "away",
+     "tipLocal": "7:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 3,
+     "gamesIn6Nights": 4,
+     "gamesIn7Nights": 4,
+     "restDays": 0,
+     "lastGameDate": "2027-01-02",
+     "backToBack": true,
+     "travel": {
+      "from": "Chicago",
+      "to": "Toronto",
+      "miles": 438,
+      "estLanding": "2:14 am",
+      "estHotel": "2:59 am",
+      "tzShift": 1.0
+     },
+     "tzShiftSinceLast": 1.0,
+     "streak": {
+      "kind": "roadTrip",
+      "game": 3,
+      "of": 4
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "WAS",
+      "where": "away",
+      "daysUntil": 2
+     },
+     "notes": [
+      "LAL on a back-to-back: played in Chicago last night, flew 438 miles and landed in Toronto around 2:14 am (late), 1 time zone east; estimate, check the news for delays",
+      "LAL playing its 3rd game in 4 nights",
+      "LAL playing its 4th game in 6 nights",
+      "LAL game 3 of a 4-game road trip"
+     ]
+    },
+    "home": {
+     "team": "TOR",
+     "site": "home",
+     "tipLocal": "7:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 2,
+     "gamesIn6Nights": 3,
+     "gamesIn7Nights": 4,
+     "restDays": 1,
+     "lastGame": {
+      "opp": "LAC",
+      "where": "home",
+      "result": "W 130-95",
+      "margin": 35,
+      "overtime": false
+     },
+     "lastGameDate": "2027-01-01",
+     "streak": {
+      "kind": "homestand",
+      "game": 4,
+      "of": 4
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "CLE",
+      "where": "away",
+      "daysUntil": 2
+     },
+     "notes": []
+    },
+    "notes": [
+     "Rest edge TOR: 1 day off vs 0 for LAL (LAL on a back-to-back)",
+     "LAL on a back-to-back: played in Chicago last night, flew 438 miles and landed in Toronto around 2:14 am (late), 1 time zone east; estimate, check the news for delays",
+     "LAL playing its 3rd game in 4 nights",
+     "LAL playing its 4th game in 6 nights",
+     "LAL game 3 of a 4-game road trip"
+    ]
+   },
+   "401910255": {
+    "matchup": "LAC at WAS",
+    "tipET": "7:00 PM ET",
+    "away": {
+     "team": "LAC",
+     "site": "away",
+     "tipLocal": "7:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 3,
+     "gamesIn6Nights": 4,
+     "gamesIn7Nights": 4,
+     "restDays": 1,
+     "lastGame": {
+      "opp": "TOR",
+      "where": "away",
+      "result": "L 95-130",
+      "margin": -35,
+      "overtime": false
+     },
+     "lastGameDate": "2027-01-01",
+     "tzShiftSinceLast": 0.0,
+     "streak": {
+      "kind": "roadTrip",
+      "game": 4,
+      "of": 6
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "ORL",
+      "where": "away",
+      "daysUntil": 2
+     },
+     "notes": [
+      "LAC playing its 3rd game in 4 nights",
+      "LAC playing its 4th game in 6 nights",
+      "LAC game 4 of a 6-game road trip"
+     ]
+    },
+    "home": {
+     "team": "WAS",
+     "site": "home",
+     "tipLocal": "7:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 2,
+     "gamesIn6Nights": 3,
+     "gamesIn7Nights": 3,
+     "restDays": 1,
+     "lastGame": {
+      "opp": "SAS",
+      "where": "home",
+      "result": "L 101-120",
+      "margin": -19,
+      "overtime": false
+     },
+     "lastGameDate": "2027-01-01",
+     "streak": {
+      "kind": "homestand",
+      "game": 2,
+      "of": 5
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "LAL",
+      "where": "home",
+      "daysUntil": 2
+     },
+     "notes": []
+    },
+    "notes": [
+     "Even rest: both teams 1 day off",
+     "LAC playing its 3rd game in 4 nights",
+     "LAC playing its 4th game in 6 nights",
+     "LAC game 4 of a 6-game road trip"
+    ]
+   },
+   "401910256": {
+    "matchup": "CLE at HOU",
+    "tipET": "7:00 PM ET",
+    "away": {
+     "team": "CLE",
+     "site": "away",
+     "tipLocal": "6:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 3,
+     "gamesIn6Nights": 3,
+     "gamesIn7Nights": 4,
+     "restDays": 0,
+     "lastGameDate": "2027-01-02",
+     "backToBack": true,
+     "travel": {
+      "from": "Charlotte",
+      "to": "Houston",
+      "miles": 926,
+      "estLanding": "7:15 pm",
+      "estHotel": "8:00 pm",
+      "tzShift": -1.0
+     },
+     "tzShiftSinceLast": -1.0,
+     "streak": {
+      "kind": "roadTrip",
+      "game": 2,
+      "of": 2
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "TOR",
+      "where": "home",
+      "daysUntil": 2
+     },
+     "notes": [
+      "CLE on a back-to-back: played in Charlotte last night, flew 926 miles and landed in Houston around 7:15 pm, 1 time zone west; estimate, check the news for delays",
+      "CLE playing its 3rd game in 4 nights"
+     ]
+    },
+    "home": {
+     "team": "HOU",
+     "site": "home",
+     "tipLocal": "6:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 2,
+     "gamesIn6Nights": 4,
+     "gamesIn7Nights": 4,
+     "restDays": 1,
+     "lastGame": {
+      "opp": "DAL",
+      "where": "home",
+      "result": "L 104-114",
+      "margin": -10,
+      "overtime": false
+     },
+     "lastGameDate": "2027-01-01",
+     "streak": {
+      "kind": "homestand",
+      "game": 2,
+      "of": 4
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "MIN",
+      "where": "home",
+      "daysUntil": 2
+     },
+     "notes": [
+      "HOU playing its 4th game in 6 nights"
+     ]
+    },
+    "notes": [
+     "Rest edge HOU: 1 day off vs 0 for CLE (CLE on a back-to-back)",
+     "CLE on a back-to-back: played in Charlotte last night, flew 926 miles and landed in Houston around 7:15 pm, 1 time zone west; estimate, check the news for delays",
+     "CLE playing its 3rd game in 4 nights",
+     "HOU playing its 4th game in 6 nights"
+    ]
+   },
+   "401910257": {
+    "matchup": "SAS at MIN",
+    "tipET": "7:00 PM ET",
+    "away": {
+     "team": "SAS",
+     "site": "away",
+     "tipLocal": "6:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 3,
+     "gamesIn6Nights": 4,
+     "gamesIn7Nights": 4,
+     "restDays": 1,
+     "lastGame": {
+      "opp": "WAS",
+      "where": "away",
+      "result": "W 120-101",
+      "margin": 19,
+      "overtime": false
+     },
+     "lastGameDate": "2027-01-01",
+     "tzShiftSinceLast": -1.0,
+     "streak": {
+      "kind": "roadTrip",
+      "game": 4,
+      "of": 4
+     },
+     "nextGame": {
+      "date": "2027-01-06",
+      "opp": "IND",
+      "where": "home",
+      "daysUntil": 3
+     },
+     "notes": [
+      "SAS playing its 3rd game in 4 nights",
+      "SAS playing its 4th game in 6 nights",
+      "SAS last game of a 4-game road trip"
+     ]
+    },
+    "home": {
+     "team": "MIN",
+     "site": "home",
+     "tipLocal": "6:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 3,
+     "gamesIn6Nights": 3,
+     "gamesIn7Nights": 4,
+     "restDays": 0,
+     "lastGameDate": "2027-01-02",
+     "backToBack": true,
+     "travel": {
+      "from": "Indianapolis",
+      "to": "Minneapolis",
+      "miles": 511,
+      "estLanding": "12:23 am",
+      "estHotel": "1:08 am",
+      "tzShift": -1.0
+     },
+     "tzShiftSinceLast": -1.0,
+     "streak": {
+      "kind": "homestand",
+      "game": 1,
+      "of": 1
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "HOU",
+      "where": "away",
+      "daysUntil": 2
+     },
+     "notes": [
+      "MIN on a back-to-back: played in Indianapolis last night, flew 511 miles and landed in Minneapolis around 12:23 am, 1 time zone west; estimate, check the news for delays",
+      "MIN playing its 3rd game in 4 nights"
+     ]
+    },
+    "notes": [
+     "Rest edge SAS: 1 day off vs 0 for MIN (MIN on a back-to-back)",
+     "SAS playing its 3rd game in 4 nights",
+     "SAS playing its 4th game in 6 nights",
+     "SAS last game of a 4-game road trip",
+     "MIN on a back-to-back: played in Indianapolis last night, flew 511 miles and landed in Minneapolis around 12:23 am, 1 time zone west; estimate, check the news for delays",
+     "MIN playing its 3rd game in 4 nights"
+    ]
+   },
+   "401910258": {
+    "matchup": "SAC at OKC",
+    "tipET": "8:00 PM ET",
+    "away": {
+     "team": "SAC",
+     "site": "away",
+     "tipLocal": "7:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 3,
+     "gamesIn6Nights": 4,
+     "gamesIn7Nights": 4,
+     "restDays": 0,
+     "lastGameDate": "2027-01-02",
+     "backToBack": true,
+     "travel": {
+      "from": "Phoenix",
+      "to": "Oklahoma City",
+      "miles": 840,
+      "estLanding": "3:05 am",
+      "estHotel": "3:50 am",
+      "tzShift": 1.0
+     },
+     "tzShiftSinceLast": 1.0,
+     "streak": {
+      "kind": "roadTrip",
+      "game": 2,
+      "of": 2
+     },
+     "nextGame": {
+      "date": "2027-01-05",
+      "opp": "DET",
+      "where": "home",
+      "daysUntil": 2
+     },
+     "notes": [
+      "SAC on a back-to-back: played in Phoenix last night, flew 840 miles and landed in Oklahoma City around 3:05 am (brutal), 1 time zone east; estimate, check the news for delays",
+      "SAC playing its 3rd game in 4 nights",
+      "SAC playing its 4th game in 6 nights"
+     ]
+    },
+    "home": {
+     "team": "OKC",
+     "site": "home",
+     "tipLocal": "7:00 pm",
+     "altitude": null,
+     "gamesIn4Nights": 3,
+     "gamesIn6Nights": 4,
+     "gamesIn7Nights": 4,
+     "restDays": 0,
+     "lastGameDate": "2027-01-02",
+     "backToBack": true,
+     "streak": {
+      "kind": "homestand",
+      "game": 4,
+      "of": 4
+     },
+     "nextGame": {
+      "date": "2027-01-06",
+      "opp": "PHI",
+      "where": "away",
+      "daysUntil": 3
+     },
+     "notes": [
+      "OKC on a back-to-back with no travel (played at home last night)",
+      "OKC playing its 3rd game in 4 nights",
+      "OKC playing its 4th game in 6 nights"
+     ]
+    },
+    "notes": [
+     "Even rest: both teams 0 days off",
+     "SAC on a back-to-back: played in Phoenix last night, flew 840 miles and landed in Oklahoma City around 3:05 am (brutal), 1 time zone east; estimate, check the news for delays",
+     "SAC playing its 3rd game in 4 nights",
+     "SAC playing its 4th game in 6 nights",
+     "OKC on a back-to-back with no travel (played at home last night)",
+     "OKC playing its 3rd game in 4 nights",
+     "OKC playing its 4th game in 6 nights"
     ]
    }
   }
